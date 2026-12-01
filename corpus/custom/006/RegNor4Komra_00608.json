@@ -1,6 +1,6 @@
 {
   "conversation": "custom/006/RegNor4Komra_00608",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "custom/006/RegNor4Komra_00608#TEXT_REGNOR4KOMRA_00608_GAMGG_000_000", "hash": "9FA80A85ACC67F98", "target": "Lali-ho! Então, quem é você? <switch(gnum71,Algum tipo de viajante?,Algum tipo de viajante?,Nunca vi anão como você.,Algum tipo de viajante?,Algum tipo de viajante?,Algum tipo de viajante?,Algum tipo de viajante?,Algum tipo de viajante?)> Bom, pelo menos não é da família Tholl..." },
     { "gameKey": "custom/006/RegNor4Komra_00608#TEXT_REGNOR4KOMRA_00608_GAMGG_100_000", "hash": "FB53D7F6155A227F", "target": "...O que você quer, ainda mais numa hora dessas?" },

@@ -1,6 +1,6 @@
 {
   "conversation": "custom/000/CmnDefNpcRepair_00019",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "custom/000/CmnDefNpcRepair_00019#TEXT_CMNDEFNPCREPAIR_00019_AMALJAAREPAIR_000_000", "hash": "31886B77B8827F01", "target": "Tem algo que precise de reparo? E quem é você para que eu preste serviço? Prove sua amizade com a Irmandade. Talvez então eu escute o que tem a dizer." },
     { "gameKey": "custom/000/CmnDefNpcRepair_00019#TEXT_CMNDEFNPCREPAIR_00019_KOBOLDREPAIR_000_000", "hash": "532C4C6977BDEE47", "target": "Seus itens precisam de conserto? Reparar, remendar, consertar? Volte para casa e procure outro sobremorador para fazer isso. Não presto serviço a estranhos. Não, não, para você, não." },

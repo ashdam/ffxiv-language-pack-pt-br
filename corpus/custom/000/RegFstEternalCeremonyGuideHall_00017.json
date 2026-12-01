@@ -1,6 +1,6 @@
 {
   "conversation": "custom/000/RegFstEternalCeremonyGuideHall_00017",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "custom/000/RegFstEternalCeremonyGuideHall_00017#TEXT_REGFSTETERNALCEREMONYGUIDEHALL_00017_HALL00017_000_000", "hash": "71898665224B7DEE", "target": "Saudações, <if(gnum4,senhora,senhor)>. Receba minhas boas-vindas à Cerimônia do Vínculo Eterno de hoje. Tenho a honra de atender nossos convidados. Gostaria de saber alguma coisa?" },
     { "gameKey": "custom/000/RegFstEternalCeremonyGuideHall_00017#TEXT_REGFSTETERNALCEREMONYGUIDEHALL_00017_Q1_000_020", "hash": "99CD58FFB69A94CD", "target": "Sobre o que gostaria de saber?" },

@@ -1,6 +1,6 @@
 {
   "conversation": "custom/003/RegSeaBeginnerDPSGuide_00338",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "custom/003/RegSeaBeginnerDPSGuide_00338#TEXT_REGSEABEGINNERDPSGUIDE_00338_DPSCOACH00338_000_000", "hash": "60800EF1C897D24F", "target": "Sou o Mestre de Armas, e meu dever é ensinar a aventureiros iniciantes os fundamentos do combate em grupo. Hmmm. Você, <if(gnum4,minha amiga,meu amigo)>, mal saiu do ovo. Volte quando as suas penas tiverem crescido mais um pouco!" },
     { "gameKey": "custom/003/RegSeaBeginnerDPSGuide_00338#TEXT_REGSEABEGINNERDPSGUIDE_00338_SYSTEM_000_000", "hash": "5F64C93BC0F9824C", "target": "Para treinar no Salão dos Novatos, você precisa ter nível 15 ou superior como Discípulo da Guerra ou da Magia." },

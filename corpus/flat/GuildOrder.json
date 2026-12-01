@@ -1,6 +1,6 @@
 {
   "sheet": "GuildOrder",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "GuildOrder#1.1", "hash": "31864E709C1A3E23", "target": "Mate todos os inimigos, mas fique fora do campo de visão do goobbue!" },
     { "gameKey": "GuildOrder#1.2", "hash": "360C4E4BA1CEC556", "target": "Os inimigos de um mesmo grupo atacam todos de uma vez. Evite enfrentar mais de um grupo ao mesmo tempo e preste atenção a ataques que empurram, pois eles podem jogar você no campo de visão de outro grupo." },

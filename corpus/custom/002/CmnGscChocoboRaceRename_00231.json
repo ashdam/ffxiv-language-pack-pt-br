@@ -1,6 +1,6 @@
 {
   "conversation": "custom/002/CmnGscChocoboRaceRename_00231",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "custom/002/CmnGscChocoboRaceRename_00231#TEXT_CMNGSCCHOCOBORACERENAME_00231_TALK_ACTOR_02", "hash": "91A4AB81A0C31535", "target": "Não gostou do nome “<string(lstr1)>”? Entendo. Permita-me consultar seu registro..." },
     { "gameKey": "custom/002/CmnGscChocoboRaceRename_00231#TEXT_CMNGSCCHOCOBORACERENAME_00231_ERROR_002_02", "hash": "7AE6559DDDB60396", "target": "Cada mudança de nome custa 2.000 Gil." },

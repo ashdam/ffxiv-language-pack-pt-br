@@ -1,6 +1,6 @@
 {
   "conversation": "custom/001/FesNyrSeaShogun2014_00147",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "custom/001/FesNyrSeaShogun2014_00147#TEXT_FESNYRSEASHOGUN2014_00147_REDGENERAL_000_000", "hash": "C9EBB475886520FC", "target": "A Virada Celestial é nova oportunidade, sim? Penso que é como o jogo de pedra, seda e garra." },
     { "gameKey": "custom/001/FesNyrSeaShogun2014_00147#TEXT_FESNYRSEASHOGUN2014_00147_REDGENERAL_000_001", "hash": "CDDF1D10E8884BA6", "target": "A mão se ergue, a mão faz figuras, a mão vence, perde ou empata. A cada Virada Celestial, torna a se erguer. É a sorte, <if(gnum4,minha senhora,meu senhor)>, a sorte." },

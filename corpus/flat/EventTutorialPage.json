@@ -1,6 +1,6 @@
 {
   "sheet": "EventTutorialPage",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "EventTutorialPage#11.1", "hash": "EAB55E605DAD83A2", "target": "Como transportar objetos" },
     { "gameKey": "EventTutorialPage#11.2", "hash": "0329CD95882D0B85", "target": "Em certas atividades, você precisa levar objetos até o local indicado.<br><br>Durante o transporte, você recebe o efeito <colortype(506)><edgecolortype(507)>Transporting<edgecolortype(0)><colortype(0)> e só pode usar algumas ações.<br><br>Evite sofrer ataques, pois eles reduzem o tempo restante." },

@@ -1,6 +1,6 @@
 {
   "conversation": "custom/000/ComDefSanction_00086",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "custom/000/ComDefSanction_00086#TEXT_COMDEFSANCTION_00086_FLAMEMAGE_001", "hash": "21C4A28ADB87F422", "target": "Sou responsável por conceder a sanção aos membros da nossa Grande Companhia. Como você não faz parte dela, temo que não possa usar este serviço." },
     { "gameKey": "custom/000/ComDefSanction_00086#TEXT_COMDEFSANCTION_00086_FLAMEMAGE_006", "hash": "E601D4DB1C773311", "target": "Sou responsável por conceder o efeito Sanction a quem tem patente de <switch(lnum1,Sargento-Chefe da Tempestade,Sargento-Chefe da Serpente,Sargento-Chefe das Chamas)> ou superior. Em que posso ajudar hoje?" },

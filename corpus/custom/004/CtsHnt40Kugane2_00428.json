@@ -1,6 +1,6 @@
 {
   "conversation": "custom/004/CtsHnt40Kugane2_00428",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "custom/004/CtsHnt40Kugane2_00428#TEXT_CTSHNT40KUGANE2_004286_HERSANDE_000_000", "hash": "BAA7AE74DF462FD1", "target": "Que bom encontrar alguém de Eorzea tão longe de casa! Como conheço bem as maravilhas e os perigos do Extremo Oriente, dou um conselho: tenha sempre sua arma à mão." },
     { "gameKey": "custom/004/CtsHnt40Kugane2_00428#TEXT_CTSHNT40KUGANE2_004286_HERSANDE_000_001", "hash": "AA5FAFE2E09AC6BA", "target": "Que bom encontrar alguém de Eorzea tão longe de casa! Já se aventurou por Yanxia? Imagino que queira saber o que aprendi sobre os alvos da região. Pergunte à vontade, <if(gnum4,irmã,irmão)>." },

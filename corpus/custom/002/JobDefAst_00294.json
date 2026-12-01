@@ -1,6 +1,6 @@
 {
   "conversation": "custom/002/JobDefAst_00294",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "custom/002/JobDefAst_00294#TEXT_JOBDEFAST_00294_GUILLESTET_000_000", "hash": "B101530D0B0813C2", "target": "Diga-me, o que traz você ao Athenaeum? Aqui não somos uma guilda como as das cidades-Estado das terras baixas. Ninguém vai acolher <if(gnum4,uma desconhecida que se ache no direito de saber,um desconhecido que se ache no direito de saber)> o que levamos séculos para aprender e lhe ensinar tudo de mão beijada. Bem... quase ninguém." },
     { "gameKey": "custom/002/JobDefAst_00294#TEXT_JOBDEFAST_00294_GUILLESTET_000_001", "hash": "10D16E02A75A0D15", "target": "Ah, a mais recente companhia de Lorde Jannequinard. Espero que seu... ah... treinamento esteja correndo... ah, bem?" },

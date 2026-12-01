@@ -1,6 +1,6 @@
 {
   "conversation": "dungeon/000/DungeonDeepdungeon2_00000",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "dungeon/000/DungeonDeepdungeon2_00000#TEXT_DUNGEONDEEPDUNGEON2_00000_KYUSEI_000_000", "hash": "74B5819EF249869C", "target": "Então, os primeiros dez andares pouco dificultaram a vida de nossa intrépida visita. Ou devo dizer, <if(gnum4,da Guerreira,do Guerreiro)> da Luz?" },
     { "gameKey": "dungeon/000/DungeonDeepdungeon2_00000#TEXT_DUNGEONDEEPDUNGEON2_00000_KYUSEI_000_001", "hash": "FA862299EB8C72FB", "target": "Afinal, é assim que os eorzeanos chamam uma figura heroica dessas, não é? Um título digno de quem triunfou sobre o Lobo Negro de Garlemald." },

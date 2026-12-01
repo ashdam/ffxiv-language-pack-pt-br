@@ -1,6 +1,6 @@
 {
   "conversation": "custom/004/CtsHnt40RhalgrsReach_00430",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "custom/004/CtsHnt40RhalgrsReach_00430#TEXT_CTSHNT40RHALGRSREACH_00430_HRUODLAND_000_000", "hash": "A5AF29F000CD2E3D", "target": "Não sou de me meter em política, mas tenho habilidades que julguei úteis à Resistência. Habilidades que adquiri ao longo de uma carreira muito longa." },
     { "gameKey": "custom/004/CtsHnt40RhalgrsReach_00430#TEXT_CTSHNT40RHALGRSREACH_00430_HRUODLAND_000_001", "hash": "8FC5A67F023D193A", "target": "Eliminar certos alvos contribuiria muito para a estabilidade da região, não acha, <if(gnum4,irmã,irmão)>? Vamos procurá-los. Vamos encontrá-los. E vamos abatê-los." },

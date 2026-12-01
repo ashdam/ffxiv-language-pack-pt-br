@@ -1,6 +1,6 @@
 {
   "conversation": "custom/001/RegFstFallgourdFloat_00130",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "custom/001/RegFstFallgourdFloat_00130#TEXT_REGFSTFALLGOURDFLOAT_00130_THIERRAND_000_000", "hash": "AE833D50A4011BB1", "target": "Saudações, <if(gnum4,aventureira,aventureiro)>. Precisa de alguma coisa?" },
     { "gameKey": "custom/001/RegFstFallgourdFloat_00130#TEXT_REGFSTFALLGOURDFLOAT_00130_THIERRAND_000_010", "hash": "BE89627BFC095C4C", "target": "Sou conjurador do Santuário da Clareira Serena. Fui enviado para ajudar o Vidente daqui a transmitir ao povo a vontade dos elementais." },

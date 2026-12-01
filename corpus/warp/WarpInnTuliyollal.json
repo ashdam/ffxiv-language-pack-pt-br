@@ -1,6 +1,6 @@
 {
   "conversation": "warp/WarpInnTuliyollal",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "warp/WarpInnTuliyollal#TEXT_WARPINNTULIYOLLAL_PESHEKWA_000_000", "hash": "9D3412B92CBAD859", "target": "Que bom ter você de volta, <if(gnum4,senhora,senhor)>. Deseja usar seu camarote?" },
     { "gameKey": "warp/WarpInnTuliyollal#TEXT_WARPINNTULIYOLLAL_PESHEKWA_000_010", "hash": "F8AF655537544701", "target": "Que bom ter você de volta, <if(gnum4,senhora,senhor)>. Deseja usar seu camarote? Por sorte, a invasão não causou danos graves por aqui..." },

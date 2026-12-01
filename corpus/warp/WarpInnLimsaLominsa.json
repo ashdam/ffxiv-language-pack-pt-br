@@ -1,6 +1,6 @@
 {
   "conversation": "warp/WarpInnLimsaLominsa",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "warp/WarpInnLimsaLominsa#TEXT_WARPINNLIMSALOMINSA_MYTESYN_000_1", "hash": "5978A09A163599EF", "target": "Boas-vindas à Pousada do Mastro de Mezena! Tá começando a vida de <if(gnum4,aventureira,aventureiro)>, hein?" },
     { "gameKey": "warp/WarpInnLimsaLominsa#TEXT_WARPINNLIMSALOMINSA_MYTESYN_000_2", "hash": "AFF07722E8FA8996", "target": "Foi mal, <if(gnum4,moça,rapaz)>, mas sem o aval do Baderon não posso deixar você ficar. Continue pegando no batente que logo ele põe seu nome na minha lista! Gá, há, há!" },

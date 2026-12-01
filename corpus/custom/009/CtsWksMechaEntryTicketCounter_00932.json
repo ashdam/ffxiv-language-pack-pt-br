@@ -1,6 +1,6 @@
 {
   "conversation": "custom/009/CtsWksMechaEntryTicketCounter_00932",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "custom/009/CtsWksMechaEntryTicketCounter_00932#TEXT_CTSWKSMECHAENTRYTICKETCOUNTER_00932_EXCHANGE_CONFIRM", "hash": "E71BAE2BA75C5BA1", "target": "Um ticket de inscrição de piloto custa <kilo(lnum2,\\,)> <ennoun(Item,3,lnum1,2,1)>. Vai querer?" },
     { "gameKey": "custom/009/CtsWksMechaEntryTicketCounter_00932#TEXT_CTSWKSMECHAENTRYTICKETCOUNTER_00932_NOT_ENOUGH_POINT", "hash": "842E912C6516CA47", "target": "Foi mal, mas preciso de <kilo(lnum2,\\,)> <ennoun(Item,3,lnum1,2,1)> antes de poder entregar um ticket de inscrição de piloto. Boa sorte lá fora!" },

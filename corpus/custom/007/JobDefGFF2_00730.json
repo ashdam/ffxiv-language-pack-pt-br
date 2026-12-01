@@ -1,6 +1,6 @@
 {
   "conversation": "custom/007/JobDefGFF2_00730",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "custom/007/JobDefGFF2_00730#TEXT_JOBDEFGFF2_00730_LALAHJINJAHL_000_000", "hash": "29CF7E021AEC8592", "target": "Ah, <split(<string(gstr1)>, ,1)>, como vai? Continua lutando por boas causas e acudindo a quem precisa, não duvido." },
     { "gameKey": "custom/007/JobDefGFF2_00730#TEXT_JOBDEFGFF2_00730_LALAHJINJAHL_000_010", "hash": "D9BC7FCA238879B7", "target": "Ah, é você, <split(<string(gstr1)>, ,1)>! Há pouco, tive o prazer de encontrar minha ex-aluna Alisaie, que me contou todas as suas façanhas. Fiquei espantada ao descobrir que, logo na minha primeira missão, eu tinha ao meu lado uma figura tão lendária..." },

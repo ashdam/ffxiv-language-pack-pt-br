@@ -1,6 +1,6 @@
 {
   "sheet": "AirshipExplorationLog",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "AirshipExplorationLog#1", "hash": "F67961C17CDD2231", "target": "Chegamos ao Espinhaço de Abalathia. Traçando rota para <sheet(AirshipExplorationPoint,lnum1,0)>." },
     { "gameKey": "AirshipExplorationLog#2", "hash": "D397BE72192BCB52", "target": "Chegamos a <sheet(AirshipExplorationPoint,lnum1,0)>. Iniciando reconhecimento." },

@@ -1,6 +1,6 @@
 {
   "conversation": "custom/003/RegSeaPvpSeasonRewardSecond_00358",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "custom/003/RegSeaPvpSeasonRewardSecond_00358#TEXT_REGSEAPVPSEASONREWARDSECOND_00358_SEASONREWARD_000_000", "hash": "5D811F5B3939F3B7", "target": "Ah, vejo que <if([lnum1>=1],um dos lobos mais ferozes de Crystalline Conflict,um dos lobos mais ferozes de The Feast)> voltou ao Covil de barriga cheia e olhos brilhantes. Veio buscar seu prêmio?" },
     { "gameKey": "custom/003/RegSeaPvpSeasonRewardSecond_00358#TEXT_REGSEAPVPSEASONREWARDSECOND_00358_SEASONREWARD_000_001", "hash": "9A85D4D835C179ED", "target": "<if([lnum1>=1],A temporada <head(<if(lnum1,<if([lnum1<=10],<switch(lnum1,1,2,3,4,5,6,7,8,9,10)>,<num(lnum1)>)>,<num(lnum1)>)>)> de Crystalline Conflict está em andamento!,Crystalline Conflict está na pré-temporada.)><br>Como intendente, é meu dever e privilégio pôr os prêmios nas patas dos campeões da temporada anterior.<if([lnum2>=1],, Na pré-temporada as vitórias não rendem prêmios\\, é claro.)> Se tiver dúvidas sobre como distribuímos as recompensas, terei prazer em esclarecer." },
