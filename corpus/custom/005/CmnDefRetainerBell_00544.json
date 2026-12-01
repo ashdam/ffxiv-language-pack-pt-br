@@ -1,6 +1,6 @@
 {
   "conversation": "custom/005/CmnDefRetainerBell_00544",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "custom/005/CmnDefRetainerBell_00544#TEXT_CMNDEFRETAINERBELL_00544_INACTIVE_TASK_ABORT", "hash": "4415B048E07FFF45", "target": "A expedição atribuída ficou indisponível e será cancelada." },
     { "gameKey": "custom/005/CmnDefRetainerBell_00544#TEXT_CMNDEFRETAINERBELL_00544_LVUP_NO_CLASS", "hash": "7628E10BD8C0557B", "target": "Não é possível usar <ennoun(Item,3,lnum1,1,1)>. Primeiro, atribua uma classe ao seu ajudante." },

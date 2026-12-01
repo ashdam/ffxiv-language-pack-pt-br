@@ -1,6 +1,6 @@
 {
   "conversation": "custom/005/CtsErkEureka3MagiaArcaGuide_00516",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "custom/005/CtsErkEureka3MagiaArcaGuide_00516#TEXT_CTSERKEUREKA3MAGIAARCAGUIDE_00516_DRAKE_000_001", "hash": "FA04D88030EE28FE", "target": "Perdão, <if(gnum4,senhora,senhor)>, mas, se quiser usar o manipulador de Logos, preciso pedir que aguarde até eu terminar os últimos ajustes." },
     { "gameKey": "custom/005/CtsErkEureka3MagiaArcaGuide_00516#TEXT_CTSERKEUREKA3MAGIAARCAGUIDE_00516_DRAKE_000_010", "hash": "3EF58A630F8249BF", "target": "Olá, <if(gnum4,senhora,senhor)>. Veio a pedido do mestre Gerolt, imagino?" },

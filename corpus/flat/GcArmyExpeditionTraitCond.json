@@ -1,6 +1,6 @@
 {
   "sheet": "GcArmyExpeditionTraitCond",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "GcArmyExpeditionTraitCond#1", "hash": "97C3F3FA09D7967C", "target": "Quando faz parte do esquadrão ativo" },
     { "gameKey": "GcArmyExpeditionTraitCond#2", "hash": "A3F7B35F44D78E6A", "target": "Quando atinge ou supera o nível recomendado para a missão" },

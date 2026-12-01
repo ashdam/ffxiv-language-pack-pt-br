@@ -1,6 +1,6 @@
 {
   "sheet": "DpsChallenge",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "DpsChallenge#1.6", "hash": "F6362C083031DD67", "target": "Stone, Sky, Sea - Basic Training" },
     { "gameKey": "DpsChallenge#1.7", "hash": "537203BB244085A7", "target": "“<if(gnum4,Aquela,Aquele)> que luta com a força da pedra inabalável, respira fundo o céu sem limites e abraça a serenidade do mar ondulante não encontrará quem <if(gnum4,a,o)> detenha.”<br><br>Abrace os ensinamentos secretos de mestres estrangeiros e destrua o boneco de treino dentro do limite de tempo!" },

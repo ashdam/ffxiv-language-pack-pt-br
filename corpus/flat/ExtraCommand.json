@@ -1,6 +1,6 @@
 {
   "sheet": "ExtraCommand",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "ExtraCommand#1.0", "hash": "6C597DEE82DC6E9E", "target": "Pose em grupo" },
     { "gameKey": "ExtraCommand#1.1", "hash": "79ED1453CFA72723", "target": "Faça uma pose em grupo e repita o último emote ou ação em repetição contínua. Você pode ajustar a posição da câmera, a iluminação e o filtro de cor nas configurações do comando.<br><br><colortype(500)><edgecolortype(501)>Comando de texto: <edgecolortype(0)><colortype(0)>/grouppose<br><colortype(500)><edgecolortype(501)>Atalho de teclado: <edgecolortype(0)><colortype(0)> Disponível" },

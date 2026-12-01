@@ -1,6 +1,6 @@
 {
   "sheet": "BgcArmyActionTransient",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "BgcArmyActionTransient#1", "hash": "E0FA3F8E5578B066", "target": "Ordena que o esquadrão ataque o inimigo.<br>Só pode ser usado em uma <colortype(506)><edgecolortype(507)>missão de comando<edgecolortype(0)><colortype(0)>." },
     { "gameKey": "BgcArmyActionTransient#2", "hash": "B37C5A49A69E5EBD", "target": "Ordena que o esquadrão interrompa o combate e recue.<br>Só pode ser usado em uma <colortype(506)><edgecolortype(507)>missão de comando<edgecolortype(0)><colortype(0)>." },

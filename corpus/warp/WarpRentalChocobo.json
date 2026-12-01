@@ -1,6 +1,6 @@
 {
   "conversation": "warp/WarpRentalChocobo",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "warp/WarpRentalChocobo#TEXT_WARPRENTALCHOCOBO_Q1_000_1", "hash": "41D14F4BB04347A2", "target": "O que você quer fazer?" },
     { "gameKey": "warp/WarpRentalChocobo#TEXT_WARPRENTALCHOCOBO_A1_000_1", "hash": "61AF8621F6E1D98E", "target": "Alugar um chocobo. (80 gil por 10 minutos)" },

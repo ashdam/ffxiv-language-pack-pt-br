@@ -1,6 +1,6 @@
 {
   "conversation": "custom/004/CtsHnt40CastrumOriens_00425",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "custom/004/CtsHnt40CastrumOriens_00425#TEXT_CTSHNT40CASTRUMORIENS_00425_YAYANEJA_000_000", "hash": "DF7C0AB1E118A9EF", "target": "Não me confunda com um dos soldados da sua Aliança. Tenho outro ofício." },
     { "gameKey": "custom/004/CtsHnt40CastrumOriens_00425#TEXT_CTSHNT40CASTRUMORIENS_00425_YAYANEJA_000_001", "hash": "68A5F3FA4135F6AA", "target": "O que temos aqui? Alguém do Clã? Nosso propósito é o mesmo, <if(gnum4,irmã,irmão)>, então vamos partilhar o que sabemos..." },

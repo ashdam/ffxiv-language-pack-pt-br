@@ -1,6 +1,6 @@
 {
   "conversation": "custom/004/RegOth3DomanEnclave_00415",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "custom/004/RegOth3DomanEnclave_00415#TEXT_REGOTH3DOMANENCLAVE_00415_YOMOGI_000_000", "hash": "366332BBAA787FA6", "target": "É você! Quem lutou ao lado do senhor Hien e conquistou a liberdade de Doma! É uma honra receber você, <if(gnum4,senhorita,senhor)>!" },
     { "gameKey": "custom/004/RegOth3DomanEnclave_00415#TEXT_REGOTH3DOMANENCLAVE_00415_YOMOGI_000_010", "hash": "0FD79743D86F678E", "target": "<if(gnum4,Senhora,Senhor)> <split(<string(gstr1)>, ,2)>! Sua presença nos honra!" },

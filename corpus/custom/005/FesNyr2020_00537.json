@@ -1,6 +1,6 @@
 {
   "conversation": "custom/005/FesNyr2020_00537",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "custom/005/FesNyr2020_00537#TEXT_FESNYR2020_00537_MOUSESERVER_000_000", "hash": "1ED6473BC9A5E282", "target": "Bom dia, <if(gnum4,minha senhora,meu senhor)>. Sou o tenente do rato. Vim com uma delegação do Extremo Oriente para compartilhar as tradições da Virada Celestial com o bom povo de Eorzea. Se quiser saber algo sobre a celebração deste ano, basta perguntar." },
     { "gameKey": "custom/005/FesNyr2020_00537#TEXT_FESNYR2020_00537_Q1_000_1", "hash": "E8481DA4C4F5744C", "target": "O que você vai perguntar?" },

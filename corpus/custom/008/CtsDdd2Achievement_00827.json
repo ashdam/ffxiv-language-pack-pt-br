@@ -1,6 +1,6 @@
 {
   "conversation": "custom/008/CtsDdd2Achievement_00827",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "custom/008/CtsDdd2Achievement_00827#TEXT_CTSDDD2ACHIEVEMENT_00827_DD2FORMERLEADER_000_000", "hash": "66BD93B50F8CA1B6", "target": "O que foi, <if(gnum4,moça,rapaz)>? Se perdeu?" },
     { "gameKey": "custom/008/CtsDdd2Achievement_00827#TEXT_CTSDDD2ACHIEVEMENT_00827_DD2FORMERLEADER_000_010", "hash": "E06692673B0F6106", "target": "Tá ajudando Rasho e aquele tal de Kyusei, é? Quando acabar o serviço deles, quer dizer, quando conquistar o trigésimo andar, venha falar comigo. Ah, tá querendo saber como é que eu sei? Heh! Seu segredinho não é tão secreto quanto você pensava." },

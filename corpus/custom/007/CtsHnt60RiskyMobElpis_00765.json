@@ -1,6 +1,6 @@
 {
   "conversation": "custom/007/CtsHnt60RiskyMobElpis_00765",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "custom/007/CtsHnt60RiskyMobElpis_00765#TEXT_CTSHNT60RISKYMOBELPIS_00765_BASILDERE_000_001", "hash": "00751E2B039850DD", "target": "Saudações, <if(gnum4,minha senhora,meu senhor)>. Sou Basildere e estou entre os maiores estudiosos da mitologia comparada. Dediquei minha vida a examinar os mitos de vários povos ao longo das eras, tentando vislumbrar a verdade por trás das semelhanças entre essas histórias que resistem ao tempo." },
     { "gameKey": "custom/007/CtsHnt60RiskyMobElpis_00765#TEXT_CTSHNT60RISKYMOBELPIS_00765_BASILDERE_000_002", "hash": "7D7700E7CCE0D8C2", "target": "Saudações, <if(gnum4,minha senhora,meu senhor)>. Como um dos maiores estudiosos da mitologia comparada, encarreguei a Guilda dos Coletores de buscar amostras para provar minha teoria de que as criaturas descritas nos mitos são bem reais. Imagino que tenha interesse..." },

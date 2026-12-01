@@ -1,6 +1,6 @@
 {
   "sheet": "GuildleveAssignmentTalk",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "GuildleveAssignmentTalk#1.30", "hash": "BBE019C313271D61", "target": "Olá, <if(gnum4,aventureira,aventureiro)>. Sou responsável por emitir guildleves." },
     { "gameKey": "GuildleveAssignmentTalk#1.31", "hash": "FA8F8ADC0520E44E", "target": "Peço desculpas, <if(gnum4,aventureira,aventureiro)>, mas não tenho autorização para emitir guildleves para quem começou a se aventurar há tão pouco tempo." },

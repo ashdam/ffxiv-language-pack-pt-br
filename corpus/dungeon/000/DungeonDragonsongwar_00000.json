@@ -1,6 +1,6 @@
 {
   "conversation": "dungeon/000/DungeonDragonsongwar_00000",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "dungeon/000/DungeonDragonsongwar_00000#TEXT_DUNGEONDRAGONSONGWAR_00000_WANDERINGMINSTREL_000_000", "hash": "02F41F1C1BFCD918", "target": "Assim termina um capítulo alternativo de sua história.<br>Que lições, <if(gnum4,cara ouvinte,caro ouvinte)>, podemos tirar deste Canto dos Dragões reimaginado?" },
     { "gameKey": "dungeon/000/DungeonDragonsongwar_00000#TEXT_DUNGEONDRAGONSONGWAR_00000_WANDERINGMINSTREL_000_001", "hash": "299A81544BA17071", "target": "Seja humana ou dracônica, toda vida é preciosa,<br>e a perda de entes queridos sempre escurecerá o coração de quem fica." },

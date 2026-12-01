@@ -1,6 +1,6 @@
 {
   "conversation": "custom/008/JobDefRDB_00860",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "custom/008/JobDefRDB_00860#TEXT_JOBDEFRDB_00860_KESHKWA_000_000", "hash": "B81A941639E4B932", "target": "Como vai, <split(<string(gstr1)>, ,1)>? Caçou alguma presa difícil ultimamente?" },
     { "gameKey": "custom/008/JobDefRDB_00860#TEXT_JOBDEFRDB_00860_Q1_000_000", "hash": "0D40972DACE87D64", "target": "O que você vai perguntar?" },

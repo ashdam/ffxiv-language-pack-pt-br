@@ -1,6 +1,6 @@
 {
   "conversation": "custom/005/HouFurMerchant_00511",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "custom/005/HouFurMerchant_00511#TEXT_HOUFURMERCHANT_00511_CALL_RETAINER_FAILED", "hash": "7C458AA95A9C473D", "target": "Seu ajudante não respondeu." },
     { "gameKey": "custom/005/HouFurMerchant_00511#TEXT_HOUFURMERCHANT_00511_CALL_FAILED_NO_CHARGE", "hash": "305D020EE3225631", "target": "O ajudante responsável por este manequim foi dispensado. Para usar o manequim, coloque-o novamente e designe outro ajudante." },

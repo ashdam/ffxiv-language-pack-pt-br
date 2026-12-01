@@ -1,6 +1,6 @@
 {
   "conversation": "custom/006/CtsMycExorcismTrade_00679",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "custom/006/CtsMycExorcismTrade_00679#TEXT_CTSMYCEXORCISMTRADE_00679_RESISTANCESUPPLY_000_000", "hash": "FF2C9A3EB88E1A72", "target": "Peço desculpas, <if(gnum4,senhorita,senhor)>, mas precisamos conferir nosso estoque antes de solicitar mais contribuições." },
     { "gameKey": "custom/006/CtsMycExorcismTrade_00679#TEXT_CTSMYCEXORCISMTRADE_00679_Q1_000_000", "hash": "A3FA4D6DD0A9BD5C", "target": "O que você quer fazer? (Bozjan Clusters: <num(lnum1)>)" },

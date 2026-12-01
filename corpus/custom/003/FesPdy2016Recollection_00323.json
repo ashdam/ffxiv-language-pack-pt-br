@@ -1,6 +1,6 @@
 {
   "conversation": "custom/003/FesPdy2016Recollection_00323",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "custom/003/FesPdy2016Recollection_00323#TEXT_FESPDY2016RECOLLECTION_00323_ADORINGFAN_000_000", "hash": "8A35A0E73CDEDA8F", "target": "Reconheço quem é fã quando vejo! Você também não ama, ama, <italic(1)>ama<italic(0)> as Aves Canoras?" },
     { "gameKey": "custom/003/FesPdy2016Recollection_00323#TEXT_FESPDY2016RECOLLECTION_00323_ADORINGFAN_000_001", "hash": "19A96721F75CE568", "target": "Já que somos aves da mesma plumagem, vou contar um segredo. Gosto tanto delas que decorei cada palavra e cada gesto. Até sei imitar as vozes delas! He he! Acha que não tenho talento?! Você me subestima, <if(gnum4,senhora,senhor)>!" },

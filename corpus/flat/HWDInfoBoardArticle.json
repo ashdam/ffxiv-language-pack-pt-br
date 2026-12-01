@@ -1,6 +1,6 @@
 {
   "sheet": "HWDInfoBoardArticle",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "HWDInfoBoardArticle#12", "hash": "CB7DD813D0632DD3", "target": "<switch(lnum1,Praça do Mendigo: 1ª etapa,Nº 1 - Praça do Mendigo: 1ª etapa)>" },
     { "gameKey": "HWDInfoBoardArticle#13", "hash": "2F91AAD02B21194E", "target": "<switch(lnum1,Obras coletivas da 1ª etapa,Nº 2 - Obras coletivas da 1ª etapa)>" },

@@ -1,6 +1,6 @@
 {
   "conversation": "custom/001/FesXmsShop2013_00142",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "custom/001/FesXmsShop2013_00142#TEXT_FESXMSSHOP2013_00142_SEIBOH_000_000", "hash": "E769A7A0E7F2B685", "target": "Bom dia, <if(gnum4,senhorita,senhor)>. Espero que a Celebração da Luz Estelar deste ano tenha transcorrido bem para você." },
     { "gameKey": "custom/001/FesXmsShop2013_00142#TEXT_FESXMSSHOP2013_00142_SEIBOH_000_001", "hash": "629932BC40501342", "target": "A Guilda dos Aventureiros me enviou para supervisionar os festejos deste ano. Tínhamos uma surpresa para as crianças, mas receio que nossos planos não se concretizem." },

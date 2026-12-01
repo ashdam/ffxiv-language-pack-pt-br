@@ -1,6 +1,6 @@
 {
   "conversation": "custom/007/CtsMjiEntrance_00798",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "custom/007/CtsMjiEntrance_00798#TEXT_CTSMJIENTRANCE_00798_BARDIN_000_000", "hash": "3D06F797198F019B", "target": "Ora, <if(gnum4,moça,rapaz)>! Pra onde posso levar você?" },
     { "gameKey": "custom/007/CtsMjiEntrance_00798#TEXT_CTSMJIENTRANCE_00798_SYSTEM_000_020", "hash": "993BE6DCD5FF5AC7", "target": "Você precisa voltar ao seu mundo de origem para viajar ao seu santuário insular." },

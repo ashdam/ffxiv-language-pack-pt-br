@@ -1,6 +1,6 @@
 {
   "conversation": "custom/006/CtsHwdSkyIsland_00636",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "custom/006/CtsHwdSkyIsland_00636#TEXT_CTSHWDSKYISLAND_00636_AURVAEL_000_000", "hash": "5B5404BC22A8DB63", "target": "Ora, ora, se não é <split(<string(gstr1)>, ,1)>! Só o destino explica que nossos caminhos se cruzem aqui!" },
     { "gameKey": "custom/006/CtsHwdSkyIsland_00636#TEXT_CTSHWDSKYISLAND_00636_AURVAEL_000_010", "hash": "0DDDA40275E21A3F", "target": "Escute bem, <if(gnum4,minha cara,meu caro)>. Infelizmente, nossas expedições ao Diadema tinham sido suspensas. Mas, ao contribuir para a reconstrução da nossa nação, encontramos um jeito de continuar nossa grande empreitada!" },

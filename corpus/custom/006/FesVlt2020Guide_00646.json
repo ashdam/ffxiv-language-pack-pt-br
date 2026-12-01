@@ -1,6 +1,6 @@
 {
   "conversation": "custom/006/FesVlt2020Guide_00646",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "custom/006/FesVlt2020Guide_00646#TEXT_FESVLT2020GUIDE_00646_MAIDVLT00646_000_000", "hash": "DC90481F787F8CB6", "target": "<if([gnum11<12],<if([gnum11<4],Boa noite,Bom dia)>,<if([gnum11<17],Boa tarde,Boa noite)>)>! Que as flores do amor sempre desabrochem em seu coração! Se quiser saber mais sobre as festividades do Dia de Valentione, não hesite em perguntar. Terei o maior prazer em contar tudo o que sei." },
     { "gameKey": "custom/006/FesVlt2020Guide_00646#TEXT_FESVLT2020GUIDE_00646_Q1_000_001", "hash": "A9E36BC1F4909451", "target": "O que você vai perguntar?" },

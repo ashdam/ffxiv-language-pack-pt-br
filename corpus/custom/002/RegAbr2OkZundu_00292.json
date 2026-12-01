@@ -1,6 +1,6 @@
 {
   "conversation": "custom/002/RegAbr2OkZundu_00292",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "custom/002/RegAbr2OkZundu_00292#TEXT_REGABR2OKZUNDU_00292_GONAVANU_100_000", "hash": "F76245C91C9A9624", "target": "Ah, <if(gnum4,a de baixo,o de baixo)> não tem penas! Uma visita assim anuncia uma tempestade de mudanças." },
     { "gameKey": "custom/002/RegAbr2OkZundu_00292#TEXT_REGABR2OKZUNDU_00292_GONAVANU_000_000", "hash": "DB3539C51FC6F517", "target": "<if(gnum4,A de baixo,O de baixo)> chega na hora certa. Veja os jovens Vanu Vanu dançarem com a força do trovão, como sanuwas em voo! A cultura de Ok' Zundu é rica como terra depois das chuvas de verão. <if(gnum4,A de baixo,O de baixo)> quer saber mais?" },

@@ -1,6 +1,6 @@
 {
   "conversation": "custom/004/RegHin3ShiokazeHostelry_00405",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "custom/004/RegHin3ShiokazeHostelry_00405#TEXT_REGHIN3SHIOKAZEHOSTELRY_00405_KOTOKAZE_000_000", "hash": "7087079AF0B3B0E1", "target": "<if([gnum11<12],<if([gnum11<4],Boa noite,Bom dia)>,<if([gnum11<17],Boa tarde,Boa noite)>)>, <if(gnum4,senhora,senhor)>. Posso servir uma bebida? Garanto que, seja o que for que quiser, eu tenho ou consigo arranjar rapidinho." },
     { "gameKey": "custom/004/RegHin3ShiokazeHostelry_00405#TEXT_REGHIN3SHIOKAZEHOSTELRY_00405_Q1_000_000", "hash": "B707D071F5AAEF47", "target": "O que você vai perguntar?" },

@@ -1,6 +1,6 @@
 {
   "conversation": "custom/006/CtsHwdCrafterSupply_00649",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "custom/006/CtsHwdCrafterSupply_00649#TEXT_CTSHWDCRAFTERSUPPLY_00649_POTKIN_000_000", "hash": "A3F37935DA3EC51F", "target": "<if(gnum4,M-Minha senhora,M-Meu senhor)> <split(<string(gstr1)>, ,1)>! Veio inspecionar a reconstrução? Seja como for, sua visita nos honra!" },
     { "gameKey": "custom/006/CtsHwdCrafterSupply_00649#TEXT_CTSHWDCRAFTERSUPPLY_00649_POTKIN_010_000", "hash": "F63F994F33E44A74", "target": "Ah, <if(gnum4,minha senhora,meu senhor)> <split(<string(gstr1)>, ,1)>! O mestre de obras comentou que você viria nos ajudar. Terei prazer em explicar o trabalho!" },

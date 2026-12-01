@@ -1,6 +1,6 @@
 {
   "conversation": "custom/006/FesEstAddBunny_00665",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "custom/006/FesEstAddBunny_00665#TEXT_FESESTADDBUNNY_00665_GENBU_000_050", "hash": "463813FDB0F37086", "target": "Ah, <if(gnum4,minha amiga,meu amigo)>! Que bom ver você de novo! Como tem passado? Pouca coisa mudou comigo desde a última vez. O Genbu, como deve imaginar, continua um mestre exigente..." },
     { "gameKey": "custom/006/FesEstAddBunny_00665#TEXT_FESESTADDBUNNY_00665_GENBU_000_051", "hash": "3D988D935A42E3DB", "target": "(-Voz anciã-)Eu <italic(1)>sou<italic(0)>, Soroban? Não dei permissão para você sair do templo e saltitar por aí nessa fantasia ridícula de coelho? Pois já estou começando a me arrepender. Nesse ritmo, vai levar mil anos até você poder me suceder!" },
