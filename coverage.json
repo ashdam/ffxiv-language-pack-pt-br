@@ -1,9 +1,9 @@
 {
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "translated": 814927,
   "total": 817183,
   "percent": 99.7,
-  "chars": 60797486,
+  "chars": 60797382,
   "unresolved": 5785,
   "groups": [
     {
@@ -131,8 +131,8 @@
     {
       "expansion": null,
       "content": "No English to translate",
-      "translated": 10594,
-      "total": 12710
+      "translated": 10593,
+      "total": 12712
     },
     {
       "expansion": null,
@@ -31513,10 +31513,10 @@
         "total": 67712,
         "translated": 67712,
         "pending": 0,
-        "stale": 0,
+        "stale": 1,
         "excluded": 1308,
         "excludedTranslated": 1308,
-        "chars": 5001255,
+        "chars": 5001151,
         "percent": 100
       },
       "children": [
@@ -31975,10 +31975,10 @@
             "total": 65779,
             "translated": 65779,
             "pending": 0,
-            "stale": 0,
+            "stale": 1,
             "excluded": 1241,
             "excludedTranslated": 1241,
-            "chars": 4909934,
+            "chars": 4909830,
             "percent": 100
           },
           "children": [
@@ -32010,10 +32010,10 @@
                 "total": 14882,
                 "translated": 14882,
                 "pending": 0,
-                "stale": 0,
+                "stale": 1,
                 "excluded": 698,
                 "excludedTranslated": 698,
-                "chars": 538186,
+                "chars": 538082,
                 "percent": 100
               },
               "children": []
@@ -52010,8 +52010,8 @@
         "translated": 17222,
         "pending": 0,
         "stale": 0,
-        "excluded": 241,
-        "excludedTranslated": 240,
+        "excluded": 243,
+        "excludedTranslated": 239,
         "chars": 1179581,
         "percent": 100
       },
@@ -52056,8 +52056,8 @@
             "translated": 6353,
             "pending": 0,
             "stale": 0,
-            "excluded": 240,
-            "excludedTranslated": 240,
+            "excluded": 242,
+            "excludedTranslated": 239,
             "chars": 265096,
             "percent": 100
           },
@@ -52307,8 +52307,8 @@
                 "translated": 1638,
                 "pending": 0,
                 "stale": 0,
-                "excluded": 200,
-                "excludedTranslated": 200,
+                "excluded": 202,
+                "excludedTranslated": 199,
                 "chars": 22733,
                 "percent": 100
               },
