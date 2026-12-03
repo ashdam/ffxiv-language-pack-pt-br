@@ -2,7 +2,7 @@
   "conversation": "quest/026/StmBdz221_02693",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/026/StmBdz221_02693#TEXT_STMBDZ221_02693_SEQ_00", "hash": "E58A336AE45F98FE", "target": "O Kojin esguio procura <if(gnum4,uma mulher leve nos pés,um homem leve nos pés)>." },
+    { "gameKey": "quest/026/StmBdz221_02693#TEXT_STMBDZ221_02693_SEQ_00", "hash": "E58A336AE45F98FE", "target": "O Kojin esguio procura <if(gnum4,uma aventureira ágil e ligeira,um aventureiro ágil e ligeiro)>." },
     { "gameKey": "quest/026/StmBdz221_02693#TEXT_STMBDZ221_02693_SEQ_01", "hash": "AD923A0690E3153B", "target": "Fale com o Kojin esguio." },
     { "gameKey": "quest/026/StmBdz221_02693#TEXT_STMBDZ221_02693_SEQ_02", "hash": "25BB2AEB3E7B6E04", "target": "Pule até o primeiro platô." },
     { "gameKey": "quest/026/StmBdz221_02693#TEXT_STMBDZ221_02693_SEQ_03", "hash": "CAAD664CA017E647", "target": "Pule até o segundo platô." },

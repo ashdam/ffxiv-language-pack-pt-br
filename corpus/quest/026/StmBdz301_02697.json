@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/026/StmBdz301_02697#TEXT_STMBDZ301_02697_SEQ_00", "hash": "129D676ED78E2E04", "target": "Seizau precisa da ajuda de <if(gnum4,uma mulher,um homem)> com olhos atentos e reflexos rápidos." },
-    { "gameKey": "quest/026/StmBdz301_02697#TEXT_STMBDZ301_02697_TODO_00", "hash": "1FD38A89F5D2E2AF", "target": "Obter cortes de carne de peito de calau-rubi dos calaus-rubi" },
-    { "gameKey": "quest/026/StmBdz301_02697#TEXT_STMBDZ301_02697_TODO_01", "hash": "5D48552101A110D1", "target": "Entregar os cortes de carne de peito de ruby hornbill a Seizau" },
+    { "gameKey": "quest/026/StmBdz301_02697#TEXT_STMBDZ301_02697_TODO_00", "hash": "1FD38A89F5D2E2AF", "target": "Abater calaus-rubi para obter seus peitos" },
+    { "gameKey": "quest/026/StmBdz301_02697#TEXT_STMBDZ301_02697_TODO_01", "hash": "5D48552101A110D1", "target": "Entregar os peitos de calau-rubi a Seizau" },
     { "gameKey": "quest/026/StmBdz301_02697#TEXT_STMBDZ301_02697_SEIZAU_000_000", "hash": "1669F37F0085D19B", "target": "A julgar pela sua pele bronzeada, você veio do mundo lá em cima. Infelizmente para você, somos uma comunidade muito unida e autossuficiente e não temos trabalho para gente de fora." },
     { "gameKey": "quest/026/StmBdz301_02697#TEXT_STMBDZ301_02697_SEIZAU_000_001", "hash": "433CE0648B5D76B8", "target": "Ah, espere, talvez isso não seja bem verdade. Acabei de pensar em uma tarefa que só alguém como você pode realizar. Me diga, você tem jeito para caçar aves?" },
     { "gameKey": "quest/026/StmBdz301_02697#TEXT_STMBDZ301_02697_SEIZAU_000_002", "hash": "336822D84CF1457E", "target": "Muito bem! Nesse caso, gostaria que me trouxesse a carne do peito de três calaus-rubi." },

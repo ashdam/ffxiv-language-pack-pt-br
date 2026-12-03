@@ -2,7 +2,7 @@
   "conversation": "custom/003/RegRoc2SkyIslandShop_00312",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "custom/003/RegRoc2SkyIslandShop_00312#TEXT_REGROC2SKYISLANDSHOP_00312_JAQUOINIE_000_000", "hash": "3B451FB0BB6886BB", "target": "Vai se inscrever para a próxima missão? Se for, vai precisar apresentar o comprovante de compra de um tanque de cerúleo." },
+    { "gameKey": "custom/003/RegRoc2SkyIslandShop_00312#TEXT_REGROC2SKYISLANDSHOP_00312_JAQUOINIE_000_000", "hash": "3B451FB0BB6886BB", "target": "Vai se inscrever para a próxima missão? Se for, vai precisar apresentar o comprovante de compra de um tanque de ceruleum." },
     { "gameKey": "custom/003/RegRoc2SkyIslandShop_00312#TEXT_REGROC2SKYISLANDSHOP_00312_JAQUOINIE_000_010", "hash": "E170CB1713ADBDD7", "target": "...Ah, mil perdões, <if(gnum4,senhorita,senhor)>. Devido aos perigos que nossos grupos costumam enfrentar nessas expedições, só podemos aceitar as pessoas mais experientes." },
     { "gameKey": "custom/003/RegRoc2SkyIslandShop_00312#TEXT_REGROC2SKYISLANDSHOP_00312_SYSTEM_000_011", "hash": "5531030969E25F99", "target": "Para partir numa missão exploratória ishgardiana, você e seu grupo precisam cumprir os requisitos a seguir." },
     { "gameKey": "custom/003/RegRoc2SkyIslandShop_00312#TEXT_REGROC2SKYISLANDSHOP_00312_SYSTEM_000_012", "hash": "FB2BE5D9D30BE9CF", "target": "※Você precisa ter concluído a missão do cenário principal “Rumo aos céus”." },

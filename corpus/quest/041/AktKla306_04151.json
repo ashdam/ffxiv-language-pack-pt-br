@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_SEQ_00", "hash": "AB3D119C4DCEE7D1", "target": "Debroye está desesperada." },
-    { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_SEQ_01", "hash": "7F13ABA7A4B80A69", "target": "Debroye pediu que você preparasse pinches of ascorbic additive.<br><br>※O valor mínimo de collectability para esta entrega é 160. Entregar itens com valor de 340 ou mais renderá recompensas maiores." },
-    { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_SEQ_02", "hash": "F0D59B64746E6587", "target": "Você entrega o ascorbic additive a uma Debroye extasiada. A versão atual do pão de Mervyn é um sucesso delicioso, e ela insiste que você esteja presente quando o Fórum for avaliá-lo." },
-    { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_TODO_00", "hash": "8C20F486BDD8F765", "target": "Entregar pinches of ascorbic additive a Debroye" },
+    { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_SEQ_01", "hash": "7F13ABA7A4B80A69", "target": "Debroye pediu que você preparasse pitadas de aditivo ascórbico.<br><br>※O valor de coleção mínimo para esta entrega é 160. Entregar itens com valor de 340 ou mais renderá recompensas maiores." },
+    { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_SEQ_02", "hash": "F0D59B64746E6587", "target": "Você entrega o aditivo ascórbico a uma Debroye extasiada. A versão atual do pão de Mervyn é um sucesso delicioso, e ela insiste que você esteja presente quando o Fórum for avaliá-lo." },
+    { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_TODO_00", "hash": "8C20F486BDD8F765", "target": "Entregar pitadas de aditivo ascórbico a Debroye" },
     { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_DEBROYE_000_000", "hash": "86688987F83BBC34", "target": "Ah, <split(<string(gstr1)>, ,1)>..." },
     { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_DEBROYE_100_000", "hash": "2A88CF9281CC2E6B", "target": "Venho tentando sem parar produzir aquele ácido ascórbico." },
     { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_DEBROYE_000_001", "hash": "8B00508B95BB0882", "target": "Fiz exatamente o que Jalvaaz ensinou, segui cada passo à risca, mas tudo termina em fracasso." },
@@ -37,7 +37,7 @@
     { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_DEBROYE_100_034", "hash": "2367D5B2A3CFC0E5", "target": "Sabor, textura, aroma, sem falar no equilíbrio perfeito de nutrientes." },
     { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_DEBROYE_000_035", "hash": "DA8BFE1A5DB6B5F2", "target": "E é a você que devo agradecer por essa conquista deliciosa!" },
     { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_DEBROYE_000_036", "hash": "F3E0C812E60DFC98", "target": "Sim, acredito que a versão atual do pão de Mervyn tem boas chances de conquistar o Fórum. Você <italic(1)>vai<italic(0)> à avaliação, não vai? Na verdade, faço questão!" },
-    { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_SYSTEM_000_037", "hash": "90256E6CCD5A00B0", "target": "Debroye está empolgada com seus esforços. Agora ela considera você <colortype(500)><edgecolortype(501)><if(gnum4,uma,um)> Consummate Baker<edgecolortype(0)><colortype(0)>!" },
-    { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_SYSTEM_000_040", "hash": "D41F427ECFEF7EB0", "target": "O próximo pedido estará disponível com Debroye ao alcançar o nível 90 como Alchemist ou Culinarian." }
+    { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_SYSTEM_000_037", "hash": "90256E6CCD5A00B0", "target": "Debroye está empolgada com seus esforços. Agora ela considera você <colortype(500)><edgecolortype(501)><if(gnum4,uma padeira,um padeiro)> de primeira<edgecolortype(0)><colortype(0)>!" },
+    { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_SYSTEM_000_040", "hash": "D41F427ECFEF7EB0", "target": "O próximo pedido estará disponível com Debroye ao alcançar o nível 90 em uma destas classes: alquimista ou cozinheiro." }
   ]
 }

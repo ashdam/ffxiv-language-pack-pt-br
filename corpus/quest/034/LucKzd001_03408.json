@@ -2,7 +2,7 @@
   "conversation": "quest/034/LucKzd001_03408",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/034/LucKzd001_03408#TEXT_LUCKZD001_03408_SEQ_00", "hash": "42408B9DA87401D1", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Quest Sync<edgecolortype(0)><colortype(0)><br>Iala Oul precisa de ajuda para reencontrar seu porxie familiar." },
+    { "gameKey": "quest/034/LucKzd001_03408#TEXT_LUCKZD001_03408_SEQ_00", "hash": "42408B9DA87401D1", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Sincronização de missão<edgecolortype(0)><colortype(0)><br>Iala Oul precisa de ajuda para reencontrar seu porxie familiar." },
     { "gameKey": "quest/034/LucKzd001_03408#TEXT_LUCKZD001_03408_TODO_00", "hash": "8A163AC4FDF258A9", "target": "Usar o perfume apetitoso em si e encontrar o porxie familiar" },
     { "gameKey": "quest/034/LucKzd001_03408#TEXT_LUCKZD001_03408_TODO_01", "hash": "414D02F9247E211C", "target": "Capturar o porxie familiar" },
     { "gameKey": "quest/034/LucKzd001_03408#TEXT_LUCKZD001_03408_TODO_02", "hash": "D10CF2CDC7469857", "target": "Entregar o porxie familiar a Iala Oul" },

@@ -2,9 +2,9 @@
   "conversation": "quest/046/BanLop111_04697",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/046/BanLop111_04697#TEXT_BANLOP111_04697_SEQ_00", "hash": "FBF51AB62A62827A", "target": "Managingway precisa de alguém para recuperar uma máquina em fuga.<br><br>※A dificuldade desta missão foi ajustada ao seu nível atual. Além disso, só é possível avançar com a mesma classe ou job com que você aceitou a missão." },
+    { "gameKey": "quest/046/BanLop111_04697#TEXT_BANLOP111_04697_SEQ_00", "hash": "FBF51AB62A62827A", "target": "Managingway precisa de alguém para recuperar uma máquina em fuga.<br><br>※A dificuldade desta missão foi ajustada ao seu nível atual. Além disso, só é possível avançar com a mesma classe ou profissão com que você aceitou a missão." },
     { "gameKey": "quest/046/BanLop111_04697#TEXT_BANLOP111_04697_TODO_00", "hash": "137F2A6C2632AD16", "target": "Procurar o protótipo de unidade de apoio perto do Último Olhar de Heimdall" },
-    { "gameKey": "quest/046/BanLop111_04697#TEXT_BANLOP111_04697_TODO_01", "hash": "1B5B73E2D3E46236", "target": "Entregar o protótipo de unidade de apoio a Managingway" },
+    { "gameKey": "quest/046/BanLop111_04697#TEXT_BANLOP111_04697_TODO_01", "hash": "1B5B73E2D3E46236", "target": "Entregar o protótipo de auxiliar a Managingway" },
     { "gameKey": "quest/046/BanLop111_04697#TEXT_BANLOP111_04697_MANAGINGWAY_000_000", "hash": "D1805DE5DDFFFB46", "target": "Inventingway fez um chamado de emergência! Uma das unidades de apoio que está desenvolvendo saiu em disparada sem aviso." },
     { "gameKey": "quest/046/BanLop111_04697#TEXT_BANLOP111_04697_MANAGINGWAY_000_001", "hash": "031CC6E355FB2C77", "target": "Inventingway fez um chamado de emergência! Outra de suas unidades de apoio saiu em disparada sem aviso." },
     { "gameKey": "quest/046/BanLop111_04697#TEXT_BANLOP111_04697_MANAGINGWAY_000_002", "hash": "975AEE5C233644B4", "target": "Rastreamos a máquina até o Último Olhar de Heimdall, onde se sabe que armas alaganas mortíferas rondam." },

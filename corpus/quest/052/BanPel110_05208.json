@@ -2,7 +2,7 @@
   "conversation": "quest/052/BanPel110_05208",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/052/BanPel110_05208#TEXT_BANPEL110_05208_SEQ_00", "hash": "31E34B4807F0FD84", "target": "Yubli quer fazer uma pesquisa com os clientes.<br><br>※A dificuldade desta missão foi ajustada ao seu nível atual. Além disso, você deve prosseguir com a mesma classe ou job com que aceitou a missão." },
+    { "gameKey": "quest/052/BanPel110_05208#TEXT_BANPEL110_05208_SEQ_00", "hash": "31E34B4807F0FD84", "target": "Yubli quer fazer uma pesquisa com os clientes.<br><br>※A dificuldade desta missão foi ajustada ao seu nível atual. Além disso, você deve prosseguir com a mesma classe ou profissão com que aceitou a missão." },
     { "gameKey": "quest/052/BanPel110_05208#TEXT_BANPEL110_05208_TODO_00", "hash": "46AE641F73ED354E", "target": "Falar com os turistas em Ok'hanu e reunir as respostas à pesquisa de Yubli" },
     { "gameKey": "quest/052/BanPel110_05208#TEXT_BANPEL110_05208_TODO_01", "hash": "9F455C2CB6DCAC53", "target": "Entregar as respostas da pesquisa a Yubli" },
     { "gameKey": "quest/052/BanPel110_05208#TEXT_BANPEL110_05208_YUBLI_000_001", "hash": "4F6923D61B00DC03", "target": "A opinião dos clientes é essencial para qualquer empresa que queira melhorar seus serviços. Se tiver um tempo livre, gostaria que você me ajudasse a fazer uma pesquisa com nossos visitantes!" },

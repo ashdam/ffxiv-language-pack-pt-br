@@ -9,10 +9,10 @@
     { "gameKey": "quest/052/KinGsf103_05241#TEXT_KINGSF103_05241_WAWLIKA_000_002", "hash": "41D7ACF1E1A60D20", "target": "Enfim, você vai encontrar ele lá na Estação de Shaaloani. Boa viagem!" },
     { "gameKey": "quest/052/KinGsf103_05241#TEXT_KINGSF103_05241_WAWLIKA_000_010", "hash": "D92F3E24648AACC9", "target": "Sinto muito, <if(gnum4,amiga,amigo)>, mas Zawpya não me disse por que pediu para falar com você. Ele deve estar na estação." },
     { "gameKey": "quest/052/KinGsf103_05241#TEXT_KINGSF103_05241_ZAWPYA_000_020", "hash": "67727349ABD3544F", "target": "<split(<string(gstr1)>, ,1)>! Chegou na hora certa. É que estou com um problema..." },
-    { "gameKey": "quest/052/KinGsf103_05241#TEXT_KINGSF103_05241_ZAWPYA_000_021", "hash": "CF92058083EF9AEA", "target": "É a Dawnblazer. Sei que ela explodiu no cumprimento do dever, mas, por mais que tente, não consigo tirar aquele anjo blindado da cabeça!" },
+    { "gameKey": "quest/052/KinGsf103_05241#TEXT_KINGSF103_05241_ZAWPYA_000_021", "hash": "CF92058083EF9AEA", "target": "É a Desbravadora da Aurora. Sei que ela explodiu no cumprimento do dever, mas, por mais que tente, não consigo tirar aquele anjo blindado da cabeça!" },
     { "gameKey": "quest/052/KinGsf103_05241#TEXT_KINGSF103_05241_ZAWPYA_000_022", "hash": "F35ED117AD58D7E6", "target": "Depois que ela entrou na conversa outro dia, reacendeu uma chama em mim. Uma coisa levou a outra, e acabei costurando algo inspirado no desenho dela." },
     { "gameKey": "quest/052/KinGsf103_05241#TEXT_KINGSF103_05241_ZAWPYA_000_023", "hash": "A741160B0B692560", "target": "Sei que deve parecer loucura, <split(<string(gstr1)>, ,1)>, mas eu adoraria dar este conjunto a você!" },
     { "gameKey": "quest/052/KinGsf103_05241#TEXT_KINGSF103_05241_ZAWPYA_000_024", "hash": "82EE8F47233DD2DE", "target": "(E, se não for do seu agrado, talvez possa dar um jeito discreto de perguntar a Nitowikwe o que ela acha dele...?)" },
-    { "gameKey": "quest/052/KinGsf103_05241#TEXT_KINGSF103_05241_ZAWPYA_000_025", "hash": "C2B87C922F84E886", "target": "Pense nisso, está bem? Juntos, podemos manter a memória dela viva. Por meio de nós, a Dawnblazer continuará nos trilhos!" }
+    { "gameKey": "quest/052/KinGsf103_05241#TEXT_KINGSF103_05241_ZAWPYA_000_025", "hash": "C2B87C922F84E886", "target": "Pense nisso, está bem? Juntos, podemos manter a memória dela viva. Por meio de nós, a Desbravadora da Aurora continuará nos trilhos!" }
   ]
 }

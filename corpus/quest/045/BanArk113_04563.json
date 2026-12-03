@@ -2,11 +2,11 @@
   "conversation": "quest/045/BanArk113_04563",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/045/BanArk113_04563#TEXT_BANARK113_04563_SEQ_00", "hash": "6A587633715020BF", "target": "Maru parece incomodado com uma planta de cheiro forte.<br><br>※A dificuldade desta missão foi sincronizada com seu nível atual. Além disso, só é possível avançar com a mesma classe ou job usada ao aceitar a missão." },
+    { "gameKey": "quest/045/BanArk113_04563#TEXT_BANARK113_04563_SEQ_00", "hash": "6A587633715020BF", "target": "Maru parece incomodado com uma planta de cheiro forte.<br><br>※A dificuldade desta missão foi sincronizada com seu nível atual. Além disso, só é possível avançar com a mesma classe ou profissão usada ao aceitar a missão." },
     { "gameKey": "quest/045/BanArk113_04563#TEXT_BANARK113_04563_TODO_00", "hash": "BB260E0CA9B46EA0", "target": "Usar o antídoto de Daemir na semente de asvattha" },
     { "gameKey": "quest/045/BanArk113_04563#TEXT_BANARK113_04563_TODO_01", "hash": "563DBAC6B6974DDF", "target": "Extrair a semente de asvattha" },
     { "gameKey": "quest/045/BanArk113_04563#TEXT_BANARK113_04563_TODO_02", "hash": "FC49D7E867E96710", "target": "Entregar a semente de asvattha a Maru" },
-    { "gameKey": "quest/045/BanArk113_04563#TEXT_BANARK113_04563_MARU_000_001", "hash": "81781AFC2D838FE6", "target": "<split(<string(gstr1)>, ,1)>! Tem um asvattha crescendo perto de Pavana's Remorse que eu queria cortar pela raiz. Ou pela semente, no caso." },
+    { "gameKey": "quest/045/BanArk113_04563#TEXT_BANARK113_04563_MARU_000_001", "hash": "81781AFC2D838FE6", "target": "<split(<string(gstr1)>, ,1)>! Tem um asvattha crescendo perto do Remorso de Pavana que eu queria cortar pela raiz. Ou pela semente, no caso." },
     { "gameKey": "quest/045/BanArk113_04563#TEXT_BANARK113_04563_MARU_000_002", "hash": "B5E7CE730572E4AE", "target": "Normalmente, mandaríamos alguém queimar. Nossa selva já tem dessas coisas se remexendo por todo lado." },
     { "gameKey": "quest/045/BanArk113_04563#TEXT_BANARK113_04563_MARU_000_003", "hash": "5E06B0FD09378C63", "target": "Só que, dessa vez, soube que um dos cozinheiros quer usar pra... bem, só de pensar me dá arrepios. Enfim, pode ir lá buscar pra mim?" },
     { "gameKey": "quest/045/BanArk113_04563#TEXT_BANARK113_04563_MARU_000_004", "hash": "84A66805305F464E", "target": "Sementes de asvattha são cobertas de veneno, então você precisa encharcar com este antídoto primeiro. Tenta trazer inteira, mas sem perder uma mão no processo." },

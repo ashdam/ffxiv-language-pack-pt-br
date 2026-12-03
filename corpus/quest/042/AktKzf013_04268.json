@@ -2,10 +2,10 @@
   "conversation": "quest/042/AktKzf013_04268",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/042/AktKzf013_04268#TEXT_AKTKZF013_04268_SEQ_00", "hash": "23C80861A5628827", "target": "<colortype(508)><edgecolortype(509)> Quest Sync<edgecolortype(0)><colortype(0)><br>O langur hanuman acena para você com intenções incertas." },
+    { "gameKey": "quest/042/AktKzf013_04268#TEXT_AKTKZF013_04268_SEQ_00", "hash": "23C80861A5628827", "target": "<colortype(508)><edgecolortype(509)> Sincronização de missão<edgecolortype(0)><colortype(0)><br>O langur hanuman acena para você com intenções incertas." },
     { "gameKey": "quest/042/AktKzf013_04268#TEXT_AKTKZF013_04268_TODO_00", "hash": "5FFC83822B3F66E2", "target": "Falar com o langur hanuman estranho e segui-lo" },
-    { "gameKey": "quest/042/AktKzf013_04268#TEXT_AKTKZF013_04268_TODO_01", "hash": "167198088F640C13", "target": "Ajudar a Auri woman" },
-    { "gameKey": "quest/042/AktKzf013_04268#TEXT_AKTKZF013_04268_TODO_02", "hash": "55047EC1906167EF", "target": "Falar com a Auri woman" },
+    { "gameKey": "quest/042/AktKzf013_04268#TEXT_AKTKZF013_04268_TODO_01", "hash": "167198088F640C13", "target": "Ajudar a mulher Au Ra" },
+    { "gameKey": "quest/042/AktKzf013_04268#TEXT_AKTKZF013_04268_TODO_02", "hash": "55047EC1906167EF", "target": "Falar com a mulher Au Ra" },
     { "gameKey": "quest/042/AktKzf013_04268#TEXT_AKTKZF013_04268_HANUMAN04268_000_000", "hash": "29F1AEC087DE6230", "target": "\\<guincho> \\<guincho> Hiii!" },
     { "gameKey": "quest/042/AktKzf013_04268#TEXT_AKTKZF013_04268_HANUMAN04268_000_001", "hash": "31E14B64C304FD6D", "target": "\\<guincho> \\<guincho> Hiiihii!" },
     { "gameKey": "quest/042/AktKzf013_04268#TEXT_AKTKZF013_04268_SYSTEM_000_001", "hash": "911717D86B7D527C", "target": "Parece que esta criatura quer que você a siga. Que mal pode haver nisso?" },
@@ -23,7 +23,7 @@
     { "gameKey": "quest/042/AktKzf013_04268#TEXT_AKTKZF013_04268_WOMAN_000_035", "hash": "E0D3736DC9FE0C41", "target": "Não devemos ficar aqui, pois nenhum lugar fora dos portões do vilarejo é seguro. Acho que consigo voltar sozinha em segurança. Me procure lá, e vou recompensar você pelo que fez." },
     { "gameKey": "quest/042/AktKzf013_04268#TEXT_AKTKZF013_04268_WOMAN_000_040", "hash": "8F881D9229A41B6A", "target": "Ah, finalmente <if(gnum4,minha salvadora chegou,meu salvador chegou)>! Agora estou ótima, e tudo graças aos seus cuidados." },
     { "gameKey": "quest/042/AktKzf013_04268#TEXT_AKTKZF013_04268_WOMAN_000_041", "hash": "332AF77E33098404", "target": "E àquela criatura, é claro. Não a vejo desde que voltei para cá..." },
-    { "gameKey": "quest/042/AktKzf013_04268#TEXT_AKTKZF013_04268_WOMAN_000_042", "hash": "CE095B0DD77017F4", "target": "As lendas desta ilha dizem que os hanuman langur são servos das divindades e aparecem quando elas se dignam a mostrar interesse pelos assuntos mundanos. Acho que há alguma verdade nessas histórias." },
+    { "gameKey": "quest/042/AktKzf013_04268#TEXT_AKTKZF013_04268_WOMAN_000_042", "hash": "CE095B0DD77017F4", "target": "As lendas desta ilha dizem que os langures hanuman são servos das divindades e aparecem quando elas se dignam a mostrar interesse pelos assuntos mundanos. Acho que há alguma verdade nessas histórias." },
     { "gameKey": "quest/042/AktKzf013_04268#TEXT_AKTKZF013_04268_WOMAN_000_043", "hash": "B42EE6C010BDE1B5", "target": "Preciso lembrar de fazer uma oferenda quando puder. Mas, quanto à <italic(1)>sua<italic(0)> recompensa, por favor, aceite isto e saiba que nunca vou esquecer a bondade que me mostrou." }
   ]
 }

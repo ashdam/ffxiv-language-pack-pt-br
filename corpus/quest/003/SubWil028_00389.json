@@ -2,9 +2,9 @@
   "conversation": "quest/003/SubWil028_00389",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/003/SubWil028_00389#TEXT_SUBWIL028_00389_SEQ_00", "hash": "962197F7E66B6F95", "target": "Kekezani está fugindo do serviço e precisa de um bom chamado à realidade." },
-    { "gameKey": "quest/003/SubWil028_00389#TEXT_SUBWIL028_00389_SEQ_01", "hash": "AC7969A2302D5DC4", "target": "Depois de uma longa noite de farra, um exausto Kekezani perdeu a hora de novo. Em vez de chegar atrasado ao trabalho, decide voltar a dormir, mas antes pede que você entregue uma tabela de horários a Giginasu no Pátio de Manobras de Ul'dah, fora da cidade." },
-    { "gameKey": "quest/003/SubWil028_00389#TEXT_SUBWIL028_00389_SEQ_02", "hash": "59265ACA17CD7E6D", "target": "Confuso e irritado, Giginasu fica aliviado ao receber a tabela de horários. Parece que a falta de dedicação de Kekezani ao trabalho não é novidade, assim como o desprezo que Giginasu sente por ele." },
+    { "gameKey": "quest/003/SubWil028_00389#TEXT_SUBWIL028_00389_SEQ_00", "hash": "962197F7E66B6F95", "target": "Kekezani está matando serviço. Já passou da hora de acordá-lo." },
+    { "gameKey": "quest/003/SubWil028_00389#TEXT_SUBWIL028_00389_SEQ_01", "hash": "AC7969A2302D5DC4", "target": "Depois de uma longa noite de farra, Kekezani perdeu a hora de novo e está exausto. Em vez de chegar atrasado ao trabalho, decide voltar a dormir, mas antes pede que você entregue uma tabela de horários a Giginasu no Pátio de Manobras de Ul'dah, fora da cidade." },
+    { "gameKey": "quest/003/SubWil028_00389#TEXT_SUBWIL028_00389_SEQ_02", "hash": "59265ACA17CD7E6D", "target": "Confuso e irritado, Giginasu fica aliviado ao receber a tabela de horários. Ao que parece, faz tempo que Kekezani não leva o trabalho a sério e que Giginasu perdeu a paciência com ele." },
     { "gameKey": "quest/003/SubWil028_00389#TEXT_SUBWIL028_00389_TODO_00", "hash": "15D26BDCC800016B", "target": "Entregar a tabela de horários a Giginasu no Pátio de Manobras de Ul'dah" },
     { "gameKey": "quest/003/SubWil028_00389#TEXT_SUBWIL028_00389_KEKEZANI_000_1", "hash": "8154AAB2D64624E0", "target": "Mmm... Claro, querida. Pode vir dar uma voltinha..." },
     { "gameKey": "quest/003/SubWil028_00389#TEXT_SUBWIL028_00389_KEKEZANI_000_2", "hash": "E778F9DCB8DEF1CE", "target": "...Hein? Onde estou? Quem é você? E, mais importante, cadê ela?<br>...Ah, droga... Meu turno já começou?" },

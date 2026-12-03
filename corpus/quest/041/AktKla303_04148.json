@@ -3,15 +3,15 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/041/AktKla303_04148#TEXT_AKTKLA303_04148_SEQ_00", "hash": "0F8DFC3ADBFEA044", "target": "Debroye parece ter tido uma revelação." },
-    { "gameKey": "quest/041/AktKla303_04148#TEXT_AKTKLA303_04148_SEQ_01", "hash": "0804DD9879D637BE", "target": "Debroye pediu que você preparasse jars of panaloaf yeast.<br><br>※O valor mínimo de collectability para esta entrega é 140. Entregar itens com valor de 290 ou mais renderá recompensas maiores." },
-    { "gameKey": "quest/041/AktKla303_04148#TEXT_AKTKLA303_04148_SEQ_02", "hash": "7D7CDA34549D52C2", "target": "Você entrega a panaloaf yeast a Debroye. Como antes, ela pede algum tempo para pensar no problema atual: uma forma de dar um aroma irresistível à próxima fornada de pão." },
-    { "gameKey": "quest/041/AktKla303_04148#TEXT_AKTKLA303_04148_TODO_00", "hash": "1155E440B4938F49", "target": "Entregar jars of panaloaf yeast a Debroye" },
+    { "gameKey": "quest/041/AktKla303_04148#TEXT_AKTKLA303_04148_SEQ_01", "hash": "0804DD9879D637BE", "target": "Debroye pediu que você preparasse potes de fermento para pão completo.<br><br>※O valor de coleção mínimo para esta entrega é 140. Entregar itens com valor de 290 ou mais renderá recompensas maiores." },
+    { "gameKey": "quest/041/AktKla303_04148#TEXT_AKTKLA303_04148_SEQ_02", "hash": "7D7CDA34549D52C2", "target": "Você entrega o fermento para pão completo a Debroye. Como antes, ela pede algum tempo para pensar no problema atual: uma forma de dar um aroma irresistível à próxima fornada de pão." },
+    { "gameKey": "quest/041/AktKla303_04148#TEXT_AKTKLA303_04148_TODO_00", "hash": "1155E440B4938F49", "target": "Entregar potes de fermento para pão completo a Debroye" },
     { "gameKey": "quest/041/AktKla303_04148#TEXT_AKTKLA303_04148_DEBROYE_000_000", "hash": "1CDCC66100F852E0", "target": "Ah, <split(<string(gstr1)>, ,1)>, minha companhia no aperfeiçoamento do pão completo!" },
     { "gameKey": "quest/041/AktKla303_04148#TEXT_AKTKLA303_04148_DEBROYE_100_000", "hash": "6ECA1B9DBFD701C2", "target": "Estive pesquisando a textura e acho que descobri a causa do nosso problema farináceo." },
     { "gameKey": "quest/041/AktKla303_04148#TEXT_AKTKLA303_04148_DEBROYE_000_001", "hash": "A4B5FE80070C29D0", "target": "A resposta está na levedura. Parece que o açúcar do adoçante enfraqueceu seus efeitos habituais, impedindo que a massa crescesse por completo." },
     { "gameKey": "quest/041/AktKla303_04148#TEXT_AKTKLA303_04148_DEBROYE_000_002", "hash": "36E7F56BFE98F571", "target": "Isso significa que, se criarmos uma levedura mais adequada a massas adoçadas, nosso pão vai ficar tão úmido quanto quisermos!" },
     { "gameKey": "quest/041/AktKla303_04148#TEXT_AKTKLA303_04148_DEBROYE_000_003", "hash": "969205D85DD37341", "target": "Mas saber não é o mesmo que fazer. Embora eu entenda os princípios, formular uma levedura do zero está além das minhas habilidades atuais..." },
-    { "gameKey": "quest/041/AktKla303_04148#TEXT_AKTKLA303_04148_DEBROYE_000_004", "hash": "67FE2FB05A976D16", "target": "Mais uma vez, preciso que você nos ajude a “crescer” diante do desafio! Ahem, desculpe..." },
+    { "gameKey": "quest/041/AktKla303_04148#TEXT_AKTKLA303_04148_DEBROYE_000_004", "hash": "67FE2FB05A976D16", "target": "Mais uma vez, preciso que você nos ajude a “crescer” diante do desafio! A-ham, desculpe..." },
     { "gameKey": "quest/041/AktKla303_04148#TEXT_AKTKLA303_04148_DEBROYE_000_010", "hash": "012363632A85587E", "target": "Receio que nosso pão nunca alcance seu potencial se não resolvermos esse dilema fermentado..." },
     { "gameKey": "quest/041/AktKla303_04148#TEXT_AKTKLA303_04148_DEBROYE_000_020", "hash": "EF9FEF1EFAB78F53", "target": "Maravilha! Se meu raciocínio estiver certo, esta levedura deve ser compatível com nossa massa doce." },
     { "gameKey": "quest/041/AktKla303_04148#TEXT_AKTKLA303_04148_DEBROYE_000_021", "hash": "8F9B62827B61F671", "target": "Esta levedura parece bem potente! Pode confiar, depois das horas que passei olhando coisas assim durante meus estudos, a qualidade é evidente!" },
@@ -38,7 +38,7 @@
     { "gameKey": "quest/041/AktKla303_04148#TEXT_AKTKLA303_04148_DICKON_100_045", "hash": "E9013B5943740190", "target": "Se vocês compartilham o sonho de Mervyn, e acredito que sim, imploro que levem adiante seu legado!" },
     { "gameKey": "quest/041/AktKla303_04148#TEXT_AKTKLA303_04148_DEBROYE_000_046", "hash": "F1CF74FA7F9ABC9B", "target": "Depois de ouvir o mestre Dickon, estou mais determinada que nunca a criar um pão completo verdadeiramente perfeito!" },
     { "gameKey": "quest/041/AktKla303_04148#TEXT_AKTKLA303_04148_DEBROYE_000_047", "hash": "EA651D2B891E1D14", "target": "Como antes, me dê um tempo para pensar no problema, e depois podemos tentar dar um aroma irresistível à próxima fornada." },
-    { "gameKey": "quest/041/AktKla303_04148#TEXT_AKTKLA303_04148_SYSTEM_000_048", "hash": "0F2BBE95756CB3A8", "target": "Debroye está encantada com seus esforços. Agora ela considera você <colortype(500)><edgecolortype(501)><if(gnum4,uma,um)> Indispensable Baker<edgecolortype(0)><colortype(0)>!" },
-    { "gameKey": "quest/041/AktKla303_04148#TEXT_AKTKLA303_04148_SYSTEM_000_050", "hash": "E5E6D416531CD320", "target": "A próxima missão estará disponível com Debroye ao alcançar o nível 85 como Alchemist ou Culinarian." }
+    { "gameKey": "quest/041/AktKla303_04148#TEXT_AKTKLA303_04148_SYSTEM_000_048", "hash": "0F2BBE95756CB3A8", "target": "Debroye está encantada com seus esforços. Agora ela considera você <colortype(500)><edgecolortype(501)><if(gnum4,uma padeira,um padeiro)> indispensável<edgecolortype(0)><colortype(0)>!" },
+    { "gameKey": "quest/041/AktKla303_04148#TEXT_AKTKLA303_04148_SYSTEM_000_050", "hash": "E5E6D416531CD320", "target": "A próxima missão estará disponível com Debroye ao alcançar o nível 85 em uma destas classes: alquimista ou cozinheiro." }
   ]
 }

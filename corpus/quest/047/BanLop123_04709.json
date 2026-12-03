@@ -2,7 +2,7 @@
   "conversation": "quest/047/BanLop123_04709",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/047/BanLop123_04709#TEXT_BANLOP123_04709_SEQ_00", "hash": "C28E117CCF8B1987", "target": "Managingway quer que os colegas parem de pintar a cidade de vermelho...e de azul, amarelo e todas as outras cores.<br><br>※A dificuldade desta missão foi sincronizada com seu nível atual. Além disso, só é possível avançar usando a mesma classe ou o mesmo job com que aceitou a missão." },
+    { "gameKey": "quest/047/BanLop123_04709#TEXT_BANLOP123_04709_SEQ_00", "hash": "C28E117CCF8B1987", "target": "Managingway quer que os colegas parem de pintar a cidade de vermelho... e de azul, amarelo e todas as outras cores.<br><br>※A dificuldade desta missão foi sincronizada com seu nível atual. Além disso, só é possível avançar usando a mesma classe ou profissão com que aceitou a missão." },
     { "gameKey": "quest/047/BanLop123_04709#TEXT_BANLOP123_04709_TODO_00", "hash": "36ECD30BD0563CB5", "target": "Remover obras de arte não autorizadas na Toca de Bestways" },
     { "gameKey": "quest/047/BanLop123_04709#TEXT_BANLOP123_04709_TODO_01", "hash": "B28F35E0F47E5AFE", "target": "Voltar e informar Managingway" },
     { "gameKey": "quest/047/BanLop123_04709#TEXT_BANLOP123_04709_MANAGINGWAY_000_000", "hash": "DAFBEDF469165741", "target": "<split(<string(gstr1)>, ,1)>, poderia me dar um momento?" },

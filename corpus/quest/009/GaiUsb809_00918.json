@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/009/GaiUsb809_00918#TEXT_GAIUSB809_00918_SEQ_00", "hash": "D22CE01D85453811", "target": "Quando um mercador se enfurece, geralmente há dinheiro a ganhar resolvendo um problema. E Edwyn parece realmente furioso." },
-    { "gameKey": "quest/009/GaiUsb809_00918#TEXT_GAIUSB809_00918_SEQ_01", "hash": "5C577FE1736C8DF1", "target": "Uma encomenda de ceruleum ainda não chegou de Ul'dah, e Edwyn está furioso com o fornecedor. Vá aos mercados do Mercado da Avenida Safira, encontre Syntgoht e use /doubt para questionar suas palavras. Talvez ele revele a verdade." },
+    { "gameKey": "quest/009/GaiUsb809_00918#TEXT_GAIUSB809_00918_SEQ_01", "hash": "5C577FE1736C8DF1", "target": "Uma encomenda de ceruleum ainda não chegou de Ul'dah, e Edwyn está furioso com o fornecedor. Vá ao Mercado da Avenida Safira, encontre Syntgoht e use /doubt para questionar suas palavras. Talvez ele revele a verdade." },
     { "gameKey": "quest/009/GaiUsb809_00918#TEXT_GAIUSB809_00918_SEQ_02", "hash": "C97C2CF5FCF66322", "target": "Sob o peso do seu ceticismo, Syntgoht admite que há um problema com a remessa de ceruleum e insinua que é tão vítima quanto Edwyn. Você teme que sua enrolação pouco faça para aliviar a desconfiança de Edwyn em relação aos uldahnos." },
     { "gameKey": "quest/009/GaiUsb809_00918#TEXT_GAIUSB809_00918_TODO_00", "hash": "AF19C694954A1617", "target": "Questionar Syntgoht usando /doubt" },
     { "gameKey": "quest/009/GaiUsb809_00918#TEXT_GAIUSB809_00918_EDWYN_000_000", "hash": "A9C73720F115E61D", "target": "Ei, você! Sem tempo para gentilezas, estou esperando ceruleum. Aquele batedor de carteiras uldahno que se diz comerciante está com a remessa atrasada!" },

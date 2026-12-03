@@ -2,10 +2,10 @@
   "conversation": "quest/045/BanArk122_04572",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/045/BanArk122_04572#TEXT_BANARK122_04572_SEQ_00", "hash": "DAA6F2CC7E7DEE1A", "target": "Maru procura alguém para caçar na natureza selvagem.<br><br>※A dificuldade desta missão foi sincronizada com seu nível atual. Além disso, só é possível avançar com a mesma classe ou job usada ao aceitar a missão." },
-    { "gameKey": "quest/045/BanArk122_04572#TEXT_BANARK122_04572_TODO_00", "hash": "BE40E1D193289116", "target": "Vigiar os locais indicados e matar os odqan que aparecerem" },
+    { "gameKey": "quest/045/BanArk122_04572#TEXT_BANARK122_04572_SEQ_00", "hash": "DAA6F2CC7E7DEE1A", "target": "Maru procura alguém para caçar na natureza selvagem.<br><br>※A dificuldade desta missão foi sincronizada com seu nível atual. Além disso, só é possível avançar com a mesma classe ou profissão usada ao aceitar a missão." },
+    { "gameKey": "quest/045/BanArk122_04572#TEXT_BANARK122_04572_TODO_00", "hash": "BE40E1D193289116", "target": "Vigiar os locais indicados e derrotar os odqans cintilantes que aparecerem" },
     { "gameKey": "quest/045/BanArk122_04572#TEXT_BANARK122_04572_TODO_01", "hash": "1B843423DCFE449B", "target": "Entregar os fragmentos de odqan a Maru" },
-    { "gameKey": "quest/045/BanArk122_04572#TEXT_BANARK122_04572_MARU_000_000", "hash": "0CD49B13C8480CC3", "target": "Agora vem um pouco de caça, coisa pra qual não levo jeito nenhum. Mas você é exatamente a pessoa de que precisamos." },
+    { "gameKey": "quest/045/BanArk122_04572#TEXT_BANARK122_04572_MARU_000_000", "hash": "0CD49B13C8480CC3", "target": "Agora tem um serviço de caça, e eu não levo jeito nenhum pra isso. Mas você é <if(gnum4,a caçadora ideal,o caçador ideal)>." },
     { "gameKey": "quest/045/BanArk122_04572#TEXT_BANARK122_04572_MARU_000_001", "hash": "4CA7203957D241BD", "target": "Sua presa é daquelas que fazem até o soldado mais durão da Hoste Radiante tremer de medo ou... algo assim. Não sei bem, mas aposto que um inimigo desses faz seu sangue ferver." },
     { "gameKey": "quest/045/BanArk122_04572#TEXT_BANARK122_04572_MARU_000_002", "hash": "87AE5296B83DBD1D", "target": "Vai de arma em punho pra Mortalha dos Samgha e procura os odqan que rondam a região. Caça eles e recolhe dois fragmentos da pele endurecida. ...Parece bom? Parece, né?" },
     { "gameKey": "quest/045/BanArk122_04572#TEXT_BANARK122_04572_MARU_000_010", "hash": "5F1581C8A6E91900", "target": "Você voltou. Tá com um olhar feroz... Acho que a febre da batalha ainda não passou. Espero que não tenha matado mais odqan do que precisava..." },

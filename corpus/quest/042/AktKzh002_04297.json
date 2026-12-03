@@ -2,7 +2,7 @@
   "conversation": "quest/042/AktKzh002_04297",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/042/AktKzh002_04297#TEXT_AKTKZH002_04297_SEQ_00", "hash": "E7F721C5EF576919", "target": "<colortype(508)><edgecolortype(509)> Quest Sync<edgecolortype(0)><colortype(0)><br>A criadora excêntrica tem um pedido para o familiar de Azem." },
+    { "gameKey": "quest/042/AktKzh002_04297#TEXT_AKTKZH002_04297_SEQ_00", "hash": "E7F721C5EF576919", "target": "<colortype(508)><edgecolortype(509)> Sincronização de missão<edgecolortype(0)><colortype(0)><br>A criadora excêntrica tem um pedido para o familiar de Azem." },
     { "gameKey": "quest/042/AktKzh002_04297#TEXT_AKTKZH002_04297_TODO_00", "hash": "9545ADF4CC1E6542", "target": "Usar corda etérea fina para capturar plantas inquietas" },
     { "gameKey": "quest/042/AktKzh002_04297#TEXT_AKTKZH002_04297_TODO_01", "hash": "423620FB4886C976", "target": "Entregar as plantas amarradas à criadora excêntrica" },
     { "gameKey": "quest/042/AktKzh002_04297#TEXT_AKTKZH002_04297_STAFF04297_000_000", "hash": "352C36610D6DF3A2", "target": "Você deve ser o familiar de Azem. Eu tinha um favor para pedir aos observadores daqui, mas, como todos parecem terrivelmente ocupados, talvez possa pedir a você." },
@@ -11,8 +11,8 @@
     { "gameKey": "quest/042/AktKzh002_04297#TEXT_AKTKZH002_04297_STAFF04297_000_003", "hash": "EA55613A448C08EE", "target": "Obrigada. Aqui, use esta corda etérea para capturar, digamos, quatro delas. Com sorte, consigo dar conta do resto." },
     { "gameKey": "quest/042/AktKzh002_04297#TEXT_AKTKZH002_04297_STAFF04297_000_005", "hash": "CAAAE61C7A563E80", "target": "Você capturou as plantas?" },
     { "gameKey": "quest/042/AktKzh002_04297#TEXT_AKTKZH002_04297_STAFF04297_000_006", "hash": "314E4AF989BEB633", "target": "Ainda bem, embora eu não esperasse menos do familiar de Azem. Também reuni minha metade, então todas estão de volta, sãs e salvas." },
-    { "gameKey": "quest/042/AktKzh002_04297#TEXT_AKTKZH002_04297_STAFF04297_000_007", "hash": "A314E02A700F072A", "target": "Elas são híbridas de yggdreant, sabe? Não é surpresa terem herdado os olhos, mas vê-los sair vagando por conta própria foi bastante inesperado." },
-    { "gameKey": "quest/042/AktKzh002_04297#TEXT_AKTKZH002_04297_STAFF04297_000_008", "hash": "5FBBCA145B1C41D8", "target": "Para falar a verdade, nunca tive uma utilidade específica em mente para elas. Acho melhor começar a pensar nisso... O Departamento do Arquiteto não vai se impressionar com minha nova criação se ela não tiver um propósito." },
+    { "gameKey": "quest/042/AktKzh002_04297#TEXT_AKTKZH002_04297_STAFF04297_000_007", "hash": "A314E02A700F072A", "target": "Elas são híbridas de yggdreant, sabe? Não é surpresa terem herdado os olhos, mas ver as plantas saírem flutuando por aí foi bastante inesperado." },
+    { "gameKey": "quest/042/AktKzh002_04297#TEXT_AKTKZH002_04297_STAFF04297_000_008", "hash": "5FBBCA145B1C41D8", "target": "Para falar a verdade, nunca pensei no que fazer com elas. Acho melhor começar a pensar nisso... O Departamento do Arquiteto não vai se impressionar com minha nova criação se ela não tiver um propósito." },
     { "gameKey": "quest/042/AktKzh002_04297#TEXT_AKTKZH002_04297_STAFF04297_000_009", "hash": "854AD05AE6C2FCCB", "target": "Pensando nisso, acredito que tenho pesquisas a fazer. Obrigada pela ajuda e mande lembranças a Azem." }
   ]
 }

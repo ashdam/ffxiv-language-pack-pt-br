@@ -2,10 +2,10 @@
   "conversation": "quest/050/KinGzb108_05048",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/050/KinGzb108_05048#TEXT_KINGZB108_05048_SEQ_00", "hash": "11A8D5B94132036D", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Quest Sync<edgecolortype(0)><colortype(0)><br>A anxious Yok Huy parece não saber mais o que fazer." },
+    { "gameKey": "quest/050/KinGzb108_05048#TEXT_KINGZB108_05048_SEQ_00", "hash": "11A8D5B94132036D", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Sincronização de missão<edgecolortype(0)><colortype(0)><br>A Yok Huy ansiosa parece não saber mais o que fazer." },
     { "gameKey": "quest/050/KinGzb108_05048#TEXT_KINGZB108_05048_TODO_00", "hash": "79466029E927E3D7", "target": "Usar /soothe no salineiro mal-humorado" },
     { "gameKey": "quest/050/KinGzb108_05048#TEXT_KINGZB108_05048_TODO_01", "hash": "360B38C210BDC281", "target": "Com o modo de conversa em <colortype(500)><edgecolortype(501)>Falar<edgecolortype(0)><colortype(0)>, digitar qualquer frase que contenha “Gorrl Karryor” para chamar o salineiro mal-humorado" },
-    { "gameKey": "quest/050/KinGzb108_05048#TEXT_KINGZB108_05048_TODO_02", "hash": "1F2BE45BDA864CDE", "target": "Falar com a anxious Yok Huy" },
+    { "gameKey": "quest/050/KinGzb108_05048#TEXT_KINGZB108_05048_TODO_02", "hash": "1F2BE45BDA864CDE", "target": "Falar com a Yok Huy ansiosa" },
     { "gameKey": "quest/050/KinGzb108_05048#TEXT_KINGZB108_05048_ANXIOUSYOKFUY05048_000_000", "hash": "7D46C05633CAB680", "target": "Deuses, e se o matarem? Você aí, visitante, preciso de um favor. Um amigo meu foi negociar com os Chirwagur e ainda não voltou!" },
     { "gameKey": "quest/050/KinGzb108_05048#TEXT_KINGZB108_05048_ANXIOUSYOKFUY05048_000_002", "hash": "F9F860824404AA99", "target": "Esses salineiros são famosos pelas táticas de venda agressivas, sem falar nos preços exorbitantes. É criminoso!" },
     { "gameKey": "quest/050/KinGzb108_05048#TEXT_KINGZB108_05048_ANXIOUSYOKFUY05048_000_003", "hash": "B8F02A48CA84B5CC", "target": "Normalmente, ele leva um amigo que sabe lutar, mas desta vez não teve escolha senão ir sozinho... Basta dizer que estou temendo o pior!" },

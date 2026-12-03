@@ -2,7 +2,7 @@
   "conversation": "quest/042/AktKzb001_04206",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/042/AktKzb001_04206#TEXT_AKTKZB001_04206_SEQ_00", "hash": "353FF434CA029443", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Quest Sync<edgecolortype(0)><colortype(0)><br>Reensarudh parece completamente transtornado." },
+    { "gameKey": "quest/042/AktKzb001_04206#TEXT_AKTKZB001_04206_SEQ_00", "hash": "353FF434CA029443", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Sincronização de missão<edgecolortype(0)><colortype(0)><br>Reensarudh parece completamente transtornado." },
     { "gameKey": "quest/042/AktKzb001_04206#TEXT_AKTKZB001_04206_TODO_00", "hash": "389DDD3D961B9F91", "target": "Procurar a hamsa desgarrada e abater os predadores que aparecerem" },
     { "gameKey": "quest/042/AktKzb001_04206#TEXT_AKTKZB001_04206_TODO_01", "hash": "CC472F0C1D829ADE", "target": "Resgatar a hamsa desgarrada" },
     { "gameKey": "quest/042/AktKzb001_04206#TEXT_AKTKZB001_04206_TODO_02", "hash": "4EAE9578C45C891E", "target": "Falar com Reensarudh" },
@@ -12,7 +12,7 @@
     { "gameKey": "quest/042/AktKzb001_04206#TEXT_AKTKZB001_04206_REENSARUDH_000_004", "hash": "69452B9C7CAF2B59", "target": "Elas não são exatamente rápidas, então era de se esperar que fosse fácil pegá-la... mas não consigo encontrá-la em lugar nenhum. E se ela cair no mar!? E se algum predador à solta tentar devorá-la!?" },
     { "gameKey": "quest/042/AktKzb001_04206#TEXT_AKTKZB001_04206_REENSARUDH_000_005", "hash": "32B2E4D43951DF84", "target": "Não suporto nem pensar nisso! Vou continuar vasculhando os arredores, mas ficaria muito grato se você pudesse procurar na região selvagem ao norte daqui! Ah, minha pobre Ham-Ham!" },
     { "gameKey": "quest/042/AktKzb001_04206#TEXT_AKTKZB001_04206_REENSARUDH_000_006", "hash": "AB250F7FC6EADAB3", "target": "Você vai encontrá-la, não vai? Aquela ave esplêndida e bobinha não vai aguentar nem um dia sozinha lá fora..." },
-    { "gameKey": "quest/042/AktKzb001_04206#TEXT_AKTKZB001_04206_SYSTEM_000_007", "hash": "5F156702C10E13B8", "target": "Você encontra pegadas de hamsa. Elas parecem seguir para oeste..." },
+    { "gameKey": "quest/042/AktKzb001_04206#TEXT_AKTKZB001_04206_SYSTEM_000_007", "hash": "5F156702C10E13B8", "target": "Você encontra rastros de hamsa. Eles parecem seguir para oeste..." },
     { "gameKey": "quest/042/AktKzb001_04206#TEXT_AKTKZB001_04206_SYSTEM_000_008", "hash": "C2DEA383A740AC0C", "target": "Há várias penas espalhadas pelo chão. A criatura que as perdeu pode ainda estar por perto..." },
     { "gameKey": "quest/042/AktKzb001_04206#TEXT_AKTKZB001_04206_SYSTEM_000_009", "hash": "E9CF97988189A4FF", "target": "“Ham-Ham” parece ilesa e nem um pouco abalada por sua pequena aventura. Leve a hamsa desgarrada de volta a Reensarudh." },
     { "gameKey": "quest/042/AktKzb001_04206#TEXT_AKTKZB001_04206_REENSARUDH_000_010", "hash": "30B3DFCC976F2AD2", "target": "Ah, espero que nada de terrível tenha acontecido com ela..." },

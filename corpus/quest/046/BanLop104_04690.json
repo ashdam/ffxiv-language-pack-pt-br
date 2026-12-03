@@ -2,7 +2,7 @@
   "conversation": "quest/046/BanLop104_04690",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/046/BanLop104_04690#TEXT_BANLOP104_04690_SEQ_00", "hash": "E152F095CEA171D9", "target": "Managingway demonstra confusão e preocupação.<br><br>※A dificuldade desta missão foi ajustada ao seu nível atual. Além disso, só é possível avançar com a mesma classe ou job com que você aceitou a missão." },
+    { "gameKey": "quest/046/BanLop104_04690#TEXT_BANLOP104_04690_SEQ_00", "hash": "E152F095CEA171D9", "target": "Managingway demonstra confusão e preocupação.<br><br>※A dificuldade desta missão foi ajustada ao seu nível atual. Além disso, só é possível avançar com a mesma classe ou profissão com que você aceitou a missão." },
     { "gameKey": "quest/046/BanLop104_04690#TEXT_BANLOP104_04690_TODO_00", "hash": "66A55B2694098F5D", "target": "Falar com Shakingway" },
     { "gameKey": "quest/046/BanLop104_04690#TEXT_BANLOP104_04690_TODO_01", "hash": "49B5CDEDC686C255", "target": "Tentar derrotar Shakingway numa batalha de /dance" },
     { "gameKey": "quest/046/BanLop104_04690#TEXT_BANLOP104_04690_TODO_02", "hash": "5CCB9FE23F668C35", "target": "Tentar derrotar Shakingway numa batalha de /dance de novo" },
@@ -14,7 +14,7 @@
     { "gameKey": "quest/046/BanLop104_04690#TEXT_BANLOP104_04690_MANAGINGWAY_000_007", "hash": "85CFCCDF3CDE904D", "target": "Você vai encontrá-lo praticando na Toca de Bestways. Não tenho dúvida de que ele está louco para ver seus “passos”." },
     { "gameKey": "quest/046/BanLop104_04690#TEXT_BANLOP104_04690_SHAKINGWAY_000_010", "hash": "BD951CE3876F2C16", "target": "Venham todos, sem hesitar! Desafiem Shakingway para fracassar!" },
     { "gameKey": "quest/046/BanLop104_04690#TEXT_BANLOP104_04690_SHAKINGWAY_000_011", "hash": "0B06F342DDAB84C4", "target": "Aaah! V-você é aquela pessoa! A-ahem...<br>Você aí, <if(gnum4,moça,rapaz)>, <if(gnum4,por que veio falar comigo?,é bom falar antes que eu perca a paz!)>" },
-    { "gameKey": "quest/046/BanLop104_04690#TEXT_BANLOP104_04690_SHAKINGWAY_000_013", "hash": "9CB7E378932E3B12", "target": "Um desafio de dança? Tudo bem, vou aceitar! Vou dançar até você morrer e aos... er... “infernos” mandar!" },
+    { "gameKey": "quest/046/BanLop104_04690#TEXT_BANLOP104_04690_SHAKINGWAY_000_013", "hash": "9CB7E378932E3B12", "target": "Um desafio de dança? Tudo bem, vou aceitar! Vou dançar até você morrer e aos... hã... “infernos” mandar!" },
     { "gameKey": "quest/046/BanLop104_04690#TEXT_BANLOP104_04690_SHAKINGWAY_000_014", "hash": "7DC2AB31FB609C76", "target": "Aaah! É você! Er...<br>Voltou para ver meus passos? Estou bem melhor, sem embaraços!" },
     { "gameKey": "quest/046/BanLop104_04690#TEXT_BANLOP104_04690_SHAKINGWAY_000_015", "hash": "870E858735534BE4", "target": "Na estação de música, o destino vai decidir. Aposto meu nome e meu orgulho no duelo que há de vir!" },
     { "gameKey": "quest/046/BanLop104_04690#TEXT_BANLOP104_04690_SHAKINGWAY_000_020", "hash": "8DEAA0059DF82A0C", "target": "Na dança não tenho igual! Pode mostrar seus passos, mas já venci, afinal!" },

@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/055/KinGkd104_05514#TEXT_KINGKD104_05514_SEQ_00", "hash": "7146ED6FC01CE4D9", "target": "Ketenramm está considerando seus próximos passos." },
-    { "gameKey": "quest/055/KinGkd104_05514#TEXT_KINGKD104_05514_TODO_00", "hash": "03BB0F860D871B08", "target": "Examinar confluences" },
+    { "gameKey": "quest/055/KinGkd104_05514#TEXT_KINGKD104_05514_TODO_00", "hash": "03BB0F860D871B08", "target": "Examinar as confluências" },
     { "gameKey": "quest/055/KinGkd104_05514#TEXT_KINGKD104_05514_TODO_01", "hash": "3AF4097177E6C10D", "target": "Falar com Archive" },
     { "gameKey": "quest/055/KinGkd104_05514#TEXT_KINGKD104_05514_ARCHIVE_000_001", "hash": "F1909FC2D9F3D6A0", "target": "As Forked Towers são as maiores construções da ilha. Por isso, também guardam a maior parte dos conhecimentos e das relíquias." },
     { "gameKey": "quest/055/KinGkd104_05514#TEXT_KINGKD104_05514_IRIS_000_005", "hash": "A1E7D51E7D2E9D8F", "target": "As torres podem ter ajudado a moldar o Crescente Oculto como o conhecemos, mas essa não é a história toda..." },
@@ -33,7 +33,7 @@
     { "gameKey": "quest/055/KinGkd104_05514#TEXT_KINGKD104_05514_ARCHIVE_000_113", "hash": "302128B1E7FF1FA5", "target": "Bom, já vi o suficiente para sustentar minha hipótese, e imagino que Ketenramm também queira ouvi-la. Voltemos ao acampamento sem demora." },
     { "gameKey": "quest/055/KinGkd104_05514#TEXT_KINGKD104_05514_ARCHIVE_000_114", "hash": "8E46CC5B357C679F", "target": "\\<tosse> Algo me diz que não devemos ficar aqui..." },
     { "gameKey": "quest/055/KinGkd104_05514#TEXT_KINGKD104_05514_ARCHIVE_000_115", "hash": "B776CD9D6997853E", "target": "Felizmente consegui examinar vários fluxos etéreos no caminho. Algo drenou a energia de terra da área, reduzindo o poder de purificação do solo e causando uma verdadeira invasão de mofo!" },
-    { "gameKey": "quest/055/KinGkd104_05514#TEXT_KINGKD104_05514_ARCHIVE_000_116", "hash": "D4FD1A4B0B35426F", "target": "Sei que a Lost City of Amdapor também está tomada pela podridão. Mas acho difícil acreditar que essas forças de decomposição pudessem chegar até aqui." },
+    { "gameKey": "quest/055/KinGkd104_05514#TEXT_KINGKD104_05514_ARCHIVE_000_116", "hash": "D4FD1A4B0B35426F", "target": "Sei que a Cidade Perdida de Amdapor também está tomada pela podridão. Mas acho difícil acreditar que essas forças de decomposição pudessem chegar até aqui." },
     { "gameKey": "quest/055/KinGkd104_05514#TEXT_KINGKD104_05514_ARCHIVE_000_117", "hash": "C2527B31D7A268C8", "target": "Além de o Chifre Norte estar isolado do restante da ilha, o Crescente Oculto fica a muitos malms do porto mais próximo. E, se aqueles esporos imundos <italic(1)>tivessem<italic(0)> chegado aqui de algum modo, eu esperaria que toda a região estivesse infestada..." },
     { "gameKey": "quest/055/KinGkd104_05514#TEXT_KINGKD104_05514_ARCHIVE_000_118", "hash": "91F0A54F2D15DA5E", "target": "Ao menos começamos a vislumbrar a verdadeira extensão da degradação ambiental. Por sorte, ainda era possível detectar um pouco das correntes etéreas próximas." },
     { "gameKey": "quest/055/KinGkd104_05514#TEXT_KINGKD104_05514_ARCHIVE_000_119", "hash": "66F4019870BF3368", "target": "Dito isso, sugiro sairmos destas ruas antes que o mofo comece a crescer em nós também! Mais ruínas, \\<tosse>, nos aguardam!" },

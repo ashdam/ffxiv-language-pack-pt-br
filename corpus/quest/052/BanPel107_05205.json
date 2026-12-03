@@ -2,7 +2,7 @@
   "conversation": "quest/052/BanPel107_05205",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/052/BanPel107_05205#TEXT_BANPEL107_05205_SEQ_00", "hash": "1C484427C8D4FCCA", "target": "Yubli quer que você ajude um dos guias em treinamento a praticar um pouco.<br><br>※A dificuldade desta missão foi ajustada ao seu nível atual. Além disso, você deve prosseguir com a mesma classe ou job com que aceitou a missão." },
+    { "gameKey": "quest/052/BanPel107_05205#TEXT_BANPEL107_05205_SEQ_00", "hash": "1C484427C8D4FCCA", "target": "Yubli quer que você ajude um dos guias em treinamento a praticar um pouco.<br><br>※A dificuldade desta missão foi ajustada ao seu nível atual. Além disso, você deve prosseguir com a mesma classe ou profissão com que aceitou a missão." },
     { "gameKey": "quest/052/BanPel107_05205#TEXT_BANPEL107_05205_TODO_00", "hash": "CA9E9BE2D96D7B39", "target": "Falar com o guia em treinamento" },
     { "gameKey": "quest/052/BanPel107_05205#TEXT_BANPEL107_05205_TODO_01", "hash": "FD0D7C74A2D2F7B5", "target": "Falar com Yubli" },
     { "gameKey": "quest/052/BanPel107_05205#TEXT_BANPEL107_05205_YUBLI_000_000", "hash": "141833E4F513CCB6", "target": "Um dos nossos guias recém-contratados quer ensaiar antes de assumir suas funções para valer." },
@@ -14,7 +14,7 @@
     { "gameKey": "quest/052/BanPel107_05205#TEXT_BANPEL107_05205_GUIDETRAINING05205_000_013", "hash": "90E334F5FE7457E8", "target": "O próprio rio se divide em várias cachoeiras... Na verdade, dizem que três delas formaram a Caverna Kikitola ao longo de milênios." },
     { "gameKey": "quest/052/BanPel107_05205#TEXT_BANPEL107_05205_GUIDETRAINING05205_100_013", "hash": "17BA1FC09738F0E8", "target": "Cada cachoeira tem um nome e, bem, os nomes são bastante... expressivos." },
     { "gameKey": "quest/052/BanPel107_05205#TEXT_BANPEL107_05205_GUIDETRAINING05205_000_014", "hash": "8C848B64F1E5E68C", "target": "Por exemplo, Xopek'... ah, não, não é isso! D-desculpe!" },
-    { "gameKey": "quest/052/BanPel107_05205#TEXT_BANPEL107_05205_GUIDETRAINING05205_000_015", "hash": "C3328F523F4E7C3C", "target": "Xopik' significa “sangue do pescoço”, e Xo'onu, “sangue dos braços”. Depois temos Xodune, que significa “sangue das pernas”. Cada nome se refere, er, veja bem, ao sangue derramado, por assim dizer, pelos nossos antepassados..." },
+    { "gameKey": "quest/052/BanPel107_05205#TEXT_BANPEL107_05205_GUIDETRAINING05205_000_015", "hash": "C3328F523F4E7C3C", "target": "Xopik' significa “sangue do pescoço”, e Xo'onu, “sangue dos braços”. Depois temos Xodune, que significa “sangue das pernas”. Cada nome se refere, hã, veja bem, ao sangue derramado, por assim dizer, pelos nossos antepassados..." },
     { "gameKey": "quest/052/BanPel107_05205#TEXT_BANPEL107_05205_Q1_000_000", "hash": "A2E9B1DC133AB826", "target": "O que você vai dizer?" },
     { "gameKey": "quest/052/BanPel107_05205#TEXT_BANPEL107_05205_A1_000_001", "hash": "001D15A1F8430D28", "target": "Tente manter o ritmo até o fim!" },
     { "gameKey": "quest/052/BanPel107_05205#TEXT_BANPEL107_05205_A1_000_002", "hash": "7552A4774E4C0483", "target": "Não precisa ficar tão nervoso!" },

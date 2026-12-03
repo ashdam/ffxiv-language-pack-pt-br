@@ -2,10 +2,10 @@
   "conversation": "quest/042/AktKza024_04203",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/042/AktKza024_04203#TEXT_AKTKZA024_04203_SEQ_00", "hash": "A8BB4B662E0ED00B", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Quest Sync<edgecolortype(0)><colortype(0)><br>Jalamuc está preocupado com uma colega." },
-    { "gameKey": "quest/042/AktKza024_04203#TEXT_AKTKZA024_04203_TODO_00", "hash": "C14AA64FF70E9FE6", "target": "Falar com a black-haired Hyur" },
+    { "gameKey": "quest/042/AktKza024_04203#TEXT_AKTKZA024_04203_SEQ_00", "hash": "A8BB4B662E0ED00B", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Sincronização de missão<edgecolortype(0)><colortype(0)><br>Jalamuc está preocupado com uma colega." },
+    { "gameKey": "quest/042/AktKza024_04203#TEXT_AKTKZA024_04203_TODO_00", "hash": "C14AA64FF70E9FE6", "target": "Falar com a Hyur de cabelos pretos" },
     { "gameKey": "quest/042/AktKza024_04203#TEXT_AKTKZA024_04203_TODO_01", "hash": "6AE438F4AC9A05BA", "target": "Examinar os locais indicados" },
-    { "gameKey": "quest/042/AktKza024_04203#TEXT_AKTKZA024_04203_TODO_02", "hash": "DBA94C48C0176BA7", "target": "Falar com a black-haired Hyur" },
+    { "gameKey": "quest/042/AktKza024_04203#TEXT_AKTKZA024_04203_TODO_02", "hash": "DBA94C48C0176BA7", "target": "Falar com a Hyur de cabelos pretos" },
     { "gameKey": "quest/042/AktKza024_04203#TEXT_AKTKZA024_04203_TODO_03", "hash": "B84217E023DEBD20", "target": "Falar com Jalamuc" },
     { "gameKey": "quest/042/AktKza024_04203#TEXT_AKTKZA024_04203_JALAMUC_000_001", "hash": "8B4423CEE2407FF2", "target": "Tem um momento, <if(gnum4,aventureira,aventureiro)>? Uma das minhas colegas sumiu. Ela disse que ia aos Passos de Kadjaya se exercitar um pouco, mas ainda não voltou." },
     { "gameKey": "quest/042/AktKza024_04203#TEXT_AKTKZA024_04203_JALAMUC_000_002", "hash": "8A9B260735F3C8FD", "target": "Eu iria procurá-la, mas está quase na hora de trocar de turno, e não posso deixar o forno funcionando sozinho. Pode encontrá-la e trazê-la de volta para mim?" },

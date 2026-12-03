@@ -3,10 +3,10 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/018/HeaVnz311_01803#TEXT_HEAVNZ311_01803_SEQ_00", "hash": "488C2637362124F1", "target": "Gullinkambi está torcendo o nariz para alguma coisa." },
-    { "gameKey": "quest/018/HeaVnz311_01803#TEXT_HEAVNZ311_01803_SEQ_01", "hash": "CDC646AB9753F9FF", "target": "Gullinkambi tem um olfato excepcionalmente aguçado e não suporta mais o fedor dos Gnath. Eles instalaram aparelhos fora da torre que lançam vapores estranhos no ar. Ela implora que você os desative e ponha fim ao seu sofrimento." },
-    { "gameKey": "quest/018/HeaVnz311_01803#TEXT_HEAVNZ311_01803_SEQ_02", "hash": "2BD71EECC2F5090A", "target": "Você desativou os aparelhos Gnath, e os vapores estão se dissipando. Volte a Gullinkambi e conte que os aparelhos não funcionam mais." },
+    { "gameKey": "quest/018/HeaVnz311_01803#TEXT_HEAVNZ311_01803_SEQ_01", "hash": "CDC646AB9753F9FF", "target": "Gullinkambi tem um olfato excepcionalmente aguçado e não suporta mais o fedor dos Gnath. Eles instalaram incensários peculiares fora da torre que lançam vapores estranhos no ar. Ela implora que você os desative e ponha fim ao seu sofrimento." },
+    { "gameKey": "quest/018/HeaVnz311_01803#TEXT_HEAVNZ311_01803_SEQ_02", "hash": "2BD71EECC2F5090A", "target": "Você desativou os incensários peculiares dos Gnath, e os vapores estão se dissipando. Volte a Gullinkambi e conte que os incensários já foram apagados." },
     { "gameKey": "quest/018/HeaVnz311_01803#TEXT_HEAVNZ311_01803_SEQ_03", "hash": "C462FAFB8E225122", "target": "Você volta a Gullinkambi, que agora respira melhor sem os vapores dos Gnath. Ela agradece pelo trabalho e se aconchega mais perto dos ovos." },
-    { "gameKey": "quest/018/HeaVnz311_01803#TEXT_HEAVNZ311_01803_TODO_00", "hash": "1C8B4BAC7324628B", "target": "Desativar os aparelhos Gnath" },
+    { "gameKey": "quest/018/HeaVnz311_01803#TEXT_HEAVNZ311_01803_TODO_00", "hash": "1C8B4BAC7324628B", "target": "Apagar os incensários peculiares dos Gnath" },
     { "gameKey": "quest/018/HeaVnz311_01803#TEXT_HEAVNZ311_01803_TODO_01", "hash": "73CAFA14C515791A", "target": "Apresentar um relatório a Gullinkambi" },
     { "gameKey": "quest/018/HeaVnz311_01803#TEXT_HEAVNZ311_01803_GULLINKAMBI_000_000", "hash": "F1C6923CC952D888", "target": "O fedor pútrido dos Gnath paira no ar." },
     { "gameKey": "quest/018/HeaVnz311_01803#TEXT_HEAVNZ311_01803_GULLINKAMBI_000_001", "hash": "91BF96BCBFCC51A4", "target": "Interrompa os vapores que saem daqueles brinquedos primitivos. Sinto três ao todo, não muito longe daqui. Você precisa desativar <italic(1)>todos eles<italic(0)>." },

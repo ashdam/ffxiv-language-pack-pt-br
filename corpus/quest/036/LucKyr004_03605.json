@@ -3,12 +3,12 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/036/LucKyr004_03605#TEXT_LUCKYR004_03605_LORFEO_000_001", "hash": "CCF69C69C43F2B39", "target": "Aposto que eu conseguiria fazer isso..." },
-    { "gameKey": "quest/036/LucKyr004_03605#TEXT_LUCKYR004_03605_LORFEO_000_002", "hash": "8ECEB4FCCC0241FC", "target": "Quê... Há quanto tempo você está aí sem falar nada!? Não sabe que é falta de educação... de... Espere, você não é a pessoa mortal que tem um vínculo com Feo Ul?" },
-    { "gameKey": "quest/036/LucKyr004_03605#TEXT_LUCKYR004_03605_LORFEO_000_003", "hash": "04C9F336240DDCD9", "target": "Ora, que surpresa agradável! Eu queria mesmo fazer uma proposta a você. Tem interesse?" },
+    { "gameKey": "quest/036/LucKyr004_03605#TEXT_LUCKYR004_03605_LORFEO_000_002", "hash": "8ECEB4FCCC0241FC", "target": "Quê... Há quanto tempo você está aí sem falar nada!? Não sabe que é falta de educação... de... Espere, você é quem tem um vínculo com Feo Ul, não é?" },
+    { "gameKey": "quest/036/LucKyr004_03605#TEXT_LUCKYR004_03605_LORFEO_000_003", "hash": "04C9F336240DDCD9", "target": "Olha só que surpresa boa! Eu queria mesmo fazer uma proposta a você. Tem interesse?" },
     { "gameKey": "quest/036/LucKyr004_03605#TEXT_LUCKYR004_03605_LORFEO_000_004", "hash": "B44C069DC428731A", "target": "Esses meteorologistas que você vê por toda parte são bons no que fazem, mas nem eles conseguem dizer se está chovendo ou coisa assim lá na Origem, certo?" },
-    { "gameKey": "quest/036/LucKyr004_03605#TEXT_LUCKYR004_03605_LORFEO_000_005", "hash": "9021858AF11656ED", "target": "Mas, com minha ajuda, poderiam! Sim, sim! Eu poderia atravessar a fenda, ver o tempo pessoalmente, voltar e compartilhar o que descobri com esses mortais, sussurrando nos sonhos deles!" },
+    { "gameKey": "quest/036/LucKyr004_03605#TEXT_LUCKYR004_03605_LORFEO_000_005", "hash": "9021858AF11656ED", "target": "Mas, com minha ajuda, eles poderiam! Sim, sim! Posso atravessar a fenda, ver com meus próprios olhos como está o tempo e voltar para soprar as novidades nos sonhos desses mortais!" },
     { "gameKey": "quest/036/LucKyr004_03605#TEXT_LUCKYR004_03605_LORFEO_000_006", "hash": "70601EB9C7928B10", "target": "Também poderia fazer o mesmo pelos meteorologistas do outro lado! Todos teriam as respostas sem nem saber como conseguiram! Muahaha! Não seria maravilhoso?" },
     { "gameKey": "quest/036/LucKyr004_03605#TEXT_LUCKYR004_03605_LORFEO_000_007", "hash": "04A4FF21AFD9EA20", "target": "Seu silêncio é toda a aprovação de que preciso. Lá vou eu! Hehehe!" },
-    { "gameKey": "quest/036/LucKyr004_03605#TEXT_LUCKYR004_03605_SYSTEM_000_008", "hash": "D704A0CE1311DDEA", "target": "Graças à interferência de Lor Feo nos sonhos dos meteorologistas da Origem e do Primeiro, eles agora podem fornecer previsões de todas as regiões, independentemente de onde estejam." }
+    { "gameKey": "quest/036/LucKyr004_03605#TEXT_LUCKYR004_03605_SYSTEM_000_008", "hash": "D704A0CE1311DDEA", "target": "Lor Feo passou a visitar os sonhos dos meteorologistas da Origem e do Primeiro. Agora eles podem informar a previsão do tempo de qualquer região, estejam onde estiverem." }
   ]
 }

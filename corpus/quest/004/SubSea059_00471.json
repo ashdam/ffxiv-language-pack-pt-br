@@ -3,10 +3,10 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/004/SubSea059_00471#TEXT_SUBSEA059_00471_SEQ_00", "hash": "1F51752F677AB31F", "target": "Grynewyda procura pioneiros corajosos que possam desbravar as terras selvagens para as Fazendas de Summerford." },
-    { "gameKey": "quest/004/SubSea059_00471#TEXT_SUBSEA059_00471_SEQ_01", "hash": "A7CFBE8036CEE683", "target": "A iniciativa de povoamento da Almirante recompensa os pioneiros por se instalarem nas fronteiras de Limsa Lominsa, mas os piratas decadentes que trabalham para Grynewyda não têm se dedicado ao serviço. Se quiser ajudar, pegue a pá de lavrador no barracão próximo." },
+    { "gameKey": "quest/004/SubSea059_00471#TEXT_SUBSEA059_00471_SEQ_01", "hash": "A7CFBE8036CEE683", "target": "O plano de povoamento da Almirante recompensa quem se instala nas terras de fronteira de Limsa Lominsa, mas os ex-piratas que trabalham para Grynewyda andam fazendo corpo mole. Se quiser ajudar, pegue a pá de lavrador no barracão ali perto." },
     { "gameKey": "quest/004/SubSea059_00471#TEXT_SUBSEA059_00471_SEQ_02", "hash": "BEDF1DB7527F5571", "target": "Você pegou a pá de lavrador. Siga para a área designada e retire as pedras e os detritos." },
-    { "gameKey": "quest/004/SubSea059_00471#TEXT_SUBSEA059_00471_SEQ_03", "hash": "52D6AF24824F7989", "target": "Tudo limpo na fronteira. Informe a Grynewyda que concluiu a tarefa." },
-    { "gameKey": "quest/004/SubSea059_00471#TEXT_SUBSEA059_00471_SEQ_04", "hash": "DB5A862B78BD1049", "target": "As Fazendas de Summerford aderiram à iniciativa de povoamento da Almirante. Embora os piratas enviados por ela saibam navegar por mares bravios, ainda têm muito a aprender sobre lavrar a terra teimosa." },
+    { "gameKey": "quest/004/SubSea059_00471#TEXT_SUBSEA059_00471_SEQ_03", "hash": "52D6AF24824F7989", "target": "O terreno está limpo. Avise Grynewyda que concluiu a tarefa." },
+    { "gameKey": "quest/004/SubSea059_00471#TEXT_SUBSEA059_00471_SEQ_04", "hash": "DB5A862B78BD1049", "target": "As Fazendas de Summerford aderiram ao plano de povoamento da Almirante. Os piratas que ela enviou sabem navegar por mares bravios, mas ainda têm muito a aprender sobre como arar a terra dura." },
     { "gameKey": "quest/004/SubSea059_00471#TEXT_SUBSEA059_00471_TODO_00", "hash": "19D564C17D91AAAC", "target": "Obter a pá de lavrador" },
     { "gameKey": "quest/004/SubSea059_00471#TEXT_SUBSEA059_00471_TODO_01", "hash": "8EB4754F162737F2", "target": "Remover as pedras da fronteira com a pá" },
     { "gameKey": "quest/004/SubSea059_00471#TEXT_SUBSEA059_00471_TODO_02", "hash": "65E3C8C6F7E1E126", "target": "Recolher os detritos da fronteira" },
@@ -16,7 +16,7 @@
     { "gameKey": "quest/004/SubSea059_00471#TEXT_SUBSEA059_00471_GRYNEWYDA_000_3", "hash": "40D3744DD7865146", "target": "Ainda há tempo. Só precisamos retirar as pedras e os detritos para que a área seja considerada povoada." },
     { "gameKey": "quest/004/SubSea059_00471#TEXT_SUBSEA059_00471_GRYNEWYDA_000_4", "hash": "9754AF9D8980A0EC", "target": "Se quiser ajudar, encontrará uma pá do lado de fora daquela cabana na encosta." },
     { "gameKey": "quest/004/SubSea059_00471#TEXT_SUBSEA059_00471_GRYNEWYDA_000_11", "hash": "37BC06E9B7BD704E", "target": "Você certamente mostrou que não deixa obstáculos ficarem no seu caminho." },
-    { "gameKey": "quest/004/SubSea059_00471#TEXT_SUBSEA059_00471_GRYNEWYDA_000_12", "hash": "3A4710E44DF0A894", "target": "Se ao menos esses piratas supostamente pioneiros fossem metade tão trabalhadores quanto você..." },
+    { "gameKey": "quest/004/SubSea059_00471#TEXT_SUBSEA059_00471_GRYNEWYDA_000_12", "hash": "3A4710E44DF0A894", "target": "Se pelo menos esses piratas que se dizem pioneiros trabalhassem metade do que você trabalha..." },
     { "gameKey": "quest/004/SubSea059_00471#TEXT_SUBSEA059_00471_GRYNEWYDA_000_13", "hash": "A33C5EF823F14CB5", "target": "Expandir as fronteiras é muito bom, mas a Almirante deveria saber que não se desbravam terras agrestes com preguiçosos." }
   ]
 }

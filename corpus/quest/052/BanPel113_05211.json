@@ -2,8 +2,8 @@
   "conversation": "quest/052/BanPel113_05211",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/052/BanPel113_05211#TEXT_BANPEL113_05211_SEQ_00", "hash": "96D2DBF234ED6D8A", "target": "Yubli quer reabastecer o estoque de repelente de monstros da agência de viagens.<br><br>※A dificuldade desta missão foi ajustada ao seu nível atual. Além disso, você deve prosseguir com a mesma classe ou job com que aceitou a missão." },
-    { "gameKey": "quest/052/BanPel113_05211#TEXT_BANPEL113_05211_TODO_00", "hash": "D71249052CE21773", "target": "Usar os extratores para colher néctar das fragrant flowers perto de Xodune" },
+    { "gameKey": "quest/052/BanPel113_05211#TEXT_BANPEL113_05211_SEQ_00", "hash": "96D2DBF234ED6D8A", "target": "Yubli quer reabastecer o estoque de repelente de monstros da agência de viagens.<br><br>※A dificuldade desta missão foi ajustada ao seu nível atual. Além disso, você deve prosseguir com a mesma classe ou profissão com que aceitou a missão." },
+    { "gameKey": "quest/052/BanPel113_05211#TEXT_BANPEL113_05211_TODO_00", "hash": "D71249052CE21773", "target": "Usar os extratores para colher néctar das flores perfumadas perto de Xodune" },
     { "gameKey": "quest/052/BanPel113_05211#TEXT_BANPEL113_05211_TODO_01", "hash": "91C7706CE765C6BD", "target": "Entregar o néctar perfumado a Yubli" },
     { "gameKey": "quest/052/BanPel113_05211#TEXT_BANPEL113_05211_YUBLI_000_000", "hash": "89CCEC77C3625A32", "target": "Como parte de nossos esforços contínuos para afastar os monstros da área, temos usado um incenso poderoso. Mas os estoques diminuíram, e logo precisaremos preparar outro lote." },
     { "gameKey": "quest/052/BanPel113_05211#TEXT_BANPEL113_05211_YUBLI_000_001", "hash": "34EF203AAE971CB8", "target": "Infelizmente, não temos os ingredientes necessários em mãos. Fazemos o incenso com o néctar de uma flor muito perfumada. O problema é que ela cresce num lugar um tanto perigoso, então não há muita gente a quem possamos pedir que se arrisque na viagem." },

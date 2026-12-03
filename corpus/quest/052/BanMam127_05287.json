@@ -2,7 +2,7 @@
   "conversation": "quest/052/BanMam127_05287",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/052/BanMam127_05287#TEXT_BANMAM127_05287_SEQ_00", "hash": "85780A7D4163237C", "target": "Kageel Ja tem verduras frescas para entregar.<br><br>※A dificuldade desta missão foi sincronizada com seu nível atual. Além disso, só é possível avançar usando a mesma classe ou o mesmo job com que aceitou a missão." },
+    { "gameKey": "quest/052/BanMam127_05287#TEXT_BANMAM127_05287_SEQ_00", "hash": "85780A7D4163237C", "target": "Kageel Ja tem verduras frescas para entregar.<br><br>※A dificuldade desta missão foi sincronizada com seu nível atual. Além disso, só é possível avançar usando a mesma classe ou profissão com que aceitou a missão." },
     { "gameKey": "quest/052/BanMam127_05287#TEXT_BANMAM127_05287_TODO_00", "hash": "BDA2B28507F2FDB9", "target": "Entregar a cesta de verduras frescas ao morador de Mamook" },
     { "gameKey": "quest/052/BanMam127_05287#TEXT_BANMAM127_05287_TODO_01", "hash": "8A1BE72FB9B95C22", "target": "Falar com Kageel Ja" },
     { "gameKey": "quest/052/BanMam127_05287#TEXT_BANMAM127_05287_KAGEELJA_000_001", "hash": "844EC5A124749FA5", "target": "Posso pedir um favor, <split(<string(gstr1)>, ,1)>? Preciso que você faça uma entrega de verduras a um morador de Mamook." },

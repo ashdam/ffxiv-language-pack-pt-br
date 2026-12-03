@@ -2,7 +2,7 @@
   "conversation": "quest/034/LucKzd011_03418",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/034/LucKzd011_03418#TEXT_LUCKZD011_03418_SEQ_00", "hash": "1A8452AA8DCDD884", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Quest Sync<edgecolortype(0)><colortype(0)><br>Wyd Lad tem outro pedido para você." },
+    { "gameKey": "quest/034/LucKzd011_03418#TEXT_LUCKZD011_03418_SEQ_00", "hash": "1A8452AA8DCDD884", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Sincronização de missão<edgecolortype(0)><colortype(0)><br>Wyd Lad tem outro pedido para você." },
     { "gameKey": "quest/034/LucKzd011_03418#TEXT_LUCKZD011_03418_TODO_00", "hash": "C56820503D8AC6F0", "target": "Entregar o pacote de cogumelos ao Fuath alto" },
     { "gameKey": "quest/034/LucKzd011_03418#TEXT_LUCKZD011_03418_TODO_01", "hash": "56D991A1DA915934", "target": "Entregar a mistura alquímica a Wyd Lad" },
     { "gameKey": "quest/034/LucKzd011_03418#TEXT_LUCKZD011_03418_WYDLAD_000_000", "hash": "87E21339741F0886", "target": "<split(<string(gstr1)>, ,1)>, sei que você já me concedeu seu patrocínio, mas não consideraria fazer isso outra vez?" },

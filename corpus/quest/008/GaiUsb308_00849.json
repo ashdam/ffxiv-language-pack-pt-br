@@ -2,8 +2,8 @@
   "conversation": "quest/008/GaiUsb308_00849",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/008/GaiUsb308_00849#TEXT_GAIUSB308_00849_SEQ_00", "hash": "9F92F4BCCFD2B8D5", "target": "Etgar quer que você volte a eliminar seus demônios." },
-    { "gameKey": "quest/008/GaiUsb308_00849#TEXT_GAIUSB308_00849_SEQ_01", "hash": "6023D7EA051391F1", "target": "Preocupado, Etgar conta que o rio se empanturrou das águas residuais ricas da vinícola, fazendo com que os sapos gigantes se proliferassem descontroladamente. Ele pede que você elimine três desses anfíbios enormes." },
+    { "gameKey": "quest/008/GaiUsb308_00849#TEXT_GAIUSB308_00849_SEQ_00", "hash": "9F92F4BCCFD2B8D5", "target": "Etgar quer que você volte a livrá-lo de mais umas pragas." },
+    { "gameKey": "quest/008/GaiUsb308_00849#TEXT_GAIUSB308_00849_SEQ_01", "hash": "6023D7EA051391F1", "target": "Preocupado, Etgar conta que o rio recebeu tanto resíduo da vinícola, rico em nutrientes, que os sapos gigantes estão se multiplicando sem controle. Ele pede que você elimine três desses anfíbios enormes." },
     { "gameKey": "quest/008/GaiUsb308_00849#TEXT_GAIUSB308_00849_SEQ_02", "hash": "952FA5BCEBA204AA", "target": "Você conteve as ameaças saltitantes gigantescas. Volte a falar com Etgar e conte que o serviço está feito." },
     { "gameKey": "quest/008/GaiUsb308_00849#TEXT_GAIUSB308_00849_SEQ_03", "hash": "40F3B9DB7E7D5185", "target": "Embora aliviado por você ter dado um jeito nas pragas embriagadas de açúcar, Etgar continua preocupado com o impacto da produção de vinho no ambiente natural. Você não consegue deixar de se sentir melhor com a profissão que escolheu e sua relativa falta de complicações." },
     { "gameKey": "quest/008/GaiUsb308_00849#TEXT_GAIUSB308_00849_TODO_00", "hash": "00693B2F9856FE58", "target": "Matar sapos gigantes" },

@@ -2,7 +2,7 @@
   "conversation": "quest/052/BanMam115_05275",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/052/BanMam115_05275#TEXT_BANMAM115_05275_SEQ_00", "hash": "7A1B34CE937C818B", "target": "Kageel Ja precisa da sua ajuda para divulgar os produtos disponíveis na plantação.<br><br>※A dificuldade desta missão foi sincronizada com seu nível atual. Além disso, só é possível avançar usando a mesma classe ou o mesmo job com que aceitou a missão." },
+    { "gameKey": "quest/052/BanMam115_05275#TEXT_BANMAM115_05275_SEQ_00", "hash": "7A1B34CE937C818B", "target": "Kageel Ja precisa da sua ajuda para divulgar os produtos disponíveis na plantação.<br><br>※A dificuldade desta missão foi sincronizada com seu nível atual. Além disso, só é possível avançar usando a mesma classe ou profissão com que aceitou a missão." },
     { "gameKey": "quest/052/BanMam115_05275#TEXT_BANMAM115_05275_TODO_00", "hash": "AAC622DEF1F66402", "target": "Com o modo de conversa em <colortype(500)><edgecolortype(501)>Falar<edgecolortype(0)><colortype(0)>, digitar “A plantação tem verduras frescas” para informar os habitantes de Mamook" },
     { "gameKey": "quest/052/BanMam115_05275#TEXT_BANMAM115_05275_TODO_01", "hash": "35A81666DB2F35CF", "target": "Falar com Kageel Ja" },
     { "gameKey": "quest/052/BanMam115_05275#TEXT_BANMAM115_05275_KAGEELJA_000_001", "hash": "EF7C45AD5B620667", "target": "Com os campos semeados, as plantas crescidas e os estoques cheios de verduras, Gok Golma está correspondendo a todas as expectativas!" },

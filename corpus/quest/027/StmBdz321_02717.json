@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/027/StmBdz321_02717#TEXT_STMBDZ321_02717_SEQ_00", "hash": "D99D1FEC2E87603A", "target": "Zansetsu mantém os lábios firmemente cerrados." },
-    { "gameKey": "quest/027/StmBdz321_02717#TEXT_STMBDZ321_02717_TODO_00", "hash": "28A7B8300BB56E43", "target": "Vasculhar os wildfowl nests e obter tesouro de aves silvestres" },
+    { "gameKey": "quest/027/StmBdz321_02717#TEXT_STMBDZ321_02717_TODO_00", "hash": "28A7B8300BB56E43", "target": "Vasculhar os ninhos de aves selvagens e obter tesouro de aves silvestres" },
     { "gameKey": "quest/027/StmBdz321_02717#TEXT_STMBDZ321_02717_TODO_01", "hash": "A905C1FB2B7E753E", "target": "Entregar o tesouro de aves silvestres a Zansetsu" },
     { "gameKey": "quest/027/StmBdz321_02717#TEXT_STMBDZ321_02717_ZANSETSU_000_000", "hash": "16668E3BAE69514E", "target": "Custe o que custar, preciso achar um jeito de pôr as mãos em─" },
     { "gameKey": "quest/027/StmBdz321_02717#TEXT_STMBDZ321_02717_ZANSETSU_000_001", "hash": "4EA6823C5F030D79", "target": "Aha! Você! Sim, <italic(1)>você<italic(0)>, <if(gnum4,minha amiga,meu amigo)>─é impossível confundir esse brilho de ousadia no olhar. Deve ser <if(gnum4,uma aventureira,um aventureiro)>! Aceitaria dar uma mãozinha a este sujeito?" },

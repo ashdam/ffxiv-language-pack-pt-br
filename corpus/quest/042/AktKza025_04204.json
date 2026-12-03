@@ -2,7 +2,7 @@
   "conversation": "quest/042/AktKza025_04204",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/042/AktKza025_04204#TEXT_AKTKZA025_04204_SEQ_00", "hash": "1B1B5B06F44A032B", "target": "<colortype(508)><edgecolortype(509)> Quest Sync<edgecolortype(0)><colortype(0)><br>O Arkasodara tímido precisa de proteção." },
+    { "gameKey": "quest/042/AktKza025_04204#TEXT_AKTKZA025_04204_SEQ_00", "hash": "1B1B5B06F44A032B", "target": "<colortype(508)><edgecolortype(509)> Sincronização de missão<edgecolortype(0)><colortype(0)><br>O Arkasodara tímido precisa de proteção." },
     { "gameKey": "quest/042/AktKza025_04204#TEXT_AKTKZA025_04204_TODO_00", "hash": "F3729BCE617DCD30", "target": "Falar com o Arkasodara tímido" },
     { "gameKey": "quest/042/AktKza025_04204#TEXT_AKTKZA025_04204_TODO_01", "hash": "E060380631A769DD", "target": "Falar com o Arkasodara tímido novamente" },
     { "gameKey": "quest/042/AktKza025_04204#TEXT_AKTKZA025_04204_TODO_02", "hash": "CC2D1272FF395C45", "target": "Examinar os locais indicados e derrotar os inimigos que encontrar" },

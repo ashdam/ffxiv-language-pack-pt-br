@@ -2,9 +2,9 @@
   "conversation": "quest/052/BanPel108_05206",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/052/BanPel108_05206#TEXT_BANPEL108_05206_SEQ_00", "hash": "43BE08CE2DF8F275", "target": "Yubli pede sua ajuda para recuperar um pertence perdido.<br><br>※A dificuldade desta missão foi ajustada ao seu nível atual. Além disso, você deve prosseguir com a mesma classe ou job com que aceitou a missão." },
-    { "gameKey": "quest/052/BanPel108_05206#TEXT_BANPEL108_05206_TODO_00", "hash": "C4FE4029B944F740", "target": "Procurar a misplaced bag" },
-    { "gameKey": "quest/052/BanPel108_05206#TEXT_BANPEL108_05206_TODO_01", "hash": "EDA6A65FA9A12CC2", "target": "Entregar a misplaced bag a Yubli" },
+    { "gameKey": "quest/052/BanPel108_05206#TEXT_BANPEL108_05206_SEQ_00", "hash": "43BE08CE2DF8F275", "target": "Yubli pede sua ajuda para recuperar um pertence perdido.<br><br>※A dificuldade desta missão foi ajustada ao seu nível atual. Além disso, você deve prosseguir com a mesma classe ou profissão com que aceitou a missão." },
+    { "gameKey": "quest/052/BanPel108_05206#TEXT_BANPEL108_05206_TODO_00", "hash": "C4FE4029B944F740", "target": "Procurar a bolsa extraviada" },
+    { "gameKey": "quest/052/BanPel108_05206#TEXT_BANPEL108_05206_TODO_01", "hash": "EDA6A65FA9A12CC2", "target": "Entregar a bolsa extraviada a Yubli" },
     { "gameKey": "quest/052/BanPel108_05206#TEXT_BANPEL108_05206_YUBLI_000_001", "hash": "E1CFC00EC4C9D970", "target": "Que situação complicada. Uma pessoa hospedada aqui veio me dizer que perdeu algo muito importante durante um passeio. O problema é que o resto da equipe está ocupado..." },
     { "gameKey": "quest/052/BanPel108_05206#TEXT_BANPEL108_05206_YUBLI_000_002", "hash": "111C637111AB0DAC", "target": "Receio que seja um trabalho para <if(gnum4,a ágil consultora,o ágil consultor)> da Agência de Viagens de Tural. Pode localizar o objeto perdido? É melhor agirmos depressa, antes que seja roubado ou levado pela correnteza." },
     { "gameKey": "quest/052/BanPel108_05206#TEXT_BANPEL108_05206_YUBLI_000_003", "hash": "951625449573188C", "target": "Procure uma bolsa de lona. A pessoa acha que a perdeu no Respiro Intermediário." },

@@ -2,9 +2,9 @@
   "conversation": "quest/006/ClsGld011_00608",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/006/ClsGld011_00608#TEXT_CLSGLD011_00608_SEQ_00", "hash": "4FC54D5577A261A3", "target": "Jemime quer que você reafirme seu desejo de entrar na Goldsmiths' Guild." },
+    { "gameKey": "quest/006/ClsGld011_00608#TEXT_CLSGLD011_00608_SEQ_00", "hash": "4FC54D5577A261A3", "target": "Jemime quer que você reafirme seu desejo de entrar na Guilda dos Ourives." },
     { "gameKey": "quest/006/ClsGld011_00608#TEXT_CLSGLD011_00608_SEQ_01", "hash": "84AF45FEB148D6E4", "target": "A recepcionista pede que você se apresente a Serendipity, a jovem responsável pela guilda. Procure-a e demonstre seu desejo ardente de seguir o ofício de ourives." },
-    { "gameKey": "quest/006/ClsGld011_00608#TEXT_CLSGLD011_00608_SEQ_02", "hash": "FD4DCFAFDA87262D", "target": "A Senhora Serendipity recebe você com entusiasmo e presenteia você com um weathered chaser hammer. Com a nova ferramenta do seu ofício em mãos, fale novamente com a chefe da guilda para iniciar sua jornada na ourivesaria." },
+    { "gameKey": "quest/006/ClsGld011_00608#TEXT_CLSGLD011_00608_SEQ_02", "hash": "FD4DCFAFDA87262D", "target": "A Senhora Serendipity recebe você com entusiasmo e presenteia você com um martelo de cinzelador desgastado. Com a nova ferramenta do seu ofício em mãos, fale novamente com a chefe da guilda para iniciar sua jornada na ourivesaria." },
     { "gameKey": "quest/006/ClsGld011_00608#TEXT_CLSGLD011_00608_TODO_00", "hash": "1B2F84AC0756AAB5", "target": "Falar com a Senhora Serendipity" },
     { "gameKey": "quest/006/ClsGld011_00608#TEXT_CLSGLD011_00608_JEMIME_000_1", "hash": "8DF0BC9EE91FC130", "target": "Antes de iniciar sua jornada na ourivesaria, você precisa falar com a chefe da nossa guilda. Tudo pronto para isso?" },
     { "gameKey": "quest/006/ClsGld011_00608#TEXT_CLSGLD011_00608_JEMIME_000_2", "hash": "2F4615A9974B6781", "target": "Você encontrará a Senhora Serendipity na oficina, logo abaixo da escada." },
@@ -25,8 +25,8 @@
     { "gameKey": "quest/006/ClsGld011_00608#TEXT_CLSGLD011_00608_SERENDIPITY_000_14", "hash": "109C84EE1E400CCB", "target": "Foi inspirador o bastante, não foi?" },
     { "gameKey": "quest/006/ClsGld011_00608#TEXT_CLSGLD011_00608_SERENDIPITY_000_15", "hash": "A29C1BC69B2A92A6", "target": "Ótimo! Próximo assunto: aqui está seu novo martelo de cinzelador. Bem... digo “novo”, mas ele está um pouco gasto." },
     { "gameKey": "quest/006/ClsGld011_00608#TEXT_CLSGLD011_00608_SERENDIPITY_000_16", "hash": "4C592D8E3FE2EB03", "target": "Mas não se preocupe com isso! Só me mostre que sabe segurá-lo para podermos começar." },
-    { "gameKey": "quest/006/ClsGld011_00608#TEXT_CLSGLD011_00608_SYSTEM_000_20", "hash": "C21BC19B41061172", "target": "Você desbloqueou uma nova classe! Para mudar para ela a qualquer momento, basta equipar a arma recebida nesta missão." },
-    { "gameKey": "quest/006/ClsGld011_00608#TEXT_CLSGLD011_00608_SYSTEM_000_21", "hash": "12CEFD7E6A9AC14E", "target": "Ao mudar de classe, você pode usar os <colortype(500)><edgecolortype(501)>gear sets<edgecolortype(0)><colortype(0)> para registrar e salvar seus equipamentos. Depois, poderá usá-los para trocar de classe instantaneamente, sem precisar equipar armas ou equipamentos manualmente." },
-    { "gameKey": "quest/006/ClsGld011_00608#TEXT_CLSGLD011_00608_SYSTEM_000_22", "hash": "AD903A48E2031FC3", "target": "O botão da interface Gear Set fica na parte superior da janela <colortype(500)><edgecolortype(501)>Character<edgecolortype(0)><colortype(0)>." }
+    { "gameKey": "quest/006/ClsGld011_00608#TEXT_CLSGLD011_00608_SYSTEM_000_20", "hash": "C21BC19B41061172", "target": "Você desbloqueou uma nova classe! Para mudar para ela a qualquer momento, basta equipar a ferramenta recebida nesta missão." },
+    { "gameKey": "quest/006/ClsGld011_00608#TEXT_CLSGLD011_00608_SYSTEM_000_21", "hash": "12CEFD7E6A9AC14E", "target": "Ao mudar de classe, você pode usar os <colortype(500)><edgecolortype(501)>conjuntos de equipamento<edgecolortype(0)><colortype(0)> para registrar e salvar seus equipamentos. Depois, poderá usá-los para trocar de classe instantaneamente, sem precisar equipar armas ou equipamentos manualmente." },
+    { "gameKey": "quest/006/ClsGld011_00608#TEXT_CLSGLD011_00608_SYSTEM_000_22", "hash": "AD903A48E2031FC3", "target": "O botão “Lista de conjuntos de equipamentos” fica na parte superior da janela <colortype(500)><edgecolortype(501)>Personagem<edgecolortype(0)><colortype(0)>." }
   ]
 }

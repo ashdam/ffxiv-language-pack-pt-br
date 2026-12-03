@@ -2,9 +2,9 @@
   "conversation": "quest/042/AktKzf015_04270",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/042/AktKzf015_04270#TEXT_AKTKZF015_04270_SEQ_00", "hash": "54BB273EBF2E6576", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Quest Sync<edgecolortype(0)><colortype(0)><br>Mihreen cantarola uma melodia." },
-    { "gameKey": "quest/042/AktKzf015_04270#TEXT_AKTKZF015_04270_TODO_00", "hash": "E6EB2386A1E8854E", "target": "Falar com o Auri boy" },
-    { "gameKey": "quest/042/AktKzf015_04270#TEXT_AKTKZF015_04270_TODO_01", "hash": "9C4CD53899167C9D", "target": "Escolher uma flor e falar com o Auri boy novamente" },
+    { "gameKey": "quest/042/AktKzf015_04270#TEXT_AKTKZF015_04270_SEQ_00", "hash": "54BB273EBF2E6576", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Sincronização de missão<edgecolortype(0)><colortype(0)><br>Mihreen cantarola uma melodia." },
+    { "gameKey": "quest/042/AktKzf015_04270#TEXT_AKTKZF015_04270_TODO_00", "hash": "E6EB2386A1E8854E", "target": "Falar com o menino Au Ra" },
+    { "gameKey": "quest/042/AktKzf015_04270#TEXT_AKTKZF015_04270_TODO_01", "hash": "9C4CD53899167C9D", "target": "Escolher uma flor e falar com o menino Au Ra novamente" },
     { "gameKey": "quest/042/AktKzf015_04270#TEXT_AKTKZF015_04270_TODO_02", "hash": "B77216682DBFD437", "target": "Falar com Mihreen" },
     { "gameKey": "quest/042/AktKzf015_04270#TEXT_AKTKZF015_04270_MIHREEN_000_001", "hash": "F793562E3FE6E7C8", "target": "Espere... será? Sim... você é uma das pessoas heroicas que nos ajudaram a repelir as feras! Ah, que honra poder falar com você!" },
     { "gameKey": "quest/042/AktKzf015_04270#TEXT_AKTKZF015_04270_MIHREEN_000_002", "hash": "AFEC05F573DADDB0", "target": "Lembra de mim? Talvez não, mas fui uma das pessoas que você salvou daquela horda voraz. Não tenho palavras para expressar minha gratidão." },

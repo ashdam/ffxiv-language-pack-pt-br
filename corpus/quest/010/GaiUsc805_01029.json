@@ -4,12 +4,12 @@
   "entries": [
     { "gameKey": "quest/010/GaiUsc805_01029#TEXT_GAIUSC805_01029_SEQ_00", "hash": "D1D3AAC8545CCA38", "target": "Ahtzatrach procura alguém de mão firme e rápida com a espada." },
     { "gameKey": "quest/010/GaiUsc805_01029#TEXT_GAIUSC805_01029_SEQ_01", "hash": "3009F0DE19733945", "target": "Ahtzatrach espera reduzir o número de Saqueadores da Serpente antes da batalha e pede que você mate cinco deles." },
-    { "gameKey": "quest/010/GaiUsc805_01029#TEXT_GAIUSC805_01029_SEQ_02", "hash": "58B2731578AB72C7", "target": "Você cumpriu a tarefa. Informe Ahtzatrach sobre seu sucesso." },
+    { "gameKey": "quest/010/GaiUsc805_01029#TEXT_GAIUSC805_01029_SEQ_02", "hash": "58B2731578AB72C7", "target": "Você cumpriu a tarefa. Dê parte a Ahtzatrach." },
     { "gameKey": "quest/010/GaiUsc805_01029#TEXT_GAIUSC805_01029_SEQ_03", "hash": "DCB79D98AD52B029", "target": "Ahtzatrach está radiante por saber que os Saqueadores da Serpente precisarão lamber as feridas por um tempo." },
     { "gameKey": "quest/010/GaiUsc805_01029#TEXT_GAIUSC805_01029_TODO_00", "hash": "BA4DBFFDBF3E2710", "target": "Matar Saqueadores da Serpente" },
-    { "gameKey": "quest/010/GaiUsc805_01029#TEXT_GAIUSC805_01029_TODO_01", "hash": "BFED2867E1DB7203", "target": "Informar Ahtzatrach" },
-    { "gameKey": "quest/010/GaiUsc805_01029#TEXT_GAIUSC805_01029_AHTZATRACH_000_000", "hash": "0E158D88F9B41AAF", "target": "Os Saqueadores da Serpente são piratas que adotam o deus dos Sahagin como seu. Que espécie deplorável de pirata faz preces a Leviatã?" },
-    { "gameKey": "quest/010/GaiUsc805_01029#TEXT_GAIUSC805_01029_AHTZATRACH_000_001", "hash": "BEFD2B55D1E7C1EF", "target": "Como todo fanático, o fervor deles cresce com seus números. Subtrair cinco fanáticos do rebanho deve esfriar o ardor deles por um tempo." },
-    { "gameKey": "quest/010/GaiUsc805_01029#TEXT_GAIUSC805_01029_AHTZATRACH_000_020", "hash": "2C19C4076E69F74E", "target": "Isso vai ensinar àqueles Saqueadores que se colhe o que se planta! Pode ficar em paz sabendo que tornou os mares mais seguros para todos." }
+    { "gameKey": "quest/010/GaiUsc805_01029#TEXT_GAIUSC805_01029_TODO_01", "hash": "BFED2867E1DB7203", "target": "Dar parte a Ahtzatrach" },
+    { "gameKey": "quest/010/GaiUsc805_01029#TEXT_GAIUSC805_01029_AHTZATRACH_000_000", "hash": "0E158D88F9B41AAF", "target": "Os Saqueadores da Serpente são piratas que fizeram do deus dos Sahagin o seu próprio deus. Que espécie de pirata miserável reza pra Leviatã?" },
+    { "gameKey": "quest/010/GaiUsc805_01029#TEXT_GAIUSC805_01029_AHTZATRACH_000_001", "hash": "BEFD2B55D1E7C1EF", "target": "Fanático sempre se anima quando tá em bando. Tire cinco do rebanho e a empolgação deles passa por um tempo." },
+    { "gameKey": "quest/010/GaiUsc805_01029#TEXT_GAIUSC805_01029_AHTZATRACH_000_020", "hash": "2C19C4076E69F74E", "target": "Isso ensina aos Saqueadores que se colhe o que se planta! Pode ficar em paz. Você tornou os mares mais seguros pra todo mundo." }
   ]
 }

@@ -2,7 +2,7 @@
   "conversation": "quest/050/KinGzb001_05030",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/050/KinGzb001_05030#TEXT_KINGZB001_05030_SEQ_00", "hash": "9A3EFC654BBF87C6", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Quest Sync<edgecolortype(0)><colortype(0)><br>Tsivlu está contando os dias para voltar a comerciar normalmente." },
+    { "gameKey": "quest/050/KinGzb001_05030#TEXT_KINGZB001_05030_SEQ_00", "hash": "9A3EFC654BBF87C6", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Sincronização de missão<edgecolortype(0)><colortype(0)><br>Tsivlu está contando os dias para voltar a comerciar normalmente." },
     { "gameKey": "quest/050/KinGzb001_05030#TEXT_KINGZB001_05030_TODO_00", "hash": "AE8A2D8C7727F3F9", "target": "Inspecionar as carroças danificadas" },
     { "gameKey": "quest/050/KinGzb001_05030#TEXT_KINGZB001_05030_TODO_01", "hash": "72CF5F8AB8704BE3", "target": "Falar com Tsivlu" },
     { "gameKey": "quest/050/KinGzb001_05030#TEXT_KINGZB001_05030_TSIVLU_000_000", "hash": "6B3A08FEE9A042F2", "target": "Ah, você deve ser <if(gnum4,a artesã,o artesão)> de Tuliyollal! Chegou bem na hora. Precisamos avaliar o quanto antes os danos que a tempestade causou às carroças, então peço que comece a inspeção imediatamente." },

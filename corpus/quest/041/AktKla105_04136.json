@@ -5,7 +5,7 @@
     { "gameKey": "quest/041/AktKla105_04136#TEXT_AKTKLA105_04136_SEQ_00", "hash": "97D755ACF9290E05", "target": "Rurusha tem um pedido a fazer a você." },
     { "gameKey": "quest/041/AktKla105_04136#TEXT_AKTKLA105_04136_TODO_00", "hash": "B2CD4D51FA402964", "target": "Falar com a comerciante" },
     { "gameKey": "quest/041/AktKla105_04136#TEXT_AKTKLA105_04136_TODO_01", "hash": "0C42F3ADB57714D4", "target": "Falar com Rurusha" },
-    { "gameKey": "quest/041/AktKla105_04136#TEXT_AKTKLA105_04136_TODO_02", "hash": "2C96B40A3619655D", "target": "<if([lnum1<lnum2],Fabricar um gold core <sheet(Addon,9,0)>,Entregar o gold core <sheet(Addon,9,0)> a Rurusha)>" },
+    { "gameKey": "quest/041/AktKla105_04136#TEXT_AKTKLA105_04136_TODO_02", "hash": "2C96B40A3619655D", "target": "<if([lnum1<lnum2],Fabricar um núcleo de ouro<sheet(Addon,9,0)>,Entregar o núcleo de ouro<sheet(Addon,9,0)> a Rurusha)>" },
     { "gameKey": "quest/041/AktKla105_04136#TEXT_AKTKLA105_04136_RURUSHA_000_001", "hash": "D66B76C6E383627B", "target": "Que bom ter você de volta, <split(<string(gstr1)>, ,1)>. É uma alegria ver você de novo." },
     { "gameKey": "quest/041/AktKla105_04136#TEXT_AKTKLA105_04136_RURUSHA_000_002", "hash": "55F59B8A256D92DE", "target": "Acabamos de receber a notícia de que a entrega dos materiais para o núcleo chegou ao porto." },
     { "gameKey": "quest/041/AktKla105_04136#TEXT_AKTKLA105_04136_RURUSHA_000_003", "hash": "EAAE78433F732BB7", "target": "Boric já estava saindo para buscá-los, mas, agora que você está aqui, posso pedir que o acompanhe? Quero ter certeza da qualidade dessa mercadoria e confio no seu olhar criterioso para o artesanato." },
@@ -13,7 +13,7 @@
     { "gameKey": "quest/041/AktKla105_04136#TEXT_AKTKLA105_04136_BORIC_000_005", "hash": "4A9868A879186056", "target": "Vamos indo, então. A comerciante disse que esperaria por nós no Porto do Erudito." },
     { "gameKey": "quest/041/AktKla105_04136#TEXT_AKTKLA105_04136_RURUSHA_000_010", "hash": "B26298422F72E1D0", "target": "Desculpe mandar você sair quando acabou de chegar, mas não quero deixar nada ao acaso com esses materiais." },
     { "gameKey": "quest/041/AktKla105_04136#TEXT_AKTKLA105_04136_BORIC_000_011", "hash": "FB12F997C5C403F7", "target": "Ah, <split(<string(gstr1)>, ,1)>! Esta é a comerciante de quem eu falei." },
-    { "gameKey": "quest/041/AktKla105_04136#TEXT_AKTKLA105_04136_MERCHANT04136_000_015", "hash": "09C448B3F6E6ED9F", "target": "Olá, olá! Como vão neste belo dia? Vocês dois são de Studium, não são?" },
+    { "gameKey": "quest/041/AktKla105_04136#TEXT_AKTKLA105_04136_MERCHANT04136_000_015", "hash": "09C448B3F6E6ED9F", "target": "Olá, olá! Como vão neste belo dia? Vocês dois são do Studium, não são?" },
     { "gameKey": "quest/041/AktKla105_04136#TEXT_AKTKLA105_04136_BORIC_100_015", "hash": "556D12DFFDF4C8C4", "target": "Sim, somos. A Professora Rurusha nos enviou para..." },
     { "gameKey": "quest/041/AktKla105_04136#TEXT_AKTKLA105_04136_MERCHANT04136_000_016", "hash": "3F9B97710252FA86", "target": "Ah, então vieram buscar os minerais. Deem uma olhada neles e me digam se estão do agrado de vocês." },
     { "gameKey": "quest/041/AktKla105_04136#TEXT_AKTKLA105_04136_BORIC_000_017", "hash": "D039AEFDB7B54DB6", "target": "Bem, parecem ser o que pedimos. O que você acha, <split(<string(gstr1)>, ,1)>?" },
@@ -54,7 +54,7 @@
     { "gameKey": "quest/041/AktKla105_04136#TEXT_AKTKLA105_04136_BORIC_000_051", "hash": "9F822EFF1AFA6BE6", "target": "É... lindo. Vá mostrar à professora!" },
     { "gameKey": "quest/041/AktKla105_04136#TEXT_AKTKLA105_04136_RURUSHA_000_052", "hash": "D116DF00752FBD6F", "target": "Estamos tão, tão perto. Me avise quando terminar de fazer o núcleo." },
     { "gameKey": "quest/041/AktKla105_04136#TEXT_AKTKLA105_04136_RURUSHA_000_055", "hash": "C2725E88E6AD3E99", "target": "Bem, foi um trabalho de dar nos nervos, mas consegui substituir o núcleo antigo pelo novo que você fez. Agora só precisamos rezar para que funcione..." },
-    { "gameKey": "quest/041/AktKla105_04136#TEXT_AKTKLA105_04136_SYSTEM_000_056", "hash": "320EE61EF6FFA3BE", "target": "Por um brevíssimo instante, a Dhyata Dourada levantou voo! Infelizmente, ela cai de imediato sobre a mesa. Agora é possível ouvir um ruído de peças soltas vindo de dentro dela." },
+    { "gameKey": "quest/041/AktKla105_04136#TEXT_AKTKLA105_04136_SYSTEM_000_056", "hash": "320EE61EF6FFA3BE", "target": "Por um brevíssimo instante, a Dhyata Dourada levantou voo! Infelizmente, ela caiu de imediato sobre a mesa. Agora é possível ouvir um ruído de peças soltas vindo de dentro dela." },
     { "gameKey": "quest/041/AktKla105_04136#TEXT_AKTKLA105_04136_RURUSHA_000_057", "hash": "172A3BAAD6187408", "target": "Ora, vejam só! Ela realmente <italic(1)>consegue<italic(0)> voar como uma aeronave!" },
     { "gameKey": "quest/041/AktKla105_04136#TEXT_AKTKLA105_04136_BORIC_000_058", "hash": "BBA9820258281DF8", "target": "Mal posso acreditar no que vejo! A senhora tem certeza de que não é de origem alagana? Não consigo pensar em outra civilização antiga capaz de fabricar uma mammet assim." },
     { "gameKey": "quest/041/AktKla105_04136#TEXT_AKTKLA105_04136_BORIC_000_059", "hash": "C8161C71E76A3FD5", "target": "Hmm... Mas é estranho que continue funcionando mal, apesar de termos substituído todas as peças." },
@@ -67,7 +67,7 @@
     { "gameKey": "quest/041/AktKla105_04136#TEXT_AKTKLA105_04136_RURUSHA_000_066", "hash": "57334E397469C588", "target": "Pensem no estado em que a encontramos e, agora, por todos os deuses, ela já consegue voar! Fizemos um progresso incrível." },
     { "gameKey": "quest/041/AktKla105_04136#TEXT_AKTKLA105_04136_RURUSHA_000_067", "hash": "F5DD0FC52C007232", "target": "Dito isso, aquele ruído de peças soltas de agora há pouco me preocupa. Talvez eu tenha cometido um erro ao instalar as peças novas. Precisaremos desmontá-la de novo e ver se conseguimos deduzir o que deu errado." },
     { "gameKey": "quest/041/AktKla105_04136#TEXT_AKTKLA105_04136_RURUSHA_000_068", "hash": "9D3C4058B2597957", "target": "Até lá, peço que descansem. Avisarei assim que terminarmos." },
-    { "gameKey": "quest/041/AktKla105_04136#TEXT_AKTKLA105_04136_SYSTEM_000_069", "hash": "02E91914E5A35A9A", "target": "A próxima missão estará disponível com Rurusha ao atingir o nível 88 como Blacksmith, Armorer ou Goldsmith." },
+    { "gameKey": "quest/041/AktKla105_04136#TEXT_AKTKLA105_04136_SYSTEM_000_069", "hash": "02E91914E5A35A9A", "target": "A próxima missão estará disponível com Rurusha ao atingir o nível 88 em uma destas classes: ferreiro, armeiro ou ourives." },
     { "gameKey": "quest/041/AktKla105_04136#TEXT_AKTKLA105_04136_SYSTEM_100_070", "hash": "E8F2C3F00A810378", "target": "Os itens de qualidade normal fabricados nesta missão não têm utilidade e não podem ser vendidos. Recomendamos que você os descarte." }
   ]
 }

@@ -2,10 +2,10 @@
   "conversation": "quest/036/BanPix110_03698",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/036/BanPix110_03698#TEXT_BANPIX110_03698_SEQ_00", "hash": "048F8559E9152C8B", "target": "Uin Nee precisa de néctar.<br><br>※A dificuldade desta missão foi ajustada ao seu nível atual. Além disso, só é possível avançar usando a mesma classe ou job com que aceitou a missão." },
+    { "gameKey": "quest/036/BanPix110_03698#TEXT_BANPIX110_03698_SEQ_00", "hash": "048F8559E9152C8B", "target": "Uin Nee precisa de néctar.<br><br>※A dificuldade desta missão foi ajustada ao seu nível atual. Além disso, só é possível avançar usando a mesma classe ou profissão com que aceitou a missão." },
     { "gameKey": "quest/036/BanPix110_03698#TEXT_BANPIX110_03698_TODO_00", "hash": "53000E3ACDFC2BC4", "target": "Falar com Lugg Aenc" },
-    { "gameKey": "quest/036/BanPix110_03698#TEXT_BANPIX110_03698_TODO_01", "hash": "6FACF1645DA7872F", "target": "Montar no porxie, ir ao Handmirror Lake e sugar um pouco de néctar" },
-    { "gameKey": "quest/036/BanPix110_03698#TEXT_BANPIX110_03698_TODO_02", "hash": "E563FBB11825EFC4", "target": "Reportar-se a Uin Nee" },
+    { "gameKey": "quest/036/BanPix110_03698#TEXT_BANPIX110_03698_TODO_01", "hash": "6FACF1645DA7872F", "target": "Montar no porxie, ir ao Lago do Espelho de Mão e sugar um pouco de néctar" },
+    { "gameKey": "quest/036/BanPix110_03698#TEXT_BANPIX110_03698_TODO_02", "hash": "E563FBB11825EFC4", "target": "Falar com Uin Nee" },
     { "gameKey": "quest/036/BanPix110_03698#TEXT_BANPIX110_03698_UINNEE_000_000", "hash": "9BDD943E2B6C3824", "target": "Vamos brincar de adivinhar, <split(<string(gstr1)>, ,1)>? Adivinhe o que eu amo mais do que <italic(1)>tudo<italic(0)> no mundo! Não, não é você, criatura boba. É néctar! Néctar doce, delicioso e maravilhoso!" },
     { "gameKey": "quest/036/BanPix110_03698#TEXT_BANPIX110_03698_UINNEE_000_001", "hash": "5A576BCA2F09A2AC", "target": "E adivinhe o que eu amo <italic(1)>quase<italic(0)> tanto quanto néctar? Ora, os porxies simplesmente <italic(1)>perfeitos<italic(0)> que os Nu Mou fizeram para juntarmos todo o néctar que conseguirmos beber!" },
     { "gameKey": "quest/036/BanPix110_03698#TEXT_BANPIX110_03698_UINNEE_000_002", "hash": "BFE4661974841A64", "target": "Agora deixe <italic(1)>eu<italic(0)> adivinhar: você sempre quis montar num porxie também? Então hoje é seu dia de sorte! Basta falar com Lugg Aenc, e logo você estará nas costas de um dos nossos familiares encantadores! Não parece divertido?" },
