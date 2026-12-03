@@ -159,7 +159,7 @@
     {
       "expansion": null,
       "content": "Action",
-      "translated": 0,
+      "translated": 6,
       "total": 44412,
       "wholeSheet": true
     },
@@ -26146,7 +26146,7 @@
         "pending": 0,
         "stale": 0,
         "excluded": 50553,
-        "excludedTranslated": 0,
+        "excludedTranslated": 6,
         "chars": 529650,
         "percent": 100
       },
@@ -26231,7 +26231,7 @@
             "pending": 0,
             "stale": 0,
             "excluded": 48863,
-            "excludedTranslated": 0,
+            "excludedTranslated": 6,
             "chars": 124436,
             "percent": 100
           },
@@ -26248,7 +26248,7 @@
                 "pending": 0,
                 "stale": 0,
                 "excluded": 45456,
-                "excludedTranslated": 0,
+                "excludedTranslated": 6,
                 "chars": 0,
                 "percent": 0
               },
@@ -31513,7 +31513,7 @@
         "total": 67712,
         "translated": 67712,
         "pending": 0,
-        "stale": 1,
+        "stale": 0,
         "excluded": 1308,
         "excludedTranslated": 1308,
         "chars": 5001151,
@@ -31975,7 +31975,7 @@
             "total": 65779,
             "translated": 65779,
             "pending": 0,
-            "stale": 1,
+            "stale": 0,
             "excluded": 1241,
             "excludedTranslated": 1241,
             "chars": 4909830,
@@ -32010,7 +32010,7 @@
                 "total": 14882,
                 "translated": 14882,
                 "pending": 0,
-                "stale": 1,
+                "stale": 0,
                 "excluded": 698,
                 "excludedTranslated": 698,
                 "chars": 538082,
@@ -53851,8 +53851,8 @@
       "sheet": "Action",
       "content": "Actions",
       "total": 44412,
-      "translated": 0,
-      "pending": 44412,
+      "translated": 6,
+      "pending": 44406,
       "pendingPercent": 100
     },
     {
