@@ -2,9 +2,9 @@
   "conversation": "quest/035/LucKzj022_03585",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/035/LucKzj022_03585#TEXT_LUCKZJ022_03585_SEQ_00", "hash": "BB202EE013D53529", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Quest Sync<edgecolortype(0)><colortype(0)><br>Um estranho incidente não sai da cabeça deste Ondo..." },
+    { "gameKey": "quest/035/LucKzj022_03585#TEXT_LUCKZJ022_03585_SEQ_00", "hash": "BB202EE013D53529", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Sincronização de missão<edgecolortype(0)><colortype(0)><br>Um estranho incidente não sai da cabeça deste Ondo..." },
     { "gameKey": "quest/035/LucKzj022_03585#TEXT_LUCKZJ022_03585_TODO_00", "hash": "206BEC097AD94B8E", "target": "Falar com Mosha-Moa em Kholusia" },
-    { "gameKey": "quest/035/LucKzj022_03585#TEXT_LUCKZJ022_03585_TODO_01", "hash": "411C63241D0D2C8C", "target": "Entregar a laranja ao Ondo aflito em Tempest" },
+    { "gameKey": "quest/035/LucKzj022_03585#TEXT_LUCKZJ022_03585_TODO_01", "hash": "411C63241D0D2C8C", "target": "Entregar a laranja kholusiana ao Ondo aflito na Tempestade" },
     { "gameKey": "quest/035/LucKzj022_03585#TEXT_LUCKZJ022_03585_WORRYONDO03585_000_000", "hash": "984325BBD5D58F64", "target": "Ajude-me, sem-nadadeiras! Ajude-me! Seu povo e seus costumes desconcertantes me deixaram completamente perdido!" },
     { "gameKey": "quest/035/LucKzj022_03585#TEXT_LUCKZJ022_03585_WORRYONDO03585_000_001", "hash": "C126C1D0FBF442E6", "target": "Um amigo meu, Paushs Ooan, quis negociar com os sem-nadadeiras. Grãos por marissscos, uma troca simples, com lucro garantido para os dois lados." },
     { "gameKey": "quest/035/LucKzj022_03585#TEXT_LUCKZJ022_03585_WORRYONDO03585_000_002", "hash": "226A7A30FFD2532C", "target": "Porém, o saco que meu amigo foi buscar na costa estava cheio de cascalho, não de grãos! Ele se sentiu tão traído que agora se recusa a negociar com os sem-nadadeiras, tamanha a desssconfiança que tem de todos vocês." },
@@ -20,9 +20,9 @@
     { "gameKey": "quest/035/LucKzj022_03585#TEXT_LUCKZJ022_03585_MOSHAMOA_000_024", "hash": "5A10E2AD27612EEC", "target": "Luz maldita! Então a culpa é de uns jovens desocupados! Chegaram antes de mim e enganaram os pobres Ondo para ficar com suas mercadorias!" },
     { "gameKey": "quest/035/LucKzj022_03585#TEXT_LUCKZJ022_03585_MOSHAMOA_000_025", "hash": "A12D88AD745A6E86", "target": "Detesto incomodar você assim, mas, já que se dá tão bem com eles, poderia voltar e explicar o que houve? Diga que estou disposta a negociar de novo, se ainda quiserem." },
     { "gameKey": "quest/035/LucKzj022_03585#TEXT_LUCKZJ022_03585_MOSHAMOA_000_026", "hash": "B43465F65572E23B", "target": "Ofereça isto como expressão do meu sincero pesar pelo que aconteceu. Sei que o povo deles adora nossas laranjas, então espero que ajude a amenizar o golpe." },
-    { "gameKey": "quest/035/LucKzj022_03585#TEXT_LUCKZJ022_03585_MOSHAMOA_000_030", "hash": "5A9BFCC6F4DF2910", "target": "Não é muito viável para mim viajar até Cups, então, se puder, ficaria agradecida se entregasse meu recado e essa laranja aos Ondo em meu lugar." },
+    { "gameKey": "quest/035/LucKzj022_03585#TEXT_LUCKZJ022_03585_MOSHAMOA_000_030", "hash": "5A9BFCC6F4DF2910", "target": "Não é fácil para mim chegar às Bacias. Se puder levar meu recado e essa laranja aos Ondo, fico agradecida." },
     { "gameKey": "quest/035/LucKzj022_03585#TEXT_LUCKZJ022_03585_WORRYONDO03585_000_040", "hash": "1E852360984B120C", "target": "Você voltou, sem-nadadeiras! Conseguiu falar com a mulher Mystel?" },
-    { "gameKey": "quest/035/LucKzj022_03585#TEXT_LUCKZJ022_03585_WORRYONDO03585_000_041", "hash": "D5D0F82EDEA64CAC", "target": "Uma laranja! Que doçura deliciosa elas têm. Quem me dera ficar com ela... mas é melhor não." },
+    { "gameKey": "quest/035/LucKzj022_03585#TEXT_LUCKZJ022_03585_WORRYONDO03585_000_041", "hash": "D5D0F82EDEA64CAC", "target": "Uma laranja! São tão docinhasss! Quem me dera ficar com ela... mas é melhor não." },
     { "gameKey": "quest/035/LucKzj022_03585#TEXT_LUCKZJ022_03585_WORRYONDO03585_000_042", "hash": "F21D5067714B37CB", "target": "Meu amigo é quem deve saborear essa iguaria, já que perdeu suas mercadorias para aquelas crianças. Só espero que ele não hesssite em negociar novamente com o povo de Artífice. Vá em paz." }
   ]
 }

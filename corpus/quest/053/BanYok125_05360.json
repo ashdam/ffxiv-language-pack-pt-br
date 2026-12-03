@@ -2,9 +2,9 @@
   "conversation": "quest/053/BanYok125_05360",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/053/BanYok125_05360#TEXT_BANYOK125_05360_SEQ_00", "hash": "38FBC5BB86EF2E32", "target": "Vuyargur precisa de alguém para colher flores abertas.<br><br>※A dificuldade desta missão foi sincronizada com seu nível atual. Além disso, só é possível avançar com a classe ou job com que você aceitou esta missão." },
+    { "gameKey": "quest/053/BanYok125_05360#TEXT_BANYOK125_05360_SEQ_00", "hash": "38FBC5BB86EF2E32", "target": "Vuyargur precisa de alguém para colher flores abertas.<br><br>※A dificuldade desta missão foi sincronizada com seu nível atual. Além disso, só é possível avançar com a classe ou profissão com que você aceitou esta missão." },
     { "gameKey": "quest/053/BanYok125_05360#TEXT_BANYOK125_05360_TODO_00", "hash": "982A5AC74351AEBC", "target": "Coletar flores carmesins de Karvarhur na margem norte de Karvarhur, o Primeiro" },
-    { "gameKey": "quest/053/BanYok125_05360#TEXT_BANYOK125_05360_TODO_01", "hash": "1EF628876506A597", "target": "Entregar as flores carmesins de Karvarhur ao Beleaguered Brewer em Zirgorteh de Braços Abertos" },
+    { "gameKey": "quest/053/BanYok125_05360#TEXT_BANYOK125_05360_TODO_01", "hash": "1EF628876506A597", "target": "Entregar as flores carmesins de Karvarhur ao cervejeiro atormentado em Zirgorteh de Braços Abertos" },
     { "gameKey": "quest/053/BanYok125_05360#TEXT_BANYOK125_05360_TODO_02", "hash": "C9D3E4E9139A328E", "target": "Falar com Vuyargur" },
     { "gameKey": "quest/053/BanYok125_05360#TEXT_BANYOK125_05360_VUYARGUR_000_001", "hash": "52FC2B8FB163F338", "target": "Durante as tentativas de produzir kirkahryar na destilaria, acabaram criando uma bebida à base de milho que os trabalhadores acham muito revigorante." },
     { "gameKey": "quest/053/BanYok125_05360#TEXT_BANYOK125_05360_VUYARGUR_000_002", "hash": "6BFA95AC5ABA40C6", "target": "Além de kirkahryar, a destilaria produz uma bebida à base de milho que faz muito sucesso entre os trabalhadores." },

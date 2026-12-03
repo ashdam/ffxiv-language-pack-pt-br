@@ -4,11 +4,11 @@
   "entries": [
     { "gameKey": "content/DeepDungeonEntrance#TEXT_DEEPDUNGEONENTRANCE_WOODWAILERCAPTAIN01556_000_000", "hash": "D014ACE05AE92DA2", "target": "Surgiu uma grande ameaça à paz aqui na Mortalha, e fui enviado para ajudar a expulsá-la. Não permitirei que ninguém atrapalhe meu trabalho, aventureiro ou não. Agora siga caminho, por favor." },
     { "gameKey": "content/DeepDungeonEntrance#TEXT_DEEPDUNGEONENTRANCE_WOODWAILERCAPTAIN01556_000_020", "hash": "94081C319CE22A63", "target": "Por sorte, o responsável por aquele lugar maldito teve o descuido de deixar suas anotações onde pudéssemos encontrá-las. Agora talvez descubramos suas verdadeiras intenções." },
-    { "gameKey": "content/DeepDungeonEntrance#TEXT_DEEPDUNGEONENTRANCE_TEST_START_MENU_ENTER", "hash": "0E9F6E2B592A8D03", "target": "Entrar em “the Palace of the Dead”" },
+    { "gameKey": "content/DeepDungeonEntrance#TEXT_DEEPDUNGEONENTRANCE_TEST_START_MENU_ENTER", "hash": "0E9F6E2B592A8D03", "target": "Entrar em “Palácio dos Mortos”" },
     { "gameKey": "content/DeepDungeonEntrance#TEXT_DEEPDUNGEONENTRANCE_TEST_START_MENU_RESET", "hash": "448C64F2712A52D2", "target": "Reiniciar seu progresso" },
     { "gameKey": "content/DeepDungeonEntrance#TEXT_DEEPDUNGEONENTRANCE_TEST_START_MENU_BREAKUP", "hash": "CF823ACE0A0CC271", "target": "Dissolver seu grupo fixo" },
     { "gameKey": "content/DeepDungeonEntrance#TEXT_DEEPDUNGEONENTRANCE_TEST_START_MENU_SCORE", "hash": "BB71ECEE909B7E1D", "target": "Ver suas pontuações" },
-    { "gameKey": "content/DeepDungeonEntrance#TEXT_DEEPDUNGEONENTRANCE_TEST_START_MENU_ABOUT", "hash": "7B524585C854C82B", "target": "Saiba mais sobre o Palace of the Dead" },
+    { "gameKey": "content/DeepDungeonEntrance#TEXT_DEEPDUNGEONENTRANCE_TEST_START_MENU_ABOUT", "hash": "7B524585C854C82B", "target": "Saiba mais sobre o Palácio dos Mortos" },
     { "gameKey": "content/DeepDungeonEntrance#TEXT_DEEPDUNGEONENTRANCE_TEST_ENTER_MENU_TITLE", "hash": "4B0DD8A4E31B11FD", "target": "O que deseja fazer?" },
     { "gameKey": "content/DeepDungeonEntrance#TEXT_DEEPDUNGEONENTRANCE_TEST_ENTER_MENU_FIXED", "hash": "D48DFFF1560E554B", "target": "Entrar com um grupo fixo." },
     { "gameKey": "content/DeepDungeonEntrance#TEXT_DEEPDUNGEONENTRANCE_TEST_ENTER_MENU_MATCHING", "hash": "8F7FC8BF122E3C4E", "target": "Entrar com um grupo montado pelo sistema de pareamento." },
@@ -21,7 +21,7 @@
     { "gameKey": "content/DeepDungeonEntrance#TEXT_DEEPDUNGEONENTRANCE_ENTER_A1", "hash": "86871B8987CFF941", "target": "Primeiro andar." },
     { "gameKey": "content/DeepDungeonEntrance#TEXT_DEEPDUNGEONENTRANCE_ENTER_A2", "hash": "EF898B0134E39FDA", "target": "Quinquagésimo primeiro andar." },
     { "gameKey": "content/DeepDungeonEntrance#TEXT_DEEPDUNGEONENTRANCE_MIDDLE_TOP_MENU_NEXT", "hash": "C1961FE4F8B23484", "target": "Avançar para o próximo andar" },
-    { "gameKey": "content/DeepDungeonEntrance#TEXT_DEEPDUNGEONENTRANCE_MIDDLE_TOP_MENU_EXPLAIN", "hash": "7CF79FB1F47EEFE7", "target": "Consultar as regras do Palace of the Dead" },
+    { "gameKey": "content/DeepDungeonEntrance#TEXT_DEEPDUNGEONENTRANCE_MIDDLE_TOP_MENU_EXPLAIN", "hash": "7CF79FB1F47EEFE7", "target": "Consultar as regras do Palácio dos Mortos" },
     { "gameKey": "content/DeepDungeonEntrance#TEXT_DEEPDUNGEONENTRANCE_MIDDLE_Q", "hash": "583A07DCC20FA683", "target": "Avançar para o próximo andar com seu grupo atual?" }
   ]
 }

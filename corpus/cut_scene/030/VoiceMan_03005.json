@@ -2,7 +2,7 @@
   "conversation": "cut_scene/030/VoiceMan_03005",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "cut_scene/030/VoiceMan_03005#TEXT_VOICEMAN_03005_000010_EDMONT", "hash": "0DFC09DE6B26E505", "target": "Aos confins setentrionais do Sea of Clouds,<br>onde inúmeras ilhas ainda permaneciam inexploradas..." },
+    { "gameKey": "cut_scene/030/VoiceMan_03005#TEXT_VOICEMAN_03005_000010_EDMONT", "hash": "0DFC09DE6B26E505", "target": "Aos confins setentrionais do Mar de Nuvens,<br>onde inúmeras ilhas ainda permaneciam inexploradas..." },
     { "gameKey": "cut_scene/030/VoiceMan_03005#TEXT_VOICEMAN_03005_000020_EDMONT", "hash": "2AEDC051873730D6", "target": "Em busca de uma terra misteriosa chamada Azys Lla,<br>e do vilão desmascarado que pretendia tomar seus segredos..." },
     { "gameKey": "cut_scene/030/VoiceMan_03005#TEXT_VOICEMAN_03005_000030_EDMONT", "hash": "835CAA76F7ED9CB7", "target": "Alheios à nova ameaça que seguia em seu encalço, eles chegaram..." },
     { "gameKey": "cut_scene/030/VoiceMan_03005#TEXT_VOICEMAN_03005_100010_HYDAELYN", "hash": "058402981610FD16", "target": "<if(gnum4,Guerreira,Guerreiro)>...Luz. <if(gnum4,Minha amada,Meu amado)>..." },

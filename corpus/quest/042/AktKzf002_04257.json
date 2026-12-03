@@ -2,7 +2,7 @@
   "conversation": "quest/042/AktKzf002_04257",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/042/AktKzf002_04257#TEXT_AKTKZF002_04257_SEQ_00", "hash": "7AC4652836506BC1", "target": "<colortype(508)><edgecolortype(509)> Quest Sync<edgecolortype(0)><colortype(0)><br>A Radiante exausta procura alguém disposto a enfrentar a natureza selvagem." },
+    { "gameKey": "quest/042/AktKzf002_04257#TEXT_AKTKZF002_04257_SEQ_00", "hash": "7AC4652836506BC1", "target": "<colortype(508)><edgecolortype(509)> Sincronização de missão<edgecolortype(0)><colortype(0)><br>A Radiante exausta procura alguém disposto a enfrentar a natureza selvagem." },
     { "gameKey": "quest/042/AktKzf002_04257#TEXT_AKTKZF002_04257_TODO_00", "hash": "9CD28F5608943318", "target": "Procurar refugiados perto do Templo de Agama" },
     { "gameKey": "quest/042/AktKzf002_04257#TEXT_AKTKZF002_04257_TODO_01", "hash": "C4038F4E707DD558", "target": "Proteger o retardatário desafortunado e guiá-lo até a entrada do Reduto de Palaka" },
     { "gameKey": "quest/042/AktKzf002_04257#TEXT_AKTKZF002_04257_TODO_02", "hash": "C1A2FBBC688D6941", "target": "Falar com a Radiante exausta" },
@@ -25,7 +25,7 @@
     { "gameKey": "quest/042/AktKzf002_04257#TEXT_AKTKZF002_04257_SOLDIER04257_000_020", "hash": "1DB913472852B713", "target": "Vi vocês chegarem. Reconheci aquele homem do grupo que estava comigo e fico radiante de vê-lo em segurança." },
     { "gameKey": "quest/042/AktKzf002_04257#TEXT_AKTKZF002_04257_SOLDIER04257_000_021", "hash": "FE29A858A092A02B", "target": "Obrigada por escoltá-lo até aqui. Você realmente faz jus à sua reputação. Ouso dizer que até Agama ficaria impressionado com sua bravura." },
     { "gameKey": "quest/042/AktKzf002_04257#TEXT_AKTKZF002_04257_SOLDIER04257_000_022", "hash": "4060FE7D5A8E6ADE", "target": "Ele foi um célebre monge mendicante dos Arkasodara. Quando os Hyur desembarcaram nesta ilha e a guerra começou, ele não mediu esforços para salvar todos os feridos no conflito. Não via tribos, apenas quem precisava de ajuda." },
-    { "gameKey": "quest/042/AktKzf002_04257#TEXT_AKTKZF002_04257_SOLDIER04257_000_024", "hash": "DCAD80288101980C", "target": "Ele não era tão diferente de você, que se lança nas garras do perigo para salvar alguém que nunca viu. Se o espírito de Agama vive hoje, é por meio de seus atos altruístas!" },
+    { "gameKey": "quest/042/AktKzf002_04257#TEXT_AKTKZF002_04257_SOLDIER04257_000_024", "hash": "DCAD80288101980C", "target": "Ele não era tão diferente de você, que se lança no perigo sem pensar em si <if(gnum4,mesma,mesmo)> para salvar alguém que nunca viu. Se o espírito de Agama vive hoje, é por meio de seus atos altruístas!" },
     { "gameKey": "quest/042/AktKzf002_04257#TEXT_AKTKZF002_04257_SOLDIER04257_000_025", "hash": "E0C9DE2F26622AAC", "target": "Aceite esta recompensa, embora eu não tenha dúvida de que você recusaria se eu deixasse. Quando meu turno terminar, vou patrulhar a mata em busca de mais pessoas escondidas entre as árvores." }
   ]
 }

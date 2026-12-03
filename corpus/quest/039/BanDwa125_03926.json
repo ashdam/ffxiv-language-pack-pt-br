@@ -2,7 +2,7 @@
   "conversation": "quest/039/BanDwa125_03926",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/039/BanDwa125_03926#TEXT_BANDWA125_03926_SEQ_00", "hash": "5487D99CCEEE5655", "target": "Regitt procura alguém de confiança para uma pequena tarefa.<br><br>※A dificuldade desta missão foi sincronizada com seu nível atual. Além disso, você só poderá progredir com a classe ou o job com que aceitou a missão." },
+    { "gameKey": "quest/039/BanDwa125_03926#TEXT_BANDWA125_03926_SEQ_00", "hash": "5487D99CCEEE5655", "target": "Regitt procura alguém de confiança para uma pequena tarefa.<br><br>※A dificuldade desta missão foi sincronizada com seu nível atual. Além disso, você só poderá progredir com a classe ou profissão com que aceitou a missão." },
     { "gameKey": "quest/039/BanDwa125_03926#TEXT_BANDWA125_03926_TODO_00", "hash": "CAFEE91AA2B84B11", "target": "Entregar a bolsa de dinheiro para grogue ao fornecedor de artigos diversos em Soturno" },
     { "gameKey": "quest/039/BanDwa125_03926#TEXT_BANDWA125_03926_TODO_01", "hash": "3E3E23AAD2AAC800", "target": "Entregar o barril de cerveja lacrado a Regitt" },
     { "gameKey": "quest/039/BanDwa125_03926#TEXT_BANDWA125_03926_REGITT_000_000", "hash": "7019315F02E1B48E", "target": "O etanol de Ozogg vai manter nossos tanques rodando bem por enquanto, mas até ela concorda que ainda há espaço para melhorar. Achamos que a resposta pode estar nas técnicas de fabricação de grogue, que podemos adaptar para criar novos combustíveis." },

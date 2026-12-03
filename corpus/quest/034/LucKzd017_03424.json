@@ -2,7 +2,7 @@
   "conversation": "quest/034/LucKzd017_03424",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/034/LucKzd017_03424#TEXT_LUCKZD017_03424_SEQ_00", "hash": "97A381779490D4A8", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Quest Sync<edgecolortype(0)><colortype(0)><br>Iala Jul tem um pedido para <if(gnum4,uma filha,um filho)> da humanidade." },
+    { "gameKey": "quest/034/LucKzd017_03424#TEXT_LUCKZD017_03424_SEQ_00", "hash": "97A381779490D4A8", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Sincronização de missão<edgecolortype(0)><colortype(0)><br>Iala Jul tem um pedido para <if(gnum4,uma filha,um filho)> da humanidade." },
     { "gameKey": "quest/034/LucKzd017_03424#TEXT_LUCKZD017_03424_TODO_00", "hash": "16169895E5FE6FFB", "target": "Derrotar uma cauda de coelho, um aevis pequenino ou um phooka" },
     { "gameKey": "quest/034/LucKzd017_03424#TEXT_LUCKZD017_03424_TODO_01", "hash": "B8FE0ABD56B2E2A7", "target": "Falar com Iala Jul" },
     { "gameKey": "quest/034/LucKzd017_03424#TEXT_LUCKZD017_03424_EGGAMARO03424_000_001", "hash": "7A8F585CE12912AA", "target": "Ora, <if(gnum4,uma filha,um filho)> da humanidade aparecer justo neste momento! Este pequenino tem muita sorte mesmo." },

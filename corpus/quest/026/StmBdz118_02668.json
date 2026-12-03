@@ -2,10 +2,10 @@
   "conversation": "quest/026/StmBdz118_02668",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/026/StmBdz118_02668#TEXT_STMBDZ118_02668_SEQ_00", "hash": "F4A9DD94BF994BF9", "target": "Uma moça estrangeira em Kugane olha para todos os lados com uma expressão visivelmente severa." },
+    { "gameKey": "quest/026/StmBdz118_02668#TEXT_STMBDZ118_02668_SEQ_00", "hash": "F4A9DD94BF994BF9", "target": "Uma moça estrangeira em Kugane olha para todos os lados com a cara fechada." },
     { "gameKey": "quest/026/StmBdz118_02668#TEXT_STMBDZ118_02668_TODO_00", "hash": "B35EC7AE37AA118E", "target": "Seguir as pistas para encontrar os locais retratados na pintura do belo sino e na pintura do portão glorioso" },
     { "gameKey": "quest/026/StmBdz118_02668#TEXT_STMBDZ118_02668_TODO_01", "hash": "C1CA12AAAF8E3F38", "target": "Falar com a moça estrangeira" },
-    { "gameKey": "quest/026/StmBdz118_02668#TEXT_STMBDZ118_02668_PRETTYGIRL02668_100_000", "hash": "A34913EAE9459604", "target": "Se decidir aceitar esta missão, você não receberá orientações do Journal nem da Duty List. Será preciso ler o texto com atenção e decifrar as pistas para descobrir o que fazer a seguir." },
+    { "gameKey": "quest/026/StmBdz118_02668#TEXT_STMBDZ118_02668_PRETTYGIRL02668_100_000", "hash": "A34913EAE9459604", "target": "Se decidir aceitar esta missão, você não receberá orientações do Diário nem da lista de objetivos. Será preciso ler o texto com atenção e decifrar as pistas para descobrir o que fazer a seguir." },
     { "gameKey": "quest/026/StmBdz118_02668#TEXT_STMBDZ118_02668_PRETTYGIRL02668_000_000", "hash": "38DEB0DBACAA1E33", "target": "Ei, viajante. É, você. <if(gnum4,A caipira,O caipira)> de olhos miúdos e cara de pateta." },
     { "gameKey": "quest/026/StmBdz118_02668#TEXT_STMBDZ118_02668_PRETTYGIRL02668_000_001", "hash": "465921591A66B206", "target": "Venha dar uma olhada nestas pinturas. Estou tentando encontrar os lugares que aparecem nelas." },
     { "gameKey": "quest/026/StmBdz118_02668#TEXT_STMBDZ118_02668_SYSTEM_100_002", "hash": "DC3610804FD05D8C", "target": "A jovem mostra a você duas pinturas de paisagens de Kugane." },

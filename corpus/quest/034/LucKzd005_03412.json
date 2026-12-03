@@ -2,9 +2,9 @@
   "conversation": "quest/034/LucKzd005_03412",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/034/LucKzd005_03412#TEXT_LUCKZD005_03412_SEQ_00", "hash": "D1795FA4513363D5", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Quest Sync<edgecolortype(0)><colortype(0)><br>O lovesick Nu Mou está com dificuldade para tomar uma decisão." },
+    { "gameKey": "quest/034/LucKzd005_03412#TEXT_LUCKZD005_03412_SEQ_00", "hash": "D1795FA4513363D5", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Sincronização de missão<edgecolortype(0)><colortype(0)><br>O Nu Mou doente de amor está com dificuldade para tomar uma decisão." },
     { "gameKey": "quest/034/LucKzd005_03412#TEXT_LUCKZD005_03412_TODO_00", "hash": "B936D7CBAC91BE31", "target": "Obter informações com os Nu Mou" },
-    { "gameKey": "quest/034/LucKzd005_03412#TEXT_LUCKZD005_03412_TODO_01", "hash": "BCB48781A7E7EF65", "target": "Apresentar um relatório ao lovesick Nu Mou" },
+    { "gameKey": "quest/034/LucKzd005_03412#TEXT_LUCKZD005_03412_TODO_01", "hash": "BCB48781A7E7EF65", "target": "Relatar ao Nu Mou doente de amor" },
     { "gameKey": "quest/034/LucKzd005_03412#TEXT_LUCKZD005_03412_WORRYNUMOU03412_000_000", "hash": "97AABB38464FB6A6", "target": "Devo dar isto... ou devo dar aquilo? Ah, não consigo decidir!" },
     { "gameKey": "quest/034/LucKzd005_03412#TEXT_LUCKZD005_03412_WORRYNUMOU03412_000_001", "hash": "36067E9E4F02C5D8", "target": "Há uma pessoa de quem gosto, e quero dar um presente a ela, mas não sei que tipo de objeto seria melhor... Para ter uma ideia, pensei em perguntar aos outros o que gostariam de receber, mas temo que interpretem minha pergunta como uma proposta amorosa." },
     { "gameKey": "quest/034/LucKzd005_03412#TEXT_LUCKZD005_03412_WORRYNUMOU03412_000_002", "hash": "91089545B2E94F5F", "target": "Mas, se a pergunta viesse de você, não haveria esse problema. Por favor, pode perguntar no meu lugar?" },

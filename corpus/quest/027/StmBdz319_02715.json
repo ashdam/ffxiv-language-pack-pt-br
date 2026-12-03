@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/027/StmBdz319_02715#TEXT_STMBDZ319_02715_SEQ_00", "hash": "C3DEEC70A17F8572", "target": "Motogoe gostaria de enviar você numa expedição." },
-    { "gameKey": "quest/027/StmBdz319_02715#TEXT_STMBDZ319_02715_TODO_00", "hash": "B0D1B2D4477DF3FE", "target": "Obter uma blessing stone" },
+    { "gameKey": "quest/027/StmBdz319_02715#TEXT_STMBDZ319_02715_TODO_00", "hash": "B0D1B2D4477DF3FE", "target": "Obter uma pedra de bênção" },
     { "gameKey": "quest/027/StmBdz319_02715#TEXT_STMBDZ319_02715_TODO_01", "hash": "08302C1DE6854AE8", "target": "Entregar a pedra de bênção a Motogoe" },
     { "gameKey": "quest/027/StmBdz319_02715#TEXT_STMBDZ319_02715_MOTOGOE_000_000", "hash": "A9052D7A0A42619E", "target": "Ah! Mas se não é <if(gnum4,uma aventureira,um aventureiro)>! Que tal sair numa caça ao tesouro?" },
     { "gameKey": "quest/027/StmBdz319_02715#TEXT_STMBDZ319_02715_MOTOGOE_000_001", "hash": "7E5928FA80C0DA2E", "target": "O objeto que quero que procure só pode ser encontrado em ilhas remotas. A maioria das pessoas sensatas evita esses lugares, pois costumam estar cheios de toda espécie de fera terrível, mas você parece gostar desse tipo de desafio." },

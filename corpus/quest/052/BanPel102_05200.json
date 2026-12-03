@@ -2,8 +2,8 @@
   "conversation": "quest/052/BanPel102_05200",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/052/BanPel102_05200#TEXT_BANPEL102_05200_SEQ_00", "hash": "DF718407C8796762", "target": "Yubli está preocupado com seu estoque de lembranças.<br><br>※A dificuldade desta missão foi ajustada ao seu nível atual. Além disso, você deve prosseguir com a mesma classe ou job com que aceitou a missão." },
-    { "gameKey": "quest/052/BanPel102_05200#TEXT_BANPEL102_05200_TODO_00", "hash": "690E962B1C744DE6", "target": "Falar com o industrious artisan" },
+    { "gameKey": "quest/052/BanPel102_05200#TEXT_BANPEL102_05200_SEQ_00", "hash": "DF718407C8796762", "target": "Yubli está preocupado com seu estoque de lembranças.<br><br>※A dificuldade desta missão foi ajustada ao seu nível atual. Além disso, você deve prosseguir com a mesma classe ou profissão com que aceitou a missão." },
+    { "gameKey": "quest/052/BanPel102_05200#TEXT_BANPEL102_05200_TODO_00", "hash": "690E962B1C744DE6", "target": "Falar com o artesão trabalhador" },
     { "gameKey": "quest/052/BanPel102_05200#TEXT_BANPEL102_05200_TODO_01", "hash": "F66DC4FA5D82F0A7", "target": "Entregar o saco de lembranças a Yubli" },
     { "gameKey": "quest/052/BanPel102_05200#TEXT_BANPEL102_05200_YUBLI_100_001", "hash": "4E65F9337307315C", "target": "A agência de viagens planeja colocar lembranças e recordações de Ok'hanu nas prateleiras da nossa loja. É claro que cobraremos apenas uma pequena taxa operacional, enquanto a maior parte dos lucros voltará para os artesãos locais." },
     { "gameKey": "quest/052/BanPel102_05200#TEXT_BANPEL102_05200_YUBLI_000_002", "hash": "6279B5005E12042B", "target": "Os produtos em questão serão todos itens que os Hanu fazem no dia a dia. Achamos que dariam ótimas lembranças, então negociamos um acordo para vendê-los diretamente aos nossos clientes." },

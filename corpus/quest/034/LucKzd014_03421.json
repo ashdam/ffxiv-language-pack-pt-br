@@ -2,10 +2,10 @@
   "conversation": "quest/034/LucKzd014_03421",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/034/LucKzd014_03421#TEXT_LUCKZD014_03421_SEQ_00", "hash": "163974E7F27CA27F", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Quest Sync<edgecolortype(0)><colortype(0)><br>O angry amaro não vai mais tolerar as maldades dos Fuath." },
+    { "gameKey": "quest/034/LucKzd014_03421#TEXT_LUCKZD014_03421_SEQ_00", "hash": "163974E7F27CA27F", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Sincronização de missão<edgecolortype(0)><colortype(0)><br>O amaro irritado não vai mais tolerar as maldades dos Fuath." },
     { "gameKey": "quest/034/LucKzd014_03421#TEXT_LUCKZD014_03421_TODO_00", "hash": "F7E1AEB7C163037F", "target": "Ficar de tocaia à espera dos Fuath" },
-    { "gameKey": "quest/034/LucKzd014_03421#TEXT_LUCKZD014_03421_TODO_01", "hash": "32716BD1978F5BC6", "target": "Falar com o angry amaro" },
-    { "gameKey": "quest/034/LucKzd014_03421#TEXT_LUCKZD014_03421_TODO_02", "hash": "9C01C1D7D07E5465", "target": "Falar com o angry amaro" },
+    { "gameKey": "quest/034/LucKzd014_03421#TEXT_LUCKZD014_03421_TODO_01", "hash": "32716BD1978F5BC6", "target": "Falar com o amaro irritado" },
+    { "gameKey": "quest/034/LucKzd014_03421#TEXT_LUCKZD014_03421_TODO_02", "hash": "9C01C1D7D07E5465", "target": "Falar com o amaro irritado" },
     { "gameKey": "quest/034/LucKzd014_03421#TEXT_LUCKZD014_03421_ANGRYAMARO03421_000_000", "hash": "E385C6FE61492B48", "target": "Você! Parece <if(gnum4,uma mulher,um homem)> formidável! Por favor, pode me dar uma mão?" },
     { "gameKey": "quest/034/LucKzd014_03421#TEXT_LUCKZD014_03421_ANGRYAMARO03421_000_001", "hash": "BC080043F70AF7FD", "target": "É que, com menos gente do seu povo vindo a Il Mheg ultimamente, os Fuath começaram a nos atormentar, a nós, amaros." },
     { "gameKey": "quest/034/LucKzd014_03421#TEXT_LUCKZD014_03421_ANGRYAMARO03421_000_002", "hash": "E191D9AA50BD2F43", "target": "Por um tempo, toleramos as maldades deles, mas a gota d'água foi roubarem um dos nossos ovos! Isso é intolerável!" },

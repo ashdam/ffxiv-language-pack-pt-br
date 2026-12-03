@@ -2,7 +2,7 @@
   "conversation": "quest/045/BanArk116_04566",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/045/BanArk116_04566#TEXT_BANARK116_04566_SEQ_00", "hash": "B26C7B54CD4DBCE9", "target": "Maru tem hipopótamos precisando de mimos.<br><br>※A dificuldade desta missão foi sincronizada com seu nível atual. Além disso, só é possível avançar com a mesma classe ou job usada ao aceitar a missão." },
+    { "gameKey": "quest/045/BanArk116_04566#TEXT_BANARK116_04566_SEQ_00", "hash": "B26C7B54CD4DBCE9", "target": "Maru tem hipopótamos precisando de mimos.<br><br>※A dificuldade desta missão foi sincronizada com seu nível atual. Além disso, só é possível avançar com a mesma classe ou profissão usada ao aceitar a missão." },
     { "gameKey": "quest/045/BanArk116_04566#TEXT_BANARK116_04566_TODO_00", "hash": "7DB996651E4191F8", "target": "Falar com o Hipocondutor cuidador" },
     { "gameKey": "quest/045/BanArk116_04566#TEXT_BANARK116_04566_TODO_01", "hash": "7007A6BBAE7A6326", "target": "Usar o sabão para hipopótamos no hipopótamo na água" },
     { "gameKey": "quest/045/BanArk116_04566#TEXT_BANARK116_04566_TODO_02", "hash": "5BD04D2229966199", "target": "Esfregar o hipopótamo na água" },
@@ -17,7 +17,7 @@
     { "gameKey": "quest/045/BanArk116_04566#TEXT_BANARK116_04566_DELIVERER04566_000_012", "hash": "6932E68BDEF8CDC7", "target": "Quer experimentar? Não é difícil: é só passar o sabão e começar a esfregar!" },
     { "gameKey": "quest/045/BanArk116_04566#TEXT_BANARK116_04566_DELIVERER04566_000_013", "hash": "20EC66F56028A54F", "target": "Isso, esse sabão! Não precisa ter vergonha. Capricha na espuma!" },
     { "gameKey": "quest/045/BanArk116_04566#TEXT_BANARK116_04566_HIPPO04566_000_021", "hash": "79940EF646C953EE", "target": "Pó, póóóóóó!" },
-    { "gameKey": "quest/045/BanArk116_04566#TEXT_BANARK116_04566_SYSTEM_000_022", "hash": "5C164489BE75B74C", "target": "Os olhos do hipopótamo se apertam de alegria enquanto você o ensaboa." },
+    { "gameKey": "quest/045/BanArk116_04566#TEXT_BANARK116_04566_SYSTEM_000_022", "hash": "5C164489BE75B74C", "target": "O hipopótamo estreita os olhos de alegria enquanto você o ensaboa." },
     { "gameKey": "quest/045/BanArk116_04566#TEXT_BANARK116_04566_DELIVERER04566_000_028", "hash": "C70AB07EC616AEB7", "target": "Já ensaboou? Agora arregaça as mangas e começa a esfregar!" },
     { "gameKey": "quest/045/BanArk116_04566#TEXT_BANARK116_04566_HIPPO04566_000_029", "hash": "0A64E1E355FF7F3E", "target": "Pó, póóóóó! Pó, pó, brrrrr..." },
     { "gameKey": "quest/045/BanArk116_04566#TEXT_BANARK116_04566_DELIVERER04566_000_030", "hash": "4D93355671967705", "target": "Hahaha, isso mesmo! Olha só pra ela: tá feliz da vida!" },

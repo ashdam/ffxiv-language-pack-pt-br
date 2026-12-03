@@ -5,7 +5,7 @@
     { "gameKey": "quest/032/LucKla302_03234#TEXT_LUCKLA302_03234_SEQ_00", "hash": "ECDF0E7BB73DA636", "target": "Bethric tem novidades para contar." },
     { "gameKey": "quest/032/LucKla302_03234#TEXT_LUCKLA302_03234_TODO_00", "hash": "751BE5543CB62388", "target": "Ver como Skip está no Ninhal de Temenos" },
     { "gameKey": "quest/032/LucKla302_03234#TEXT_LUCKLA302_03234_TODO_01", "hash": "C971FEB6B4AE5A62", "target": "No modo de chat <colortype(500)><edgecolortype(501)>Falar<edgecolortype(0)><colortype(0)>, inserir uma frase que contenha “vai ficar tudo bem” para confortar Skip" },
-    { "gameKey": "quest/032/LucKla302_03234#TEXT_LUCKLA302_03234_TODO_02", "hash": "FCFFA36F03F371C8", "target": "<if([lnum1<lnum2],Produzir uma offering of sweets <sheet(Addon,9,0)>,Entregar a offering of sweets <sheet(Addon,9,0)> a Bethric)>" },
+    { "gameKey": "quest/032/LucKla302_03234#TEXT_LUCKLA302_03234_TODO_02", "hash": "FCFFA36F03F371C8", "target": "<if([lnum1<lnum2],Produzir uma oferenda de doces<sheet(Addon,9,0)>,Entregar a oferenda de doces<sheet(Addon,9,0)> a Bethric)>" },
     { "gameKey": "quest/032/LucKla302_03234#TEXT_LUCKLA302_03234_TODO_03", "hash": "6C44D5A8F3DDFCA2", "target": "Falar com Bethric em Lydha Lran, em Il Mheg" },
     { "gameKey": "quest/032/LucKla302_03234#TEXT_LUCKLA302_03234_TODO_04", "hash": "77A0A72721E677E3", "target": "Falar com Bethric" },
     { "gameKey": "quest/032/LucKla302_03234#TEXT_LUCKLA302_03234_TODO_05", "hash": "22B72BCF40280DC2", "target": "Falar com Bethric na Justa Medida Cristalina, no Crystarium" },
@@ -17,7 +17,7 @@
     { "gameKey": "quest/032/LucKla302_03234#TEXT_LUCKLA302_03234_BETHRIC_000_004", "hash": "726754BEEFAE7B29", "target": "Para isso, preciso pedir sua ajuda mais uma vez." },
     { "gameKey": "quest/032/LucKla302_03234#TEXT_LUCKLA302_03234_BETHRIC_000_005", "hash": "A1CDEC94C09B9C3C", "target": "Custa admitir, mas você é a única pessoa por quem Skip demonstrou algum carinho...<br>Não que eu esteja com ciúme, veja bem. É só uma observação." },
     { "gameKey": "quest/032/LucKla302_03234#TEXT_LUCKLA302_03234_BETHRIC_000_006", "hash": "F6B03682E9197B19", "target": "O coitado mal come. Mas me lembro de que ele aceitou de bom grado o remédio que você preparou. E o jeito como vocês se olharam nos olhos, como se ele..." },
-    { "gameKey": "quest/032/LucKla302_03234#TEXT_LUCKLA302_03234_BETHRIC_000_007", "hash": "B7A28886A324518C", "target": "Aham. O que quero dizer é que acredito que ele sairia do isolamento por você. Pode tentar conversar com ele para ver se reage?" },
+    { "gameKey": "quest/032/LucKla302_03234#TEXT_LUCKLA302_03234_BETHRIC_000_007", "hash": "B7A28886A324518C", "target": "A-ham. O que quero dizer é que acredito que ele sairia do isolamento por você. Pode tentar conversar com ele para ver se reage?" },
     { "gameKey": "quest/032/LucKla302_03234#TEXT_LUCKLA302_03234_BETHRIC_000_008", "hash": "EEF4117C4BBF57AD", "target": "Ele vai atender ao seu chamado. Tenho certeza." },
     { "gameKey": "quest/032/LucKla302_03234#TEXT_LUCKLA302_03234_KNEMCHELEIMIN_000_009", "hash": "AD6E71CC4AAF60FC", "target": "Obrigada por vir. Sua presença no criadouro parece ter o dom de animá-lo." },
     { "gameKey": "quest/032/LucKla302_03234#TEXT_LUCKLA302_03234_SKIP_200_009", "hash": "0639F01360F3C732", "target": "...Khrrr? Khrrr!" },
@@ -98,6 +98,6 @@
     { "gameKey": "quest/032/LucKla302_03234#TEXT_LUCKLA302_03234_BETHRIC_000_102", "hash": "8D6081FB025664D8", "target": "Ou será que eu estava sonhando... Você não acha que pode ser alguma brincadeira cruel das Pixie, acha?" },
     { "gameKey": "quest/032/LucKla302_03234#TEXT_LUCKLA302_03234_KNEMCHELEIMIN_000_103", "hash": "740730F6107EE194", "target": "Fico feliz de ver Skip de volta ao Crystarium, mas vocês não o tinham deixado em Wolekdorf?" },
     { "gameKey": "quest/032/LucKla302_03234#TEXT_LUCKLA302_03234_SKIP_000_104", "hash": "610756DA33EA910B", "target": "..." },
-    { "gameKey": "quest/032/LucKla302_03234#TEXT_LUCKLA302_03234_SYSTEM_000_105", "hash": "6F21DB43757ED20C", "target": "O próximo pedido de Bethric ficará disponível quando você atingir o nível 78 como Alchemist ou Culinarian." }
+    { "gameKey": "quest/032/LucKla302_03234#TEXT_LUCKLA302_03234_SYSTEM_000_105", "hash": "6F21DB43757ED20C", "target": "O próximo pedido de Bethric ficará disponível quando você atingir o nível 78 em uma destas classes: alquimista ou cozinheiro." }
   ]
 }

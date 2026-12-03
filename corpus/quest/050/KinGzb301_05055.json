@@ -2,7 +2,7 @@
   "conversation": "quest/050/KinGzb301_05055",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/050/KinGzb301_05055#TEXT_KINGZB301_05055_SEQ_00", "hash": "685955D447EE8228", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Quest Sync<edgecolortype(0)><colortype(0)><br>Murfurlur olha para você com uma mistura de reverência e incerteza." },
+    { "gameKey": "quest/050/KinGzb301_05055#TEXT_KINGZB301_05055_SEQ_00", "hash": "685955D447EE8228", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Sincronização de missão<edgecolortype(0)><colortype(0)><br>Murfurlur olha para você com uma mistura de reverência e incerteza." },
     { "gameKey": "quest/050/KinGzb301_05055#TEXT_KINGZB301_05055_SEQ_01", "hash": "3F9BEE8F637BB6E7", "target": "Embora Murfurlur tenha ouvido falar de sua vitória sobre a Ruína dos Céus, ele não consegue entender como alguém de tamanho tão diminuto triunfou sobre o lendário vidraal e pede uma demonstração de sua habilidade. Há relatos de grandes monstros ameaçando quem passa pela estrada que leva às Sombras do Luto, o que deve ser um desafio adequado. Murfurlur pede que você o encontre lá quando puder começar.<br><br>※A dificuldade desta missão foi ajustada ao seu nível atual." },
     { "gameKey": "quest/050/KinGzb301_05055#TEXT_KINGZB301_05055_SEQ_02", "hash": "36C9A237B4AB53BD", "target": "Antes de sua chegada, Murfurlur foi atacado por uma das feras, que derrotou com facilidade. Havia outra, porém, que fugiu para sudoeste, e ele pede que você a encontre." },
     { "gameKey": "quest/050/KinGzb301_05055#TEXT_KINGZB301_05055_SEQ_03", "hash": "C9966D4048DADE29", "target": "O huallepen não foi páreo para sua força. Espera-se que Murfurlur tenha aprendido algo com sua demonstração de poder." },
@@ -33,7 +33,7 @@
     { "gameKey": "quest/050/KinGzb301_05055#TEXT_KINGZB301_05055_MURFURLUR_000_036", "hash": "823FD47902C390B9", "target": "É claro que isso é motivo de celebração. Urqopacha, ou melhor, toda Tural não precisa mais temer a destruição causada pela Ruína dos Céus." },
     { "gameKey": "quest/050/KinGzb301_05055#TEXT_KINGZB301_05055_MURFURLUR_000_037", "hash": "3306E6256D3F2480", "target": "E ainda assim... parte de mim sentia algo diferente. Sem um propósito, abandonei meu posto." },
     { "gameKey": "quest/050/KinGzb301_05055#TEXT_KINGZB301_05055_Q1_000_000", "hash": "39BE4FCA9E9FDDB7", "target": "O que você vai dizer?" },
-    { "gameKey": "quest/050/KinGzb301_05055#TEXT_KINGZB301_05055_A1_000_001", "hash": "3439DEF3350A4672", "target": "Porque matamos Valigarmanda?" },
+    { "gameKey": "quest/050/KinGzb301_05055#TEXT_KINGZB301_05055_A1_000_001", "hash": "3439DEF3350A4672", "target": "Foi porque matamos Valigarmanda?" },
     { "gameKey": "quest/050/KinGzb301_05055#TEXT_KINGZB301_05055_A1_000_002", "hash": "4F696CE685FE046F", "target": "Bakool Ja Ja tem muito a explicar." },
     { "gameKey": "quest/050/KinGzb301_05055#TEXT_KINGZB301_05055_A1_000_003", "hash": "F890C9E01254E4E1", "target": "Eu não me importaria se alguém tornasse meu trabalho desnecessário..." },
     { "gameKey": "quest/050/KinGzb301_05055#TEXT_KINGZB301_05055_MURFURLUR_000_038", "hash": "693160987F4F3CAF", "target": "Ah, não quis insinuar que culpo você por minhas aflições. Se não fosse por você, certamente eu não estaria aqui para lamentar minha situação!" },

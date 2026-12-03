@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/008/GaiUsb408_00864#TEXT_GAIUSB408_00864_SEQ_00", "hash": "7C3C658F97F92D8B", "target": "O Comandante Bloeidin claramente passou a confiar na sua habilidade e discrição." },
-    { "gameKey": "quest/008/GaiUsb408_00864#TEXT_GAIUSB408_00864_SEQ_01", "hash": "FE7432F1B509A1E9", "target": "O Comandante da Tempestade Bloeidin conta que Kobold foram vistos recentemente perto do Camp Overlook e quer enviar você para investigar. Vasculhe os locais indicados perto do acampamento e mate qualquer Kobold que tenha o azar de encontrar você." },
-    { "gameKey": "quest/008/GaiUsb408_00864#TEXT_GAIUSB408_00864_SEQ_02", "hash": "302A82516836A9A4", "target": "Você adornou a encosta com os restos dos inimigos derrotados. Porém, é hora de encerrar essa diversão de fanfarrões e informar o Comandante Bloeidin." },
+    { "gameKey": "quest/008/GaiUsb408_00864#TEXT_GAIUSB408_00864_SEQ_01", "hash": "FE7432F1B509A1E9", "target": "O Comandante da Tempestade Bloeidin conta que Kobold foram vistos recentemente perto do Acampamento do Mirante e quer enviar você para investigar. Vasculhe os locais indicados perto do acampamento e mate qualquer Kobold que tenha o azar de encontrar você." },
+    { "gameKey": "quest/008/GaiUsb408_00864#TEXT_GAIUSB408_00864_SEQ_02", "hash": "302A82516836A9A4", "target": "Você adornou a encosta com os restos dos inimigos derrotados. Porém, é hora de deixar a comemoração para depois e informar o Comandante Bloeidin." },
     { "gameKey": "quest/008/GaiUsb408_00864#TEXT_GAIUSB408_00864_SEQ_03", "hash": "88832B70F0D5CBF2", "target": "A estima do comandante da Tempestade por você cresce a cada missão. Mas ele está inquieto, pois os batedores Kobold despertam uma lembrança ainda vaga..." },
     { "gameKey": "quest/008/GaiUsb408_00864#TEXT_GAIUSB408_00864_TODO_00", "hash": "0DD65D8B2CF24A0B", "target": "Vasculhar os locais indicados e matar Kobold" },
     { "gameKey": "quest/008/GaiUsb408_00864#TEXT_GAIUSB408_00864_TODO_01", "hash": "DA1E9C96C27AD70B", "target": "Informar Bloeidin" },

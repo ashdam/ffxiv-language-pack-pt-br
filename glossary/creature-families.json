@@ -14,6 +14,7 @@
     {"en":"shrew","pt-BR":"musaranho","forms":["musaranhos"],"protect":false},
     {"en":"karakul","pt-BR":"karakul","forms":["karakuls"],"protect":true},
     {"en":"anole","pt-BR":"anólis","forms":[],"protect":false},
+    {"en":"egi","pt-BR":"egi","forms":["egis"],"protect":false,"note":"Summoned creature. Preserve complete names such as Ifrit-Egi."},
     {"en":"nanka","pt-BR":"nanka","forms":["nankas","nankazinho"],"protect":false,"note":"Opaque creature family in prose. Nankazinho is an affectionate diminutive. Keep complete untranslated enemy labels separate."},
     {"en":"colibri","pt-BR":"colibri","forms":["colibris"],"protect":false,"note":"Generic bird family in prose. Keep complete untranslated enemy labels and their source plural separate."},
     {"en":"ghast","pt-BR":"ghast","forms":["ghasts"],"protect":false},
@@ -106,7 +107,7 @@
     {"en":"rail","pt-BR":"saracura","protect":false,"forms":["saracuras"],"note":"Ave comum em prosa (Michaelis: https://michaelis.uol.com.br/palavra/w40yL/saracura/); manter Greatwood rail em inglês como etiqueta completa. Não aplicar a trilhos ou corrimãos."},
     {"en":"hecatoncheir","pt-BR":"hecatônquiro","protect":false,"forms":["hecatônquiros"],"note":"Raça de gigantes em prosa. Forma mitológica portuguesa, sem precedente oficial de FF verificado; manter etiquetas completas de inimigos em inglês."},
     {"en":"antlion","pt-BR":"formiga-leão","protect":false,"forms":["formigas-leão"],"note":"Nome comum em prosa, feminino. Não substituir etiquetas completas como tracer antlion."},
-    {"en":"dragon","pt-BR":"dragão","protect":false,"forms":["dragões","dragoa","dragoas"],"note":"Use dragoa for a known female, including Vidofnir. Keep complete untranslated enemy names when the text identifies them. https://michaelis.uol.com.br/moderno-portugues/busca/portugues-brasileiro/drag%C3%A3o/"},
+    {"en":"dragon","pt-BR":"dragão","protect":false,"forms":["dragões","dragoa","dragoas","dragoazinha"],"note":"Use dragoa for a known female, including Vidofnir. Keep complete untranslated enemy names when the text identifies them. https://michaelis.uol.com.br/moderno-portugues/busca/portugues-brasileiro/drag%C3%A3o/"},
     {"pt-BR":"falcão-lanário","forms":["falcões-lanários"],"note":"Use the generic bird-family term in prose. Keep complete Mount UI names in English; this lexical rendering does not assert a real-world species identity for the fantasy mounts.","en":"lanner","protect":false},
     {"en":"ambystoma","pt-BR":"ambystoma","forms":["ambystomas"],"protect":true,"note":"The fictional flying creature family in Elpis. Do not identify it as a specific real-world salamander species or expand complete unassigned labels."},
     {"en":"branchbearer","pt-BR":"porta-ramos","protect":false,"note":"Aviform seedkin in Doppro agriculture. The plural is also porta-ramos. Use in assigned NPC labels and generic prose; keep full unassigned BNpcName, Mount and Item labels separate.","forms":[]},
@@ -357,12 +358,17 @@
     {"protect":false,"pt-BR":"grande malboro","forms":[],"en":"great malboro","note":"The FFVII creature or construct name in the assigned typing bank. Keep complete XIV enemy labels separate."},
     {"protect":false,"pt-BR":"maloceros","forms":[],"en":"maloceros","note":"The FFVII creature or construct name in the assigned typing bank. Keep complete XIV enemy labels separate."},
     {"protect":false,"pt-BR":"monodrive","forms":[],"en":"monodrive","note":"The FFVII creature or construct name in the assigned typing bank. Keep complete XIV enemy labels separate."},
-    {"protect":false,"pt-BR":"orc","forms":[],"en":"orc","note":"The FFVII creature or construct name in the assigned typing bank. Keep complete XIV enemy labels separate."},
+    {"protect":false,"pt-BR":"orc","forms":["orcs"],"en":"orc","note":"Use for the orcs of Vana'diel and the assigned typing bank. Keep full enemy labels."},
     {"protect":false,"pt-BR":"shankhalópode","forms":[],"en":"shankhalopod","note":"The FFVII creature or construct name in the assigned typing bank. Keep complete XIV enemy labels separate."},
     {"protect":false,"pt-BR":"shirdal","forms":[],"en":"shirdal","note":"The FFVII creature or construct name in the assigned typing bank. Keep complete XIV enemy labels separate."},
     {"protect":false,"pt-BR":"skeeskee","forms":[],"en":"skeeskee","note":"The FFVII creature or construct name in the assigned typing bank. Keep complete XIV enemy labels separate."},
     {"protect":false,"pt-BR":"disgorgon de suevito","forms":[],"en":"suevite disgorgon","note":"The complete FFVII typing-bank creature label. Keep unrelated XIV enemy labels separate."},
     {"protect":false,"pt-BR":"zemzelett","forms":[],"en":"zemzelett","note":"The FFVII creature or construct name in the assigned typing bank. Keep complete XIV enemy labels separate."},
-    {"protect":true,"en":"Mizutsune","forms":[],"pt-BR":"Mizutsune","note":"The Monster Hunter species used in accessory references. Keep the name unchanged."}
+    {"protect":true,"en":"Mizutsune","forms":[],"pt-BR":"Mizutsune","note":"The Monster Hunter species used in accessory references. Keep the name unchanged."},
+    {"en":"ampelos","pt-BR":"ampelos","forms":[],"protect":false,"note":"Criatura de Elpis usada como montaria."},
+    {"en":"daidalion","pt-BR":"daidalion","forms":["daidalions"],"protect":false,"note":"Nome da espécie em prosa."},
+    {"en":"lykaon","pt-BR":"lykaon","forms":["lykaones"],"protect":false,"note":"Nome da espécie em prosa."},
+    {"en":"jagil","pt-BR":"jagil","forms":["jagils"],"protect":false,"note":"Nome genérico do peixe."},
+    {"en":"Mimiphyta","pt-BR":"mimeófita","forms":["mimeófitas"],"protect":false,"note":"The endemic creature of the Forbidden Lands that mimics a flower."}
   ]
 }

@@ -2,16 +2,16 @@
   "conversation": "quest/024/ClsAlc601_02436",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/024/ClsAlc601_02436#TEXT_CLSALC601_02436_SEQ_00", "hash": "2F38BCBC8FBAEDDE", "target": "Visite Severian em Alchemists' Guild. Parece que ele está furioso." },
+    { "gameKey": "quest/024/ClsAlc601_02436#TEXT_CLSALC601_02436_SEQ_00", "hash": "2F38BCBC8FBAEDDE", "target": "Visite Severian na Guilda dos Alquimistas. Parece que ele está furioso." },
     { "gameKey": "quest/024/ClsAlc601_02436#TEXT_CLSALC601_02436_SEQ_01", "hash": "485DB47477B649AF", "target": "Severian encarregou você de uma nova tarefa. Fale com o Lâmina de Latão postado diante da Câmara Funerária de Erralig, em Ul'dah." },
     { "gameKey": "quest/024/ClsAlc601_02436#TEXT_CLSALC601_02436_SEQ_02", "hash": "FF2AA11B077595EA", "target": "Você ouviu tudo o que o Lâmina de Latão tinha a dizer. Entre na Câmara Funerária de Erralig e fale com ele mais uma vez." },
     { "gameKey": "quest/024/ClsAlc601_02436#TEXT_CLSALC601_02436_SEQ_03", "hash": "B08198C38E0E62A9", "target": "O Lâmina de Latão pede que você confirme o conteúdo cadavérico de um caixão. Examine o sarcófago novo para constatar a morte de quem está dentro dele." },
-    { "gameKey": "quest/024/ClsAlc601_02436#TEXT_CLSALC601_02436_SEQ_04", "hash": "78A1F6830BAB1A29", "target": "O sarcófago novo contém um cadáver realmente estranho. Fale com Severian em Alchemists' Guild sobre sua descoberta." },
-    { "gameKey": "quest/024/ClsAlc601_02436#TEXT_CLSALC601_02436_SEQ_05", "hash": "93EF0CC3ACE0536A", "target": "Intrigado com seu relato sobre os estranhos restos mortais, Severian pretende examiná-los pessoalmente. Pratique suas habilidades de alquimia enquanto aguarda os resultados da investigação.<br><br>※A próxima missão de Alchemist estará disponível com Severian ao alcançar o nível 63." },
+    { "gameKey": "quest/024/ClsAlc601_02436#TEXT_CLSALC601_02436_SEQ_04", "hash": "78A1F6830BAB1A29", "target": "O sarcófago novo contém um cadáver realmente estranho. Fale com Severian na Guilda dos Alquimistas sobre sua descoberta." },
+    { "gameKey": "quest/024/ClsAlc601_02436#TEXT_CLSALC601_02436_SEQ_05", "hash": "93EF0CC3ACE0536A", "target": "Intrigado com seu relato sobre os estranhos restos mortais, Severian pretende examiná-los pessoalmente. Pratique suas habilidades de alquimia enquanto aguarda os resultados da investigação.<br><br>※A próxima missão de alquimista estará disponível com Severian ao alcançar o nível 63." },
     { "gameKey": "quest/024/ClsAlc601_02436#TEXT_CLSALC601_02436_TODO_00", "hash": "6818FE14D7304D76", "target": "Falar com o Lâmina de Latão postado diante da Câmara Funerária de Erralig" },
     { "gameKey": "quest/024/ClsAlc601_02436#TEXT_CLSALC601_02436_TODO_01", "hash": "9D568EDB4CB7EDDF", "target": "Falar com o Lâmina de Latão mais uma vez" },
     { "gameKey": "quest/024/ClsAlc601_02436#TEXT_CLSALC601_02436_TODO_02", "hash": "EFE09B6B2A5DE2EF", "target": "Examinar o sarcófago novo" },
-    { "gameKey": "quest/024/ClsAlc601_02436#TEXT_CLSALC601_02436_TODO_03", "hash": "055B86D95FDEC20A", "target": "Falar com Severian em Alchemists' Guild" },
+    { "gameKey": "quest/024/ClsAlc601_02436#TEXT_CLSALC601_02436_TODO_03", "hash": "055B86D95FDEC20A", "target": "Falar com Severian na Guilda dos Alquimistas" },
     { "gameKey": "quest/024/ClsAlc601_02436#TEXT_CLSALC601_02436_SEVERIAN_000_001", "hash": "0023DB03EA5135A7", "target": "Aquele maldito recepcionista! Quantas vezes preciso dizer para não me incomodar com essas trivialidades? Como se eu, um verdadeiro titã do ofício, não tivesse nada melhor para fazer!" },
     { "gameKey": "quest/024/ClsAlc601_02436#TEXT_CLSALC601_02436_SEVERIAN_000_002", "hash": "E7C55390B7A6A971", "target": "Ora, vejam só. Se não é <if(gnum4,minha melhor assistente,meu melhor assistente)> em tudo o que diz respeito à alquimia." },
     { "gameKey": "quest/024/ClsAlc601_02436#TEXT_CLSALC601_02436_SEVERIAN_000_003", "hash": "92DE7FB747257597", "target": "Sua chegada é impecável como sempre. Por acaso, tenho uma tarefinha incômoda que precisa... Quer dizer, eu... tenho uma tarefa importantíssima que só posso confiar a você." },
@@ -35,7 +35,7 @@
     { "gameKey": "quest/024/ClsAlc601_02436#TEXT_CLSALC601_02436_SEVERIAN_000_051", "hash": "3B5A543B4373F31F", "target": "Hummm... Nenhuma decomposição e uma sensação intangível de vida persistente... Bem, admito que presumi que um pedido das Lâminas de Latão seria tão tedioso quanto trivial. Mas confesso que fiquei bastante intrigado!" },
     { "gameKey": "quest/024/ClsAlc601_02436#TEXT_CLSALC601_02436_SEVERIAN_000_052", "hash": "4A3ECBA114A14804", "target": "Muito bem! Vou examinar esses restos mortais pessoalmente. Enquanto isso, você... Bem, faça o que achar melhor para passar o tempo. Mas posso sugerir algumas horas de estudo da alquimia? O caminho até a grandeza de Severian é longo e tortuoso." },
     { "gameKey": "quest/024/ClsAlc601_02436#TEXT_CLSALC601_02436_SOLDIER02436_000_055", "hash": "15564C7B10D7E0A1", "target": "Maldição. Parece que temos um probleminha." },
-    { "gameKey": "quest/024/ClsAlc601_02436#TEXT_CLSALC601_02436_SYSTEM_000_060", "hash": "559052A2DA324633", "target": "A próxima missão de Alchemist estará disponível com Severian ao alcançar o nível 63." },
+    { "gameKey": "quest/024/ClsAlc601_02436#TEXT_CLSALC601_02436_SYSTEM_000_060", "hash": "559052A2DA324633", "target": "A próxima missão de alquimista estará disponível com Severian ao alcançar o nível 63." },
     { "gameKey": "quest/024/ClsAlc601_02436#TEXT_CLSALC601_02436_SYSTEM_000_061", "hash": "32B24EB80C4E7AA4", "target": "Os requisitos para aceitar as próximas missões podem ser consultados no seu diário." }
   ]
 }

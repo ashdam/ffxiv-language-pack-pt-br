@@ -2,7 +2,7 @@
   "conversation": "quest/050/KinGza010_05026",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/050/KinGza010_05026#TEXT_KINGZA010_05026_SEQ_00", "hash": "F96ED723452E83F8", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Quest Sync<edgecolortype(0)><colortype(0)><br>A criada nostálgica segura um envelope gasto, aparentemente perdida em lembranças." },
+    { "gameKey": "quest/050/KinGza010_05026#TEXT_KINGZA010_05026_SEQ_00", "hash": "F96ED723452E83F8", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Sincronização de missão<edgecolortype(0)><colortype(0)><br>A atendente nostálgica segura um envelope gasto, aparentemente perdida em lembranças." },
     { "gameKey": "quest/050/KinGza010_05026#TEXT_KINGZA010_05026_TODO_00", "hash": "BA6FF0D166DFF478", "target": "Decifrar o primeiro enigma e encontrar o local indicado" },
     { "gameKey": "quest/050/KinGza010_05026#TEXT_KINGZA010_05026_TODO_01", "hash": "9835A2AD08D9AF9A", "target": "Decifrar o segundo enigma e encontrar o local indicado" },
     { "gameKey": "quest/050/KinGza010_05026#TEXT_KINGZA010_05026_TODO_02", "hash": "603EC7F9D474603D", "target": "Decifrar o último enigma e encontrar o local indicado" },
@@ -28,7 +28,7 @@
     { "gameKey": "quest/050/KinGza010_05026#TEXT_KINGZA010_05026_MAID05026_000_040", "hash": "1CDD93A831B3D23E", "target": "Você voltou. Como foi?" },
     { "gameKey": "quest/050/KinGza010_05026#TEXT_KINGZA010_05026_MAID05026_000_041", "hash": "D23305C9DFC986C2", "target": "Ah, quantas lembranças. Há muitas luas, a Segunda Promessa me pediu que o acompanhasse ao Bazar da Baía. A ideia de fazer compras sozinho parecia deixá-lo nervoso... Enfim, foi isto que comprou naquele dia." },
     { "gameKey": "quest/050/KinGza010_05026#TEXT_KINGZA010_05026_MAID05026_000_042", "hash": "D5FE8FD7AD2AD9A9", "target": "Ele gostava muito da irmã. Quando ela implorou que inventasse esta caça ao tesouro, ele teve o maior prazer em atender." },
-    { "gameKey": "quest/050/KinGza010_05026#TEXT_KINGZA010_05026_MAID05026_000_043", "hash": "1FAE4892A7F930AF", "target": "E agora apoiam um ao outro enquanto buscam seus ideais pelo futuro de Tuliyollal... Sim, diria que esta nação está em boas mãos." },
+    { "gameKey": "quest/050/KinGza010_05026#TEXT_KINGZA010_05026_MAID05026_000_043", "hash": "1FAE4892A7F930AF", "target": "E agora apoiam um ao outro enquanto se empenham pelo futuro que imaginam para Tuliyollal... Sim, diria que esta nação está em boas mãos." },
     { "gameKey": "quest/050/KinGza010_05026#TEXT_KINGZA010_05026_MAID05026_000_044", "hash": "5B95F12F14AD1BF5", "target": "Se tiver oportunidade, entregarei este anel à Segunda Promessa. Fico imaginando como ele o daria à irmã depois de tantos anos!" },
     { "gameKey": "quest/050/KinGza010_05026#TEXT_KINGZA010_05026_MAID05026_000_045", "hash": "E60B0E58BB715465", "target": "Com isso, me despeço. Obrigada por desenterrar este tesouro adormecido e as lembranças que vieram com ele." }
   ]

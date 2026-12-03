@@ -2,20 +2,20 @@
   "conversation": "quest/027/StmBdz502_02753",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/027/StmBdz502_02753#TEXT_STMBDZ502_02753_SEQ_00", "hash": "122117968FA3D94C", "target": "Khaishan está tão preocupado que está prestes a dizer alguma coisa." },
-    { "gameKey": "quest/027/StmBdz502_02753#TEXT_STMBDZ502_02753_TODO_00", "hash": "D2352CF1D4A1EB98", "target": "Investigar Sea of Blades" },
+    { "gameKey": "quest/027/StmBdz502_02753#TEXT_STMBDZ502_02753_SEQ_00", "hash": "122117968FA3D94C", "target": "Khaishan está tão preocupado que parece prestes a falar." },
+    { "gameKey": "quest/027/StmBdz502_02753#TEXT_STMBDZ502_02753_TODO_00", "hash": "D2352CF1D4A1EB98", "target": "Investigar o Mar de Lâminas" },
     { "gameKey": "quest/027/StmBdz502_02753#TEXT_STMBDZ502_02753_TODO_01", "hash": "A1F7DC4730F99EAE", "target": "Falar com o mercador abalado" },
-    { "gameKey": "quest/027/StmBdz502_02753#TEXT_STMBDZ502_02753_TODO_02", "hash": "A9094167F5C87C48", "target": "Apresentar um relatório a Khaishan" },
-    { "gameKey": "quest/027/StmBdz502_02753#TEXT_STMBDZ502_02753_SYSTEM_000_000", "hash": "3B11142BFFC70494", "target": "Pela timidez com que Khaishan acena com a cabeça, você percebe que algo o preocupa." },
+    { "gameKey": "quest/027/StmBdz502_02753#TEXT_STMBDZ502_02753_TODO_02", "hash": "A9094167F5C87C48", "target": "Voltar e falar com Khaishan" },
+    { "gameKey": "quest/027/StmBdz502_02753#TEXT_STMBDZ502_02753_SYSTEM_000_000", "hash": "3B11142BFFC70494", "target": "Pelo aceno hesitante de Khaishan, dá para perceber que algo o preocupa." },
     { "gameKey": "quest/027/StmBdz502_02753#TEXT_STMBDZ502_02753_KHAISHAN_000_001", "hash": "2F1ED3965D19CB9E", "target": "..." },
-    { "gameKey": "quest/027/StmBdz502_02753#TEXT_STMBDZ502_02753_SYSTEM_000_003", "hash": "A1EDD80775020544", "target": "Khaishan aponta para o norte. A pressa com que estendeu o braço sugere que algo naquela direção precisa da sua atenção." },
+    { "gameKey": "quest/027/StmBdz502_02753#TEXT_STMBDZ502_02753_SYSTEM_000_003", "hash": "A1EDD80775020544", "target": "Khaishan aponta para o norte. Pela pressa com que estende o braço, parece haver algo naquela direção que exige sua atenção." },
     { "gameKey": "quest/027/StmBdz502_02753#TEXT_STMBDZ502_02753_KHAISHAN_000_004", "hash": "2366B9043FFB0DB7", "target": "..." },
-    { "gameKey": "quest/027/StmBdz502_02753#TEXT_STMBDZ502_02753_MERCHANT02753_000_010", "hash": "2EB41BAE4436E99F", "target": "Ah, muito obrigado. Por pouco não foi meu fim. Também preciso agradecer a Khaishan por mandar ajuda." },
-    { "gameKey": "quest/027/StmBdz502_02753#TEXT_STMBDZ502_02753_MERCHANT02753_000_011", "hash": "B29E0BE7BEAD7418", "target": "Fico impressionado que tenha entendido que precisávamos de você aqui. Nunca é fácil descobrir exatamente o que os Qestir estão tentando comunicar." },
-    { "gameKey": "quest/027/StmBdz502_02753#TEXT_STMBDZ502_02753_MERCHANT02753_000_012", "hash": "664959D106A2AC33", "target": "Eles acreditam que todas as palavras são mentiras e, por isso, nunca abrem a boca. Mas são leais e honestos. É por isso que tantos têm prazer em negociar com eles." },
-    { "gameKey": "quest/027/StmBdz502_02753#TEXT_STMBDZ502_02753_MERCHANT02753_000_013", "hash": "47220621FD852273", "target": "Diga a Khaishan que chegarei logo. Vou partir assim que terminar de carregar minha carroça de novo." },
-    { "gameKey": "quest/027/StmBdz502_02753#TEXT_STMBDZ502_02753_MERCHANT02753_000_014", "hash": "F6F850CDA4EF498B", "target": "Diga a Khaishan que chegarei logo. Vou partir assim que terminar de carregar minha carroça de novo." },
+    { "gameKey": "quest/027/StmBdz502_02753#TEXT_STMBDZ502_02753_MERCHANT02753_000_010", "hash": "2EB41BAE4436E99F", "target": "Ah, muito obrigado. Por pouco eu não morri. Também preciso agradecer a Khaishan por ter mandado ajuda." },
+    { "gameKey": "quest/027/StmBdz502_02753#TEXT_STMBDZ502_02753_MERCHANT02753_000_011", "hash": "B29E0BE7BEAD7418", "target": "É de admirar que você tenha entendido que eu precisava de ajuda. Nunca é fácil decifrar o que os Qestir querem dizer." },
+    { "gameKey": "quest/027/StmBdz502_02753#TEXT_STMBDZ502_02753_MERCHANT02753_000_012", "hash": "664959D106A2AC33", "target": "Eles acreditam que toda palavra é mentira, então nunca abrem a boca. Mas são leais e honestos. Por isso, tem tanta gente que gosta de negociar com eles." },
+    { "gameKey": "quest/027/StmBdz502_02753#TEXT_STMBDZ502_02753_MERCHANT02753_000_013", "hash": "47220621FD852273", "target": "Diga a Khaishan que já vou. Só preciso pôr a carga de volta na carroça." },
+    { "gameKey": "quest/027/StmBdz502_02753#TEXT_STMBDZ502_02753_MERCHANT02753_000_014", "hash": "F6F850CDA4EF498B", "target": "Diga a Khaishan que já vou. Só preciso pôr a carga de volta na carroça." },
     { "gameKey": "quest/027/StmBdz502_02753#TEXT_STMBDZ502_02753_KHAISHAN_000_020", "hash": "F9B0DFF37676878E", "target": "..." },
-    { "gameKey": "quest/027/StmBdz502_02753#TEXT_STMBDZ502_02753_SYSTEM_000_021", "hash": "78437BCBA848B4C7", "target": "A tensão finalmente deixa o rosto tão expressivo de Khaishan. Você percebe a mensagem de agradecimento transmitida por seu olhar caloroso." }
+    { "gameKey": "quest/027/StmBdz502_02753#TEXT_STMBDZ502_02753_SYSTEM_000_021", "hash": "78437BCBA848B4C7", "target": "O rosto tão expressivo de Khaishan enfim relaxa. Seu olhar afetuoso diz que ele está agradecido." }
   ]
 }

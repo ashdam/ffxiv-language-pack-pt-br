@@ -2,7 +2,7 @@
   "conversation": "quest/053/BanYok111_05346",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/053/BanYok111_05346#TEXT_BANYOK111_05346_SEQ_00", "hash": "7E33F408D64076F5", "target": "Vuyargur precisa de alguém que saiba trazer aprendizes distraídos de volta ao trabalho.<br><br>※A dificuldade desta missão foi sincronizada com seu nível atual. Além disso, só é possível avançar com a classe ou job com que você aceitou esta missão." },
+    { "gameKey": "quest/053/BanYok111_05346#TEXT_BANYOK111_05346_SEQ_00", "hash": "7E33F408D64076F5", "target": "Vuyargur precisa de alguém que saiba trazer aprendizes distraídos de volta ao trabalho.<br><br>※A dificuldade desta missão foi sincronizada com seu nível atual. Além disso, só é possível avançar com a classe ou profissão com que você aceitou esta missão." },
     { "gameKey": "quest/053/BanYok111_05346#TEXT_BANYOK111_05346_TODO_00", "hash": "17A22D775EB7E89E", "target": "Usar /poke no aprendiz fascinado em Urqopacha" },
     { "gameKey": "quest/053/BanYok111_05346#TEXT_BANYOK111_05346_TODO_01", "hash": "7916781E3DA8EF87", "target": "Falar com Vuyargur" },
     { "gameKey": "quest/053/BanYok111_05346#TEXT_BANYOK111_05346_VUYARGUR_000_000", "hash": "596406122FF3A2B2", "target": "Um de nossos trabalhadores mais jovens saiu para fazer uma tarefa, mas já está fora há um bom tempo. Ele é competente, mas costuma se perder nos próprios pensamentos... Suspeito que seja essa a razão da demora." },

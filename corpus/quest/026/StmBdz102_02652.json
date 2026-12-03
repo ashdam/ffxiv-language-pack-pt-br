@@ -6,7 +6,7 @@
     { "gameKey": "quest/026/StmBdz102_02652#TEXT_STMBDZ102_02652_TODO_00", "hash": "46D924CCBD2B21D2", "target": "Entregar a bandana manchada de sangue à mãe do combatente da Resistência em Ala Gannha" },
     { "gameKey": "quest/026/StmBdz102_02652#TEXT_STMBDZ102_02652_INJURED02652_000_000", "hash": "E5B51968E454C00A", "target": "Queria pedir uma coisa a você, <if(gnum4,moça,rapaz)>." },
     { "gameKey": "quest/026/StmBdz102_02652#TEXT_STMBDZ102_02652_INJURED02652_000_001", "hash": "2D5F365D12455270", "target": "Entrei para a Resistência contra a vontade da minha mãe. Ela me espera na minha cidade natal." },
-    { "gameKey": "quest/026/StmBdz102_02652#TEXT_STMBDZ102_02652_INJURED02652_000_002", "hash": "827768C30E7F80E2", "target": "Tive sorte de sobreviver à última batalha e não quero mais dar o amor dela por garantido." },
+    { "gameKey": "quest/026/StmBdz102_02652#TEXT_STMBDZ102_02652_INJURED02652_000_002", "hash": "827768C30E7F80E2", "target": "Tive sorte de sobreviver à última batalha e não quero mais agir como se o amor dela fosse obrigação." },
     { "gameKey": "quest/026/StmBdz102_02652#TEXT_STMBDZ102_02652_INJURED02652_000_003", "hash": "C1CD2CD5785500C8", "target": "Por favor, leve esta bandana à minha mãe em Ala Gannha por mim." },
     { "gameKey": "quest/026/StmBdz102_02652#TEXT_STMBDZ102_02652_INJURED02652_000_004", "hash": "45A15D008CA7676E", "target": "E diga a ela que eu disse “Obrigado”. Quero que ela saiba que entendo por que não queria que eu entrasse na luta contra o Império." },
     { "gameKey": "quest/026/StmBdz102_02652#TEXT_STMBDZ102_02652_INJURED02652_000_005", "hash": "A894895EA01461BF", "target": "Por favor, leve esta bandana à minha mãe em Ala Gannha por mim. E diga a ela que sou grato." },

@@ -2,7 +2,7 @@
   "conversation": "quest/027/StmBdz323_02719",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/027/StmBdz323_02719#TEXT_STMBDZ323_02719_SEQ_00", "hash": "7E4E918F6593C43A", "target": "Um pescador idoso procura <if(gnum4,uma mulher em boas condições físicas,um homem em boas condições físicas)> para ajudá-lo." },
+    { "gameKey": "quest/027/StmBdz323_02719#TEXT_STMBDZ323_02719_SEQ_00", "hash": "7E4E918F6593C43A", "target": "Um pescador idoso procura <if(gnum4,uma mulher com disposição,um homem em boas condições físicas)> para ajudá-lo." },
     { "gameKey": "quest/027/StmBdz323_02719#TEXT_STMBDZ323_02719_SEQ_01", "hash": "D7ADA9E4F5C08AF2", "target": "Um pescador idoso aborda você e implora que resgate um jovem chamado Nayoshi. Ele foi encurralado por uma fera tão horrenda que, ao que parece, nem a força reunida dos moradores de Isari consegue afugentá-la. Mate o monstro marinho antes que algum mal aconteça a Nayoshi." },
     { "gameKey": "quest/027/StmBdz323_02719#TEXT_STMBDZ323_02719_SEQ_02", "hash": "1A76E13768A5096B", "target": "Diante de Nayoshi está um shiranui. Ele, porém, não é páreo para você e acaba rapidamente derrotado. Agora que o perigo passou, se aproxime do trêmulo Nayoshi e assegure que ele está a salvo." },
     { "gameKey": "quest/027/StmBdz323_02719#TEXT_STMBDZ323_02719_SEQ_03", "hash": "ED27D7417B4CA372", "target": "Nayoshi agradece muito por você tê-lo salvado. Parece que ele tem um longo histórico de fisgar feras, em vez de peixes, e arrastá-las até a praia. Esta, porém, era muito pior que qualquer outra que ele foi obrigado a enfrentar antes. Dizendo que gostaria de dar um presente pelo resgate, ele pede que você o acompanhe de volta à aldeia." },

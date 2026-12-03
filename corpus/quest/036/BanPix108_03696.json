@@ -2,7 +2,7 @@
   "conversation": "quest/036/BanPix108_03696",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/036/BanPix108_03696#TEXT_BANPIX108_03696_SEQ_00", "hash": "1ABC9FC53416F7CF", "target": "Uin Nee nunca se cansa de inventar novas tarefas para <if(gnum4,sua mortal favorita,seu mortal favorito)>.<br><br>※A dificuldade desta missão foi ajustada ao seu nível atual. Além disso, só é possível avançar usando a mesma classe ou job com que aceitou a missão." },
+    { "gameKey": "quest/036/BanPix108_03696#TEXT_BANPIX108_03696_SEQ_00", "hash": "1ABC9FC53416F7CF", "target": "Uin Nee nunca se cansa de inventar novas tarefas para <if(gnum4,sua mortal favorita,seu mortal favorito)>.<br><br>※A dificuldade desta missão foi ajustada ao seu nível atual. Além disso, só é possível avançar usando a mesma classe ou profissão com que aceitou a missão." },
     { "gameKey": "quest/036/BanPix108_03696#TEXT_BANPIX108_03696_TODO_00", "hash": "5803D4C40E2834CB", "target": "Obter tufos de malva em miniatura perto de Lyhe Ghiah" },
     { "gameKey": "quest/036/BanPix108_03696#TEXT_BANPIX108_03696_TODO_01", "hash": "61103325148AAB04", "target": "Entregar os tufos de malva em miniatura a Uin Nee" },
     { "gameKey": "quest/036/BanPix108_03696#TEXT_BANPIX108_03696_UINNEE_000_000", "hash": "4C689D6925CFE9FE", "target": "Ah, olá, <split(<string(gstr1)>, ,1)>! Mudando completamente de assunto, já foi a Lyhe Ghiah? É um lugar maravilhoso, com um castelo magnífico e lindas bolas de malva fofinha, que flutuam para cima e para baixo, para lá e para cá, na brisa suave." },

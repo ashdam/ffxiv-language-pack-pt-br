@@ -2,7 +2,7 @@
   "conversation": "quest/042/AktKza021_04200",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/042/AktKza021_04200#TEXT_AKTKZA021_04200_SEQ_00", "hash": "9A54575F0490DB29", "target": "<colortype(508)><edgecolortype(509)> Quest Sync<edgecolortype(0)><colortype(0)><br>Yedjina precisa de ajuda na Grande Obra." },
+    { "gameKey": "quest/042/AktKza021_04200#TEXT_AKTKZA021_04200_SEQ_00", "hash": "9A54575F0490DB29", "target": "<colortype(508)><edgecolortype(509)> Sincronização de missão<edgecolortype(0)><colortype(0)><br>Yedjina precisa de ajuda na Grande Obra." },
     { "gameKey": "quest/042/AktKza021_04200#TEXT_AKTKZA021_04200_TODO_00", "hash": "B632809ECE0B7AA0", "target": "Entregar a bolsa cheia de moedas à comerciante em Yedlihmad" },
     { "gameKey": "quest/042/AktKza021_04200#TEXT_AKTKZA021_04200_TODO_01", "hash": "8B4E24E225D7AC20", "target": "Entregar a bolsa cheia de cristais a Yedjina" },
     { "gameKey": "quest/042/AktKza021_04200#TEXT_AKTKZA021_04200_YEDJINA_000_001", "hash": "5D1203BDA8C9E235", "target": "Você não é <if(gnum4,a aventureira,o aventureiro)> que salvou Matsya? Chegou na hora certa! Se tiver um tempo livre, gostaria de pedir um favor." },

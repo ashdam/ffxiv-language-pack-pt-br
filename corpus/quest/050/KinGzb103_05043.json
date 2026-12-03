@@ -2,7 +2,7 @@
   "conversation": "quest/050/KinGzb103_05043",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/050/KinGzb103_05043#TEXT_KINGZB103_05043_SEQ_00", "hash": "6CE7DE3575C7EEC7", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Quest Sync<edgecolortype(0)><colortype(0)><br>Vyurvarjur acabou de encher seus frascos com água protetora." },
+    { "gameKey": "quest/050/KinGzb103_05043#TEXT_KINGZB103_05043_SEQ_00", "hash": "6CE7DE3575C7EEC7", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Sincronização de missão<edgecolortype(0)><colortype(0)><br>Vyurvarjur acabou de encher seus frascos com água protetora." },
     { "gameKey": "quest/050/KinGzb103_05043#TEXT_KINGZB103_05043_TODO_00", "hash": "538F71D7207C204A", "target": "Vasculhar as áreas indicadas, enfraquecer os sílex ancestrais que aparecerem e borrifá-los com água protetora" },
     { "gameKey": "quest/050/KinGzb103_05043#TEXT_KINGZB103_05043_TODO_01", "hash": "E3845C77045F04BB", "target": "Falar com Vyurvarjur" },
     { "gameKey": "quest/050/KinGzb103_05043#TEXT_KINGZB103_05043_VYURVARJUR_000_000", "hash": "D729D0700C4C7CE9", "target": "Você aí! Pelo que vejo, parece ser exatamente <if(gnum4,a guerreira experiente,o guerreiro experiente)> de que precisamos agora." },

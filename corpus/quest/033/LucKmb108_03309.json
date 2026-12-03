@@ -2,19 +2,19 @@
   "conversation": "quest/033/LucKmb108_03309",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/033/LucKmb108_03309#TEXT_LUCKMB108_03309_SEQ_00", "hash": "72C675384558BAF8", "target": "Oul Sigun tem sede de sua bondade." },
+    { "gameKey": "quest/033/LucKmb108_03309#TEXT_LUCKMB108_03309_SEQ_00", "hash": "72C675384558BAF8", "target": "Oul Sigun quer contar com a sua bondade." },
     { "gameKey": "quest/033/LucKmb108_03309#TEXT_LUCKMB108_03309_TODO_00", "hash": "2D4F9FAC4E0D83F1", "target": "Retirar água do Lago do Espelho Longo" },
-    { "gameKey": "quest/033/LucKmb108_03309#TEXT_LUCKMB108_03309_TODO_01", "hash": "C8AAB956BBD52A4E", "target": "Dar água aos leafmen" },
+    { "gameKey": "quest/033/LucKmb108_03309#TEXT_LUCKMB108_03309_TODO_01", "hash": "C8AAB956BBD52A4E", "target": "Regar os homens-folha" },
     { "gameKey": "quest/033/LucKmb108_03309#TEXT_LUCKMB108_03309_TODO_02", "hash": "0A6B861077053BE2", "target": "Falar com Oul Sigun" },
-    { "gameKey": "quest/033/LucKmb108_03309#TEXT_LUCKMB108_03309_OULSIGUN_000_000", "hash": "F32A4DD7E0A8EB9D", "target": "Mortal, mortal, ouça meu pedido! Nossas preciosas crianças estão com sede, e preciso que traga água para elas." },
-    { "gameKey": "quest/033/LucKmb108_03309#TEXT_LUCKMB108_03309_OULSIGUN_000_001", "hash": "2A380C1038A8BB6D", "target": "Quem são nossas crianças, você pergunta? Ora, são os leafmen que vê espalhados pela aldeia. Adoráveis, não são?" },
-    { "gameKey": "quest/033/LucKmb108_03309#TEXT_LUCKMB108_03309_OULSIGUN_000_002", "hash": "D13044F615125A99", "target": "Agora, precisará ir ao Lago do Espelho Longo buscar água. Quando tiver, dê um bom banho em nossas crianças." },
-    { "gameKey": "quest/033/LucKmb108_03309#TEXT_LUCKMB108_03309_OULSIGUN_000_003", "hash": "5C233B038E762D80", "target": "Ah, mas cuidado: os Fuath moram no lago. Costumam brincar pesado, então tome cuidado!" },
-    { "gameKey": "quest/033/LucKmb108_03309#TEXT_LUCKMB108_03309_OULSIGUN_000_010", "hash": "D034981AF092D1AF", "target": "Para estranhos, podem parecer iguais. Mas, para nós, cada uma de nossas crianças é única e especial!" },
-    { "gameKey": "quest/033/LucKmb108_03309#TEXT_LUCKMB108_03309_BALLOON_000_020", "hash": "391BB7C8B2378B2E", "target": "Ooh, ooh, <if(gnum4,uma mortal,um mortal)>!" },
-    { "gameKey": "quest/033/LucKmb108_03309#TEXT_LUCKMB108_03309_BALLOON_000_021", "hash": "F393012C14FB788E", "target": "Quer água? Vamos encher seus pulmões!" },
-    { "gameKey": "quest/033/LucKmb108_03309#TEXT_LUCKMB108_03309_OULSIGUN_000_030", "hash": "1BEFFCF54028B139", "target": "Deu água às nossas crianças? Muito obrigada!" },
-    { "gameKey": "quest/033/LucKmb108_03309#TEXT_LUCKMB108_03309_OULSIGUN_000_031", "hash": "3D12C2D72ADB82EC", "target": "São todas muito queridas para nós. Entraram em Il Mheg como mortais perdidos, mas nos apegamos e decidimos acolhê-las." },
-    { "gameKey": "quest/033/LucKmb108_03309#TEXT_LUCKMB108_03309_OULSIGUN_000_032", "hash": "4128786D761A10E5", "target": "Você e seus amigos também teriam se tornado nossas crianças, mas o encantamento não funcionou tão bem quanto esperávamos. Mas nunca é tarde..." }
+    { "gameKey": "quest/033/LucKmb108_03309#TEXT_LUCKMB108_03309_OULSIGUN_000_000", "hash": "F32A4DD7E0A8EB9D", "target": "Mortal, mortal, escute! Nossas crianças queridas estão com sede. Vá buscar água pra elas!" },
+    { "gameKey": "quest/033/LucKmb108_03309#TEXT_LUCKMB108_03309_OULSIGUN_000_001", "hash": "2A380C1038A8BB6D", "target": "Quer saber quem são nossas crianças? Ora, são os homens-folha que você vê pela aldeia. Adoráveis, né?" },
+    { "gameKey": "quest/033/LucKmb108_03309#TEXT_LUCKMB108_03309_OULSIGUN_000_002", "hash": "D13044F615125A99", "target": "Agora vá buscar água no Lago do Espelho Longo. Depois, dê um banho bem caprichado nas nossas crianças." },
+    { "gameKey": "quest/033/LucKmb108_03309#TEXT_LUCKMB108_03309_OULSIGUN_000_003", "hash": "5C233B038E762D80", "target": "Ah, só cuidado com os Fuath que moram no lago. As brincadeiras deles são meio brutas!" },
+    { "gameKey": "quest/033/LucKmb108_03309#TEXT_LUCKMB108_03309_OULSIGUN_000_010", "hash": "D034981AF092D1AF", "target": "Pra quem vem de fora, podem até parecer iguais. Mas, pra nós, cada criança é única e especial!" },
+    { "gameKey": "quest/033/LucKmb108_03309#TEXT_LUCKMB108_03309_BALLOON_000_020", "hash": "391BB7C8B2378B2E", "target": "Oh, oh! <if(gnum4,Uma mortal,Um mortal)>!" },
+    { "gameKey": "quest/033/LucKmb108_03309#TEXT_LUCKMB108_03309_BALLOON_000_021", "hash": "F393012C14FB788E", "target": "Quer água? Vamos encher seus pulmões de água!" },
+    { "gameKey": "quest/033/LucKmb108_03309#TEXT_LUCKMB108_03309_OULSIGUN_000_030", "hash": "1BEFFCF54028B139", "target": "Já deu água pras nossas crianças? Que maravilha!" },
+    { "gameKey": "quest/033/LucKmb108_03309#TEXT_LUCKMB108_03309_OULSIGUN_000_031", "hash": "3D12C2D72ADB82EC", "target": "Adoramos cada uma delas. Vieram parar em Il Mheg como mortais perdidos. A gente gostou tanto delas que resolveu acolher todas." },
+    { "gameKey": "quest/033/LucKmb108_03309#TEXT_LUCKMB108_03309_OULSIGUN_000_032", "hash": "4128786D761A10E5", "target": "Você e seus amigos também teriam virado crianças nossas, se o feitiço tivesse pegado do jeito que esperávamos. Mas nunca é tarde..." }
   ]
 }

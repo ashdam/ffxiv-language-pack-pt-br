@@ -2,10 +2,10 @@
   "conversation": "quest/042/AktKze012_04251",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/042/AktKze012_04251#TEXT_AKTKZE012_04251_SEQ_00", "hash": "CCC304EF8E0DF3F2", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Quest Sync<edgecolortype(0)><colortype(0)><br>O bouncy Loporrit pede que você lhe dê ouvidos." },
-    { "gameKey": "quest/042/AktKze012_04251#TEXT_AKTKZE012_04251_TODO_00", "hash": "784E9A6F68AD7BC8", "target": "Falar com o bouncy Loporrit" },
+    { "gameKey": "quest/042/AktKze012_04251#TEXT_AKTKZE012_04251_SEQ_00", "hash": "CCC304EF8E0DF3F2", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Sincronização de missão<edgecolortype(0)><colortype(0)><br>O Loporrit saltitante quer ouvir sua opinião." },
+    { "gameKey": "quest/042/AktKze012_04251#TEXT_AKTKZE012_04251_TODO_00", "hash": "784E9A6F68AD7BC8", "target": "Falar com o Loporrit saltitante" },
     { "gameKey": "quest/042/AktKze012_04251#TEXT_AKTKZE012_04251_TODO_01", "hash": "4074739E752D5AB6", "target": "Escolher uma flor" },
-    { "gameKey": "quest/042/AktKze012_04251#TEXT_AKTKZE012_04251_TODO_02", "hash": "756F60AF8C03FD81", "target": "Falar com o bouncy Loporrit" },
+    { "gameKey": "quest/042/AktKze012_04251#TEXT_AKTKZE012_04251_TODO_02", "hash": "756F60AF8C03FD81", "target": "Falar com o Loporrit saltitante" },
     { "gameKey": "quest/042/AktKze012_04251#TEXT_AKTKZE012_04251_HAPPYLOPORRIT04251_000_000", "hash": "1E3564EF56B0D712", "target": "Justamente quem eu esperava ver! Gostaria da sua opinião sobre uma coisa, se tiver um momento." },
     { "gameKey": "quest/042/AktKze012_04251#TEXT_AKTKZE012_04251_HAPPYLOPORRIT04251_000_001", "hash": "1A1C2E01444409C2", "target": "Como deve ter notado, este parque anda meio sem graça. Por isso, pretendo plantar flores para dar um pouco mais de vida." },
     { "gameKey": "quest/042/AktKze012_04251#TEXT_AKTKZE012_04251_HAPPYLOPORRIT04251_000_002", "hash": "34F1A196BF6AB764", "target": "É claro que nada garante que meu gosto combine com o do seu povo. Temos uma variedade maravilhosa de plantas nos Mimos de Lovingway. Ficaria nas nuvens se você escolhesse as flores que vamos usar aqui no parque." },

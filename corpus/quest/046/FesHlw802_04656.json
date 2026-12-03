@@ -2,7 +2,7 @@
   "conversation": "quest/046/FesHlw802_04656",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/046/FesHlw802_04656#TEXT_FESHLW802_04656_SEQ_00", "hash": "FC14C2E90A118E84", "target": "A doutora da Vigília não é de ficar esperando.<br><br>※Esta missão está disponível por tempo limitado." },
+    { "gameKey": "quest/046/FesHlw802_04656#TEXT_FESHLW802_04656_SEQ_00", "hash": "FC14C2E90A118E84", "target": "A doutora da Vigília está à sua espera.<br><br>※Esta missão está disponível por tempo limitado." },
     { "gameKey": "quest/046/FesHlw802_04656#TEXT_FESHLW802_04656_SEQ_01", "hash": "E0E3CA82F7C50111", "target": "Como agradecimento por frustrar o plano de Papai Gruff, a doutora da Vigília quer convidar você para um lugar especial. Ela pede que fale com o recepcionista incomum ao seu lado se quiser descobrir a surpresa.<br><br>※Não será possível concluir esta missão após o fim do evento sazonal. Para mais detalhes, consulte o Lodestone." },
     { "gameKey": "quest/046/FesHlw802_04656#TEXT_FESHLW802_04656_SEQ_02", "hash": "C8B87D4B03EAC161", "target": "Você segue o guia até um lugar sinistro e completamente desconhecido. Talvez a doutora da Vigília esteja por perto para explicar onde você está e qual é a surpresa que preparou." },
     { "gameKey": "quest/046/FesHlw802_04656#TEXT_FESHLW802_04656_SEQ_03", "hash": "A2FE9AD0015FC461", "target": "Mais uma vez sem o disfarce de doutora da Vigília, a aparição com cabeça de abóbora revela que esse lugar misterioso, a surpresa que preparou para você, é, na verdade, a casa dela. Por mais inquietante que seja a residência, ela gentilmente convida você a ficar pelo tempo que quiser. Talvez se disponha a contar mais sobre si mesma, caso você decida ficar." },
@@ -18,9 +18,9 @@
     { "gameKey": "quest/046/FesHlw802_04656#TEXT_FESHLW802_04656_MYSTERIOUSGUIDE04656_000_012", "hash": "964DFA4B20B54C0F", "target": "Ora, você se perdeu pelo caminho? Não faz mal, terei prazer em acompanhar você novamente." },
     { "gameKey": "quest/046/FesHlw802_04656#TEXT_FESHLW802_04656_PUMPKIN_000_020", "hash": "F7A566846C4D987B", "target": "Boas-vindas ao meu humilde lar." },
     { "gameKey": "quest/046/FesHlw802_04656#TEXT_FESHLW802_04656_PUMPKIN_000_021", "hash": "A63F9318F08608A9", "target": "É uma surpresa saber que tenho uma casa? Até a Grande Abóbora precisa de um lugar para descansar a cabeça." },
-    { "gameKey": "quest/046/FesHlw802_04656#TEXT_FESHLW802_04656_PUMPKIN_000_022", "hash": "36750F5C4F35EF54", "target": "Nunca convidei um mortal para minha casa antes. Considere isto um agradecimento por garantir que a Vigília de Todos os Santos pudesse ser celebrada sem problemas este ano." },
-    { "gameKey": "quest/046/FesHlw802_04656#TEXT_FESHLW802_04656_PUMPKIN_000_023", "hash": "C5C71C7D936754E8", "target": "Nunca convidei um mortal para minha casa antes. Considere isto minha maneira de agradecer por garantir que a Vigília de Todos os Santos pudesse ser celebrada sem problemas ano após ano." },
+    { "gameKey": "quest/046/FesHlw802_04656#TEXT_FESHLW802_04656_PUMPKIN_000_022", "hash": "36750F5C4F35EF54", "target": "Nunca convidei um mortal para minha casa antes. É meu jeito de agradecer por ter garantido uma Vigília de Todos os Santos tranquila este ano." },
+    { "gameKey": "quest/046/FesHlw802_04656#TEXT_FESHLW802_04656_PUMPKIN_000_023", "hash": "C5C71C7D936754E8", "target": "Nunca convidei um mortal para minha casa antes. É meu jeito de agradecer por ajudar a Vigília de Todos os Santos a transcorrer em paz ano após ano." },
     { "gameKey": "quest/046/FesHlw802_04656#TEXT_FESHLW802_04656_PUMPKIN_000_024", "hash": "84AE24222CC776C1", "target": "Sinta-se em casa e fique pelo tempo que quiser." },
-    { "gameKey": "quest/046/FesHlw802_04656#TEXT_FESHLW802_04656_PUMPKIN_000_025", "hash": "3E32FFB90D356C05", "target": "Se está com receio por Papai Gruff, não precisa. Nós chegamos a um entendimento. Algumas crianças só aprendem da pior maneira... hehehe..." }
+    { "gameKey": "quest/046/FesHlw802_04656#TEXT_FESHLW802_04656_PUMPKIN_000_025", "hash": "3E32FFB90D356C05", "target": "Se anda se perguntando pelo Papai Gruff, pode ficar em paz. Ele e eu chegamos a um entendimento. Algumas crianças só aprendem do jeito mais difícil... he he he..." }
   ]
 }

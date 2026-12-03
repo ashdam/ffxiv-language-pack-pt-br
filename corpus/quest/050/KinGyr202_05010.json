@@ -5,7 +5,7 @@
     { "gameKey": "quest/050/KinGyr202_05010#TEXT_KINGYR202_05010_SEQ_00", "hash": "6A99C88560DAA3CB", "target": "Bol Ogaw, mestre da Caça da Alvorada, quer apresentar você a alguém." },
     { "gameKey": "quest/050/KinGyr202_05010#TEXT_KINGYR202_05010_TODO_00", "hash": "BD7074F3BB91D5E1", "target": "Falar com Ty'at Qat" },
     { "gameKey": "quest/050/KinGyr202_05010#TEXT_KINGYR202_05010_TODO_01", "hash": "EC5230985F375C87", "target": "Falar com Bol Ogaw" },
-    { "gameKey": "quest/050/KinGyr202_05010#TEXT_KINGYR202_05010_SYSTEM_000_001", "hash": "191076607BFC922A", "target": "Os intermediate Dawn Hunt mark bills ficarão disponíveis quando você cumprir certas condições das missões da história principal de Dawntrail." },
+    { "gameKey": "quest/050/KinGyr202_05010#TEXT_KINGYR202_05010_SYSTEM_000_001", "hash": "191076607BFC922A", "target": "Os contratos da Caça da Alvorada (intermediário) ficarão disponíveis quando você cumprir certas condições das missões da história principal de Dawntrail." },
     { "gameKey": "quest/050/KinGyr202_05010#TEXT_KINGYR202_05010_BOLOGAW_000_002", "hash": "B1796F0D61844381", "target": "Ah, <split(<string(gstr1)>, ,1)>. A Ala da Proteção está de olho em você. Dizem que você tem sido de grande ajuda. Que suas aventuras levaram você a quase todos os cantos de Tural." },
     { "gameKey": "quest/050/KinGyr202_05010#TEXT_KINGYR202_05010_BOLOGAW_000_003", "hash": "C5C523AAE7404CA5", "target": "Inclusive Yak T'el, pelo que ouvi. A terra do meu povo. Sei como aquelas matas podem ser perigosas, tanto pelas histórias dos meus antepassados como pelos contratos no quadro. Acha que já pode encarar um desafio maior?" },
     { "gameKey": "quest/050/KinGyr202_05010#TEXT_KINGYR202_05010_BOLOGAW_000_004", "hash": "33C4511D02BD6AC7", "target": "Assim é que se fala! Então deixe eu explicar como são esses alvos intermediários." },
@@ -29,8 +29,8 @@
     { "gameKey": "quest/050/KinGyr202_05010#TEXT_KINGYR202_05010_BOLOGAW_100_022", "hash": "25FD9E0BE5864ECA", "target": "Já voltou? Ty'at Qat contou tudo o que você precisava saber?" },
     { "gameKey": "quest/050/KinGyr202_05010#TEXT_KINGYR202_05010_BOLOGAW_200_022", "hash": "FD92133C87853B2B", "target": "Que bom. Não caçamos para matar, caçamos para viver. Lembre-se disso e tudo vai dar certo." },
     { "gameKey": "quest/050/KinGyr202_05010#TEXT_KINGYR202_05010_BOLOGAW_300_022", "hash": "BAB722D36ED9A191", "target": "Por falar nisso, aproveitei para atualizar o registro. Agora você tem autorização para caçar alvos intermediários. Boa caçada e boa sorte." },
-    { "gameKey": "quest/050/KinGyr202_05010#TEXT_KINGYR202_05010_SYSTEM_000_022", "hash": "2CE5E1486966C562", "target": "Os intermediate Dawn Hunt mark bills agora estão disponíveis." },
-    { "gameKey": "quest/050/KinGyr202_05010#TEXT_KINGYR202_05010_SYSTEM_000_023", "hash": "BF106E9F61BCCADB", "target": "Agora você pode aceitar intermediate Dawn Hunt mark bills no quadro da Caça da Alvorada em Tuliyollal." },
-    { "gameKey": "quest/050/KinGyr202_05010#TEXT_KINGYR202_05010_SYSTEM_000_024", "hash": "61DFB922CCFBA6BE", "target": "Novas missões e advanced Dawn Hunt mark bills ficarão disponíveis com Bol Ogaw quando você atingir o nível 99 e cumprir certas condições da história principal." }
+    { "gameKey": "quest/050/KinGyr202_05010#TEXT_KINGYR202_05010_SYSTEM_000_022", "hash": "2CE5E1486966C562", "target": "Os contratos da Caça da Alvorada (intermediário) agora estão disponíveis." },
+    { "gameKey": "quest/050/KinGyr202_05010#TEXT_KINGYR202_05010_SYSTEM_000_023", "hash": "BF106E9F61BCCADB", "target": "Agora você pode aceitar contratos da Caça da Alvorada (intermediário) no quadro da Caça da Alvorada em Tuliyollal." },
+    { "gameKey": "quest/050/KinGyr202_05010#TEXT_KINGYR202_05010_SYSTEM_000_024", "hash": "61DFB922CCFBA6BE", "target": "Novas missões e contratos da Caça da Alvorada (avançado) ficarão disponíveis com Bol Ogaw quando você atingir o nível 99 e cumprir certas condições da história principal." }
   ]
 }

@@ -2,9 +2,9 @@
   "conversation": "quest/050/KinGza008_05024",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/050/KinGza008_05024#TEXT_KINGZA008_05024_SEQ_00", "hash": "E0E502EBFF4FAC8B", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Quest Sync<edgecolortype(0)><colortype(0)><br>Tapipya contempla com carinho sua preciosa plantação." },
-    { "gameKey": "quest/050/KinGza008_05024#TEXT_KINGZA008_05024_TODO_00", "hash": "5701DF7FE127C7A2", "target": "Buscar restos de legumes com a kitchen hand de Xbalyav Ty'e" },
-    { "gameKey": "quest/050/KinGza008_05024#TEXT_KINGZA008_05024_TODO_01", "hash": "E69A8E06F8FB24C6", "target": "Buscar restos de legumes com o assistant culinarian do Tacos da Tia Tii" },
+    { "gameKey": "quest/050/KinGza008_05024#TEXT_KINGZA008_05024_SEQ_00", "hash": "E0E502EBFF4FAC8B", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Sincronização de missão<edgecolortype(0)><colortype(0)><br>Tapipya contempla com carinho sua preciosa plantação." },
+    { "gameKey": "quest/050/KinGza008_05024#TEXT_KINGZA008_05024_TODO_00", "hash": "5701DF7FE127C7A2", "target": "Buscar restos coloridos de vegetais com a auxiliar de cozinha do Xbalyav Ty'e" },
+    { "gameKey": "quest/050/KinGza008_05024#TEXT_KINGZA008_05024_TODO_01", "hash": "E69A8E06F8FB24C6", "target": "Buscar restos coloridos de vegetais com o cozinheiro assistente do Tacos da Tia Tii" },
     { "gameKey": "quest/050/KinGza008_05024#TEXT_KINGZA008_05024_TODO_02", "hash": "CA59EC41E8CE7D1A", "target": "Entregar os restos de legumes a Tapipya" },
     { "gameKey": "quest/050/KinGza008_05024#TEXT_KINGZA008_05024_TAPIPYA_000_001", "hash": "9C0F353D97C598D3", "target": "Olá, viajante. Não pude deixar de ver você olhando minha plantação. Também gosta de semear e cultivar?" },
     { "gameKey": "quest/050/KinGza008_05024#TEXT_KINGZA008_05024_TAPIPYA_000_002", "hash": "6F14B256307229FD", "target": "Que tal fazer um serviço rápido para mim? Em troca, compartilho um pouco do conhecimento que nós, agricultores daqui, cultivamos ao longo dos anos." },

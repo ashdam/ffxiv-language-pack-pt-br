@@ -2,7 +2,7 @@
   "conversation": "quest/039/BanDwa105_03906",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/039/BanDwa105_03906#TEXT_BANDWA105_03906_SEQ_00", "hash": "BCC53388A01BCCD2", "target": "Regitt já não suporta o rangido das rodas na Anvil.<br><br>※A dificuldade desta missão foi sincronizada com seu nível atual. Além disso, só é possível avançar usando a mesma classe ou o mesmo job com que você aceitou a missão." },
+    { "gameKey": "quest/039/BanDwa105_03906#TEXT_BANDWA105_03906_SEQ_00", "hash": "BCC53388A01BCCD2", "target": "Regitt já não suporta o rangido das rodas na Bigorna.<br><br>※A dificuldade desta missão foi sincronizada com seu nível atual. Além disso, só é possível avançar usando a mesma classe ou profissão com que você aceitou a missão." },
     { "gameKey": "quest/039/BanDwa105_03906#TEXT_BANDWA105_03906_SEQ_01", "hash": "C6596A81577156A9", "target": "Falar com Shigitt" },
     { "gameKey": "quest/039/BanDwa105_03906#TEXT_BANDWA105_03906_SEQ_02", "hash": "B56C4325B7071D87", "target": "Entregue os suprimentos solicitados ao mecânico anão." },
     { "gameKey": "quest/039/BanDwa105_03906#TEXT_BANDWA105_03906_SEQ_03", "hash": "B454BCB0607906D2", "target": "Informar Regitt" },
@@ -34,7 +34,7 @@
     { "gameKey": "quest/039/BanDwa105_03906#TEXT_BANDWA105_03906_DAILYDWARF03906_000_036", "hash": "E77BB38473B43CCA", "target": "Olha só! Nem um rangido! Parece ter algo errado com o limitador de velocidade, mas isso não é culpa sua. Talvez depois eu peça seus conselhos especializados pra resolver esse novo problema." },
     { "gameKey": "quest/039/BanDwa105_03906#TEXT_BANDWA105_03906_DAILYDWARF03906_000_037", "hash": "0BC879A99BFA2F34", "target": "Agora, pra onde ele foi...? É melhor mandar alguém encontrar antes que atropele algum pobre coitado desprevenido. Vá dizer ao Regitt que as peças que você fez estão funcionando perfeitamente." },
     { "gameKey": "quest/039/BanDwa105_03906#TEXT_BANDWA105_03906_REGITT_000_040", "hash": "6CC088CB2E2465C5", "target": "Que bom que voltou! Pela graxa nas suas mãos, vejo que trabalhou duro. E, pelo sorriso no rosto, acho que os testes foram um sucesso e tanto!" },
-    { "gameKey": "quest/039/BanDwa105_03906#TEXT_BANDWA105_03906_REGITT_000_041", "hash": "6D7D3A6754EBDEEB", "target": "Pelo bem da Anvil, precisamos continuar desenvolvendo e testando peças cada vez mais complexas. Assim, um dia teremos uma frota de tanques silenciosos, que não façam barulho por serem bem construídos, e não porque quebraram!" },
+    { "gameKey": "quest/039/BanDwa105_03906#TEXT_BANDWA105_03906_REGITT_000_041", "hash": "6D7D3A6754EBDEEB", "target": "Pelo bem da Bigorna, precisamos continuar desenvolvendo e testando peças cada vez mais complexas. Assim, um dia teremos uma frota de tanques silenciosos, que não façam barulho por serem bem construídos, e não porque quebraram!" },
     { "gameKey": "quest/039/BanDwa105_03906#TEXT_BANDWA105_03906_REGITT_000_042", "hash": "7ACAC4E5F72FAF78", "target": "Claro que até as máquinas mais bem projetadas precisam de manutenção regular, mas construir direito desde o começo já é meio caminho andado. Sinto que ainda temos muitos testes pela frente!" }
   ]
 }

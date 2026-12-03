@@ -2,21 +2,21 @@
   "conversation": "quest/035/LucKzg015_03500",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_SEQ_00", "hash": "FF4B092ABBB2F2AA", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Quest Sync<edgecolortype(0)><colortype(0)><br>Os dois irmãos de Twine esperam que você fique nas Mount Biran Mines para ajudar." },
+    { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_SEQ_00", "hash": "FF4B092ABBB2F2AA", "target": "<colortype(508)><edgecolortype(509)>Sincronização de missão<edgecolortype(0)><colortype(0)><br>Os dois irmãos de Entrelaço esperam que você ainda possa dar uma mão nas Minas do Monte Biran." },
     { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_TODO_00", "hash": "6CB91B9F805FA773", "target": "Obter madeira descartada" },
     { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_TODO_01", "hash": "2A0DF168882CC52A", "target": "Entregar a madeira descartada ao minerador atarracado" },
-    { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_TODO_02", "hash": "7379DAC66B25A9AB", "target": "Relatar a Annine" },
+    { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_TODO_02", "hash": "7379DAC66B25A9AB", "target": "Dar parte a Annine" },
     { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_BROTHERB03500_000_000", "hash": "CB30C127152D67C3", "target": "Sem alguém de olho na nossa segurança, é melhor juntar as coisas e ir para casa!" },
-    { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_BROTHERA03500_000_010", "hash": "13CEB969B24CA8A5", "target": "Se quiser pegar mais um trabalho, sua ajuda será muito bem-vinda." },
-    { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_BROTHERA03500_000_011", "hash": "E770D6CA2A3F9772", "target": "Na verdade, não viemos buscar pedras e coisas assim, como seria de esperar numa mina, mas madeira. Queremos consertar nossa casa e vamos aproveitar o que conseguirmos." },
+    { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_BROTHERA03500_000_010", "hash": "13CEB969B24CA8A5", "target": "Se topar mais um serviço, a gente agradece a ajuda." },
+    { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_BROTHERA03500_000_011", "hash": "E770D6CA2A3F9772", "target": "Você deve achar que a gente veio buscar pedra e essas coisas de mina, mas estamos atrás de madeira. Queremos consertar nossa casa e vamos aproveitar tudo o que acharmos." },
     { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_BROTHERA03500_000_012", "hash": "35EA056F45C744A3", "target": "Aliás, em vez de ficar de guarda, talvez seja melhor você recolher madeira também. Vamos nos separar, mas sem perder os outros de vista nem ir longe demais." },
-    { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_BROTHERB03500_000_020", "hash": "56F72E6745CDB305", "target": "Agradecemos qualquer coisa que puder trazer!" },
+    { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_BROTHERB03500_000_020", "hash": "56F72E6745CDB305", "target": "Qualquer coisa que você trouxer já ajuda!" },
     { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_BROTHERA03500_000_030", "hash": "6702A31783B5948E", "target": "O que encontrou?" },
     { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_BROTHERA03500_000_031", "hash": "C4DDFD530E98CD17", "target": "Bem resistente, sem nada podre. Deve bastar por enquanto." },
-    { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_BROTHERA03500_000_032", "hash": "613A90591372C558", "target": "Nós dois vamos levar isto para Twine. Pelo jeito, Annine ia pagar você por nos resgatar, então vou dizer para acrescentar o pagamento pela ajuda com a madeira." },
+    { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_BROTHERA03500_000_032", "hash": "613A90591372C558", "target": "Nós dois levamos a madeira pra Entrelaço. Pelo jeito, Annine ia pagar pelo resgate. Vou pedir que inclua uma parte pela ajuda com a madeira." },
     { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_ANNINE_000_040", "hash": "30BF8A487DBE2875", "target": "Aí está você! Os rapazes me contaram o que fez por eles." },
-    { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_ANNINE_000_041", "hash": "DEB64E798362C2ED", "target": "Talvez ache que eles são idiotas por ir às Mount Biran Mines buscar logo madeira. Quer dizer, eles são idiotas mesmo, não me entenda mal, mas a ideia até faz sentido." },
-    { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_ANNINE_000_042", "hash": "E1F6CC37E24BCDC3", "target": "Veja, o fechamento da Oficina de Pedra Daedalus nos obrigou a depender de mercadorias de outras terras, e os preços vão de caros a absurdos." },
-    { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_ANNINE_000_043", "hash": "1AB6F5C9CF235A31", "target": "Por isso tentamos nos virar com o que temos. Que, como pode ver, é bem pouco. Mas, por mais difícil que seja, ainda temos uns aos outros. Nem sei como agradecer por trazer meus irmãos sãos e salvos para casa." }
+    { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_ANNINE_000_041", "hash": "DEB64E798362C2ED", "target": "Você deve achar que são dois idiotas por ir atrás de madeira logo nas Minas do Monte Biran. E são idiotas, isso eu não discuto. Mas a ideia deles até faz sentido." },
+    { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_ANNINE_000_042", "hash": "E1F6CC37E24BCDC3", "target": "Quando a Oficina de Pedra Daedalus fechou, passamos a depender de mercadoria de fora. E o que não é caro custa os olhos da cara." },
+    { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_ANNINE_000_043", "hash": "1AB6F5C9CF235A31", "target": "Por isso a gente se vira com o que tem. Como pode ver, é bem pouco. Mas, por pior que fique, a gente ainda tem um ao outro. Nem sei como agradecer por trazer meus irmãos de volta sãos e salvos." }
   ]
 }

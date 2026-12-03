@@ -2,7 +2,7 @@
   "conversation": "quest/045/BanArk118_04568",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/045/BanArk118_04568#TEXT_BANARK118_04568_SEQ_00", "hash": "6E803367FE055D8C", "target": "Maru está procurando um fugitivo faminto.<br><br>※A dificuldade desta missão foi sincronizada com seu nível atual. Além disso, só é possível avançar com a mesma classe ou job usada ao aceitar a missão." },
+    { "gameKey": "quest/045/BanArk118_04568#TEXT_BANARK118_04568_SEQ_00", "hash": "6E803367FE055D8C", "target": "Maru está procurando um fugitivo faminto.<br><br>※A dificuldade desta missão foi sincronizada com seu nível atual. Além disso, só é possível avançar com a mesma classe ou profissão usada ao aceitar a missão." },
     { "gameKey": "quest/045/BanArk118_04568#TEXT_BANARK118_04568_TODO_00", "hash": "5571A3394C9BDB06", "target": "Escolher uma comida para hipopótamos" },
     { "gameKey": "quest/045/BanArk118_04568#TEXT_BANARK118_04568_TODO_01", "hash": "6BEE379042CB1474", "target": "Alimentar o hipopótamo faminto" },
     { "gameKey": "quest/045/BanArk118_04568#TEXT_BANARK118_04568_TODO_02", "hash": "797BC8512E80A76D", "target": "Relatar a situação a Maru" },
@@ -16,7 +16,7 @@
     { "gameKey": "quest/045/BanArk118_04568#TEXT_BANARK118_04568_HIPPO04568_000_008", "hash": "9A0CB51F30E60DD5", "target": "Pó, pó-pó... Póóó!!!" },
     { "gameKey": "quest/045/BanArk118_04568#TEXT_BANARK118_04568_SYSTEM_000_009", "hash": "7CD4CD5E53F815F3", "target": "O hipopótamo devora os vegetais com enorme entusiasmo e sai saltitando na direção de Svarna." },
     { "gameKey": "quest/045/BanArk118_04568#TEXT_BANARK118_04568_HIPPO04568_000_010", "hash": "2370DE337812B65F", "target": "Póóó? Pó pó, pó pó pó! Pó..." },
-    { "gameKey": "quest/045/BanArk118_04568#TEXT_BANARK118_04568_SYSTEM_000_011", "hash": "F04FE1E17453F2E8", "target": "O hipopótamo mastiga a fórmula de Ghasa com uma expressão complicada de gratidão magoada e depois caminha fielmente na direção de Svarna." },
+    { "gameKey": "quest/045/BanArk118_04568#TEXT_BANARK118_04568_SYSTEM_000_011", "hash": "F04FE1E17453F2E8", "target": "O hipopótamo mastiga a fórmula de Ghasa com uma expressão entre a gratidão e o ressentimento, e depois volta mansinho para Svarna." },
     { "gameKey": "quest/045/BanArk118_04568#TEXT_BANARK118_04568_SYSTEM_000_012", "hash": "81C2ED4AA8ECF002", "target": "Volte a Maru para descobrir se houve reconciliação." },
     { "gameKey": "quest/045/BanArk118_04568#TEXT_BANARK118_04568_MARU_000_013", "hash": "7A99631E9132AB09", "target": "Você voltou! Bem atrás do nosso fugitivo. Sabia que ele ia entender se você explicasse." },
     { "gameKey": "quest/045/BanArk118_04568#TEXT_BANARK118_04568_MARU_000_014", "hash": "9B779489792E9843", "target": "Ah, escolheu a mistura de feno? Dá pra sentir o cheiro nas suas mãos..." },

@@ -2,10 +2,10 @@
   "conversation": "quest/042/AktKzf019_04274",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/042/AktKzf019_04274#TEXT_AKTKZF019_04274_SEQ_00", "hash": "EE8FF798C3115549", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Quest Sync<edgecolortype(0)><colortype(0)><br>Vishrahd olha para você com impaciência." },
+    { "gameKey": "quest/042/AktKzf019_04274#TEXT_AKTKZF019_04274_SEQ_00", "hash": "EE8FF798C3115549", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Sincronização de missão<edgecolortype(0)><colortype(0)><br>Vishrahd olha para você com impaciência." },
     { "gameKey": "quest/042/AktKzf019_04274#TEXT_AKTKZF019_04274_TODO_00", "hash": "925590608A0CF6E8", "target": "Alimentar os hamsas adequadamente" },
     { "gameKey": "quest/042/AktKzf019_04274#TEXT_AKTKZF019_04274_TODO_01", "hash": "88D9BF27861E8916", "target": "Falar com Vishrahd" },
-    { "gameKey": "quest/042/AktKzf019_04274#TEXT_AKTKZF019_04274_VISHRAHD_000_001", "hash": "246F753995A156D5", "target": "Você deve ser a pessoa que veio cobrir o trato dos hamsas. Pois está atrasada! A hora de alimentar as aves era badaladas atrás! E um hamsa com fome é um hamsa barulhento, como você pode ouvir." },
+    { "gameKey": "quest/042/AktKzf019_04274#TEXT_AKTKZF019_04274_VISHRAHD_000_001", "hash": "246F753995A156D5", "target": "Você deve ser a pessoa que veio cobrir o trato dos hamsas. Pois está atrasada! Já faz várias badaladas que as aves deviam ter comido! E um hamsa com fome é um hamsa barulhento, como você pode ouvir." },
     { "gameKey": "quest/042/AktKzf019_04274#TEXT_AKTKZF019_04274_VISHRAHD_000_002", "hash": "69CBB4B041F84419", "target": "Por que está aí sem fazer nada? Vai deixar essas pobres criaturas morrerem de fome? Ao trabalho! Vamos, vamos!" },
     { "gameKey": "quest/042/AktKzf019_04274#TEXT_AKTKZF019_04274_VISHRAHD_000_003", "hash": "25ECE9300F18AF51", "target": "Aqui está: um saco grande de ração e um pequeno. Hamsas de tamanhos diferentes têm dietas diferentes, sabe? E ainda são exigentes para comer." },
     { "gameKey": "quest/042/AktKzf019_04274#TEXT_AKTKZF019_04274_VISHRAHD_000_004", "hash": "ADE109A56A8382BC", "target": "Os menores só precisam de uma mistura simples de verduras e grãos. Mas os grandões também precisam de uma porção de pupas de bicho-da-seda para ter mais proteína. A comida está ao lado daquela caixa de madeira ali. Agora, ao trabalho!" },

@@ -2,7 +2,7 @@
   "conversation": "quest/053/BanYok114_05349",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/053/BanYok114_05349#TEXT_BANYOK114_05349_SEQ_00", "hash": "78B86CC61BB14F80", "target": "Vuyargur quer que os trabalhadores façam o intervalo programado. <br><br>※A dificuldade desta missão foi sincronizada com seu nível atual. Além disso, só é possível avançar com a classe ou job com que você aceitou esta missão." },
+    { "gameKey": "quest/053/BanYok114_05349#TEXT_BANYOK114_05349_SEQ_00", "hash": "78B86CC61BB14F80", "target": "Vuyargur quer que os trabalhadores façam o intervalo programado. <br><br>※A dificuldade desta missão foi sincronizada com seu nível atual. Além disso, só é possível avançar com a classe ou profissão com que você aceitou esta missão." },
     { "gameKey": "quest/053/BanYok114_05349#TEXT_BANYOK114_05349_TODO_00", "hash": "EB7EA234334DF737", "target": "No modo de conversa <colortype(500)><edgecolortype(501)>Falar<edgecolortype(0)><colortype(0)>, digitar “O chairo está pronto” para incentivar os Yok Huy nas Sombras do Luto a fazer uma pausa" },
     { "gameKey": "quest/053/BanYok114_05349#TEXT_BANYOK114_05349_TODO_01", "hash": "6905ED4681330AF8", "target": "Falar com Vuyargur" },
     { "gameKey": "quest/053/BanYok114_05349#TEXT_BANYOK114_05349_VUYARGUR_000_000", "hash": "E9D4428BD0107100", "target": "Atrasados de novo... \\<suspiro> Ah, <split(<string(gstr1)>, ,1)>. Alguns trabalhadores que coletam materiais nas Sombras do Luto ainda não voltaram para o intervalo. Expliquei a importância do descanso regular para a produtividade, e mesmo assim!" },

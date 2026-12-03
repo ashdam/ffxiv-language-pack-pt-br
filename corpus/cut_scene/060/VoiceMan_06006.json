@@ -110,7 +110,7 @@
     { "gameKey": "cut_scene/060/VoiceMan_06006#TEXT_VOICEMAN_06006_000990_ALPHINAUD", "hash": "2E24ED76D47A8E53", "target": "Não, não sou. E me orgulho disso." },
     { "gameKey": "cut_scene/060/VoiceMan_06006#TEXT_VOICEMAN_06006_001000_ESTINIEN", "hash": "29A04147BA75DEDA", "target": "", "intentionalEmpty": true },
     { "gameKey": "cut_scene/060/VoiceMan_06006#TEXT_VOICEMAN_06006_001010_ESTINIEN", "hash": "176EEBFC0BBF4756", "target": "Eu sei, e não vou decepcionar vocês. Juntos, mostraremos ao inimigo a força da vontade mortal." },
-    { "gameKey": "cut_scene/060/VoiceMan_06006#TEXT_VOICEMAN_06006_001020_SYSTEM_NONE_VOICE", "hash": "B6552D00616EE168", "target": "Naquela noite, no Royal Menagerie, em Ala Mhigo..." },
+    { "gameKey": "cut_scene/060/VoiceMan_06006#TEXT_VOICEMAN_06006_001020_SYSTEM_NONE_VOICE", "hash": "B6552D00616EE168", "target": "Naquela noite, no Jardim Zoológico Real, em Ala Mhigo..." },
     { "gameKey": "cut_scene/060/VoiceMan_06006#TEXT_VOICEMAN_06006_001030_ZENOS", "hash": "06F3E9089B7B422B", "target": "(-Zenos viator Galvus-)“Você nunca terá o que deseja... nem mesmo a batalha pela qual tanto anseia...”" },
     { "gameKey": "cut_scene/060/VoiceMan_06006#TEXT_VOICEMAN_06006_001040_ZENOS", "hash": "EB8ABFA5872D3D51", "target": "(-Zenos viator Galvus-)Naquele momento transcendente, o que eu buscava em você?" },
     { "gameKey": "cut_scene/060/VoiceMan_06006#TEXT_VOICEMAN_06006_001050_ZENOS", "hash": "0AB672ECCEF2169B", "target": "(-Zenos viator Galvus-)E o que você buscava em mim?" },
@@ -622,7 +622,7 @@
     { "gameKey": "cut_scene/060/VoiceMan_06006#TEXT_VOICEMAN_06006_005950_ALPHINAUD", "hash": "1641FEBE88BC4709", "target": "(-Alphinaud e Alisaie-)Nós nos erguemos, caímos e nos erguemos de novo!" },
     { "gameKey": "cut_scene/060/VoiceMan_06006#TEXT_VOICEMAN_06006_005960_ALISAIE", "hash": "BBC87BDF4E14D586", "target": "Nós nos erguemos, caímos e nos erguemos de novo!" },
     { "gameKey": "cut_scene/060/VoiceMan_06006#TEXT_VOICEMAN_06006_005970_ALISAIE", "hash": "A46A96C9B915EC34", "target": "Não se preocupe conosco. Você precisa dar o próximo passo, e todos os outros depois dele." },
-    { "gameKey": "cut_scene/060/VoiceMan_06006#TEXT_VOICEMAN_06006_005975_SYSTEM_NONE_VOICE", "hash": "8C9183611E961381", "target": "Antes, em Old Sharlayan..." },
+    { "gameKey": "cut_scene/060/VoiceMan_06006#TEXT_VOICEMAN_06006_005975_SYSTEM_NONE_VOICE", "hash": "8C9183611E961381", "target": "Antes, na Velha Sharlayan..." },
     { "gameKey": "cut_scene/060/VoiceMan_06006#TEXT_VOICEMAN_06006_005980_TATARU", "hash": "5DBB4829A1A067F7", "target": "Por favor... Por favor... Ah, por favor, que todos estejam a salvo..." },
     { "gameKey": "cut_scene/060/VoiceMan_06006#TEXT_VOICEMAN_06006_005990_KRILE", "hash": "84B66C0BFC06D747", "target": "", "intentionalEmpty": true },
     { "gameKey": "cut_scene/060/VoiceMan_06006#TEXT_VOICEMAN_06006_006000_TATARU", "hash": "CDEE8CCDF2991EF7", "target": "Krile? Você está bem?" },
@@ -963,7 +963,7 @@
     { "gameKey": "cut_scene/060/VoiceMan_06006#TEXT_VOICEMAN_06006_009180_ALISAIE", "hash": "48DF3B48C211A35F", "target": "Mas devemos falar com o Lorde Aymeric primeiro. Se ele recebeu notícias de acontecimentos recentes, precisamos saber." },
     { "gameKey": "cut_scene/060/VoiceMan_06006#TEXT_VOICEMAN_06006_009190_ALPHINAUD", "hash": "53815975E4F450B4", "target": "Seria prudente comprar ao menos roupas mais quentes. Talvez possamos aproveitar para comprar lembranças para Jullus e os outros." },
     { "gameKey": "cut_scene/060/VoiceMan_06006#TEXT_VOICEMAN_06006_009200_ALISAIE", "hash": "CD9F0B136D53733A", "target": "Para onde todos vocês vão agora?" },
-    { "gameKey": "cut_scene/060/VoiceMan_06006#TEXT_VOICEMAN_06006_009210_YSHTOLA", "hash": "FA320186DB7EF340", "target": "Dravania. Há um livro que quero pegar emprestado na Great Gubal Library." },
+    { "gameKey": "cut_scene/060/VoiceMan_06006#TEXT_VOICEMAN_06006_009210_YSHTOLA", "hash": "FA320186DB7EF340", "target": "Dravania. Há um livro que quero pegar emprestado na Grande Biblioteca de Gubal." },
     { "gameKey": "cut_scene/060/VoiceMan_06006#TEXT_VOICEMAN_06006_009220_YSHTOLA", "hash": "CD69DADFFF8C1008", "target": "E consigo pensar em ao menos uma pessoa que ficará muito descontente se eu partir sem visitar." },
     { "gameKey": "cut_scene/060/VoiceMan_06006#TEXT_VOICEMAN_06006_009230_THANCRED", "hash": "EC6834A8CF5DF7D0", "target": "Não temos um destino específico em mente, mas pretendemos passar por Sharlayan antes de partir." },
     { "gameKey": "cut_scene/060/VoiceMan_06006#TEXT_VOICEMAN_06006_009240_URIANGER", "hash": "5E984319AF855341", "target": "Pensamos em perguntar pelos Loporrit. Tenho curiosidade de saber como aqueles que ficaram estão se adaptando às novas circunstâncias." },
@@ -982,7 +982,7 @@
     { "gameKey": "cut_scene/060/VoiceMan_06006#TEXT_VOICEMAN_06006_009370_ELIDIBUS", "hash": "E2F1BE7550E69DD6", "target": "(-???-)Sim... Mergulhada em trevas profundas como uma noite sem estrelas, a fera tem fome." },
     { "gameKey": "cut_scene/060/VoiceMan_06006#TEXT_VOICEMAN_06006_009380_ELIDIBUS", "hash": "F62649EEAC991D52", "target": "(-???-)Infelizmente, não ouso investigar a fundo antes da chegada de minha estrela-guia, como ele predisse." },
     { "gameKey": "cut_scene/060/VoiceMan_06006#TEXT_VOICEMAN_06006_009390_ELIDIBUS", "hash": "BEF364717CC159DE", "target": "(-???-)Infelizmente, não ouso investigar a fundo antes da chegada de minha estrela-guia, como ela predisse." },
-    { "gameKey": "cut_scene/060/VoiceMan_06006#TEXT_VOICEMAN_06006_009400_ELIDIBUS", "hash": "BAD8B4F1A5EE91E5", "target": "(-???-)Desceremos às profundezas, você e eu, para enfrentar a terrível fera Pandæmonium." },
+    { "gameKey": "cut_scene/060/VoiceMan_06006#TEXT_VOICEMAN_06006_009400_ELIDIBUS", "hash": "BAD8B4F1A5EE91E5", "target": "(-???-)Desceremos às profundezas, você e eu, para enfrentar a terrível fera Pandemônio." },
     { "gameKey": "cut_scene/060/VoiceMan_06006#TEXT_VOICEMAN_06006_009410_ELIDIBUS", "hash": "75186917A3327565", "target": "(-???-)Ah, as maravilhas que veremos. As maravilhas que veremos." }
   ]
 }

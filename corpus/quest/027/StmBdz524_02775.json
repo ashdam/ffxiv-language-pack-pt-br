@@ -2,20 +2,20 @@
   "conversation": "quest/027/StmBdz524_02775",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_SEQ_00", "hash": "850E7B6B2663A58C", "target": "Ogodei tem um favor a pedir a você." },
-    { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_TODO_00", "hash": "91E98DEF89C3441E", "target": "Obter peles de mamute dos mammoths" },
+    { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_SEQ_00", "hash": "850E7B6B2663A58C", "target": "Ogodei quer pedir um favor." },
+    { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_TODO_00", "hash": "91E98DEF89C3441E", "target": "Obter peles de mamute" },
     { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_TODO_01", "hash": "84693B2419106B10", "target": "Obter folhas secas" },
     { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_TODO_02", "hash": "1639883CEBADD64D", "target": "Entregar as peles de mamute e as folhas secas a Ogodei" },
-    { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_OGODEI_000_000", "hash": "DA1EDBECDD9D8AEA", "target": "<if(gnum4,Senhora,Senhor)>, você tem um momento? Se tiver, pode me dar uma mão?" },
-    { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_OGODEI_000_001", "hash": "53242BE5350A02EA", "target": "Um novo bebê está prestes a se juntar à nossa família, e eu gostaria de fazer uma manta para mantê-lo aquecido. Mas não posso ir muito longe daqui, pois preciso cuidar da mãe dele." },
+    { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_OGODEI_000_000", "hash": "DA1EDBECDD9D8AEA", "target": "<if(gnum4,Senhora,Senhor)>, tem um momento pra me dar uma mão?" },
+    { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_OGODEI_000_001", "hash": "53242BE5350A02EA", "target": "Vai nascer um bebê na nossa família, e eu queria fazer uma manta para mantê-lo aquecido. Mas preciso cuidar da mãe dele e não posso ir longe daqui." },
     { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_OGODEI_000_002", "hash": "2F274648F4D47A43", "target": "Posso pedir que consiga os materiais para eu fazer essa manta? Há uma manada de mamutes a nordeste daqui. Por favor, cace três e me traga as peles deles." },
-    { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_OGODEI_000_003", "hash": "D80507F4AEFB71F2", "target": "Também preciso que recolha algumas folhas secas. Vou usá-las para fazer uma mistura para curtir as peles. Você as encontrará ao norte, na base dos arbustos que crescem por lá." },
-    { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_OGODEI_000_004", "hash": "21FEAA513C78F74E", "target": "Assim que conseguir tudo, volte depressa, por favor. Tenho certeza de que o bebê vai nascer em breve, e espero recebê-lo neste mundo com uma manta." },
+    { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_OGODEI_000_003", "hash": "D80507F4AEFB71F2", "target": "Também preciso de folhas secas pra preparar a mistura de curtir as peles. Você vai achar algumas ao norte, ao pé dos arbustos." },
+    { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_OGODEI_000_004", "hash": "21FEAA513C78F74E", "target": "Volte depressa assim que conseguir tudo, por favor. O bebê deve estar quase nascendo, e quero que a manta esteja pronta quando ele chegar." },
     { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_OGODEI_000_005", "hash": "3D76EA1D71BD19CF", "target": "Preciso que me traga três peles de mamute e algumas folhas secas para curti-las." },
     { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_OGODEI_000_010", "hash": "2181BC0CC6DBB069", "target": "Você está com tudo de que preciso?" },
-    { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_OGODEI_000_011", "hash": "00A8C4B1F943A104", "target": "Maravilha! Com isto, farei uma manta para proteger o bebê do vento cortante e das noites geladas." },
-    { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_OGODEI_000_012", "hash": "B81530A34AAA984B", "target": "Várias vezes por ano, ondas de frio atravessam a Estepe e levam a vida dos nossos pequenos. \\<suspiro> A perda de um cordeiro recém-nascido é sempre uma tragédia." },
-    { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_OGODEI_000_013", "hash": "AF97F5B9171D5FB4", "target": "Hm? Ah, sim. Quando digo “bebê”, não estou falando de um filho meu, é claro. Hahaha! Me desculpe. Talvez eu devesse ter mencionado esse pequeno detalhe antes." },
-    { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_OGODEI_000_014", "hash": "B6769972FD3F0346", "target": "Mas isso não diminui a nobreza do que você fez. Graças a você, esse cordeiro certamente terá uma vida longa e maravilhosa." }
+    { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_OGODEI_000_011", "hash": "00A8C4B1F943A104", "target": "Ótimo! Com isso, posso fazer uma manta para proteger o bebê do vento cortante e do frio da noite." },
+    { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_OGODEI_000_012", "hash": "B81530A34AAA984B", "target": "Várias vezes por ano, ondas de frio castigam a Estepe e tiram a vida dos nossos pequenos. \\<suspiro> Perder um cordeiro recém-nascido é sempre uma tragédia." },
+    { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_OGODEI_000_013", "hash": "AF97F5B9171D5FB4", "target": "Hm? Ah, sim! Quando eu disse “bebê”, estava falando de um cordeiro. Hahaha! Desculpe. Devia ter mencionado esse detalhe antes." },
+    { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_OGODEI_000_014", "hash": "B6769972FD3F0346", "target": "De todo modo, você me ajudou muito. Graças a você, esse cordeiro vai ter uma vida longa e feliz." }
   ]
 }

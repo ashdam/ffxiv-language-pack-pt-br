@@ -2,8 +2,8 @@
   "conversation": "quest/053/BanYok104_05339",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/053/BanYok104_05339#TEXT_BANYOK104_05339_SEQ_00", "hash": "AA62BE23F735C462", "target": "Vuyargur deseja que haja luz.<br><br>※A dificuldade desta missão foi ajustada ao seu nível atual. Além disso, só é possível avançar com a classe ou o job usado para aceitar esta missão." },
-    { "gameKey": "quest/053/BanYok104_05339#TEXT_BANYOK104_05339_TODO_00", "hash": "3DBC0FAC3FA8A096", "target": "Falar com o montanhista Yok Huy em Solace" },
+    { "gameKey": "quest/053/BanYok104_05339#TEXT_BANYOK104_05339_SEQ_00", "hash": "AA62BE23F735C462", "target": "Vuyargur deseja que haja luz.<br><br>※A dificuldade desta missão foi ajustada ao seu nível atual. Além disso, só é possível avançar com a classe ou a profissão com que aceitou esta missão." },
+    { "gameKey": "quest/053/BanYok104_05339#TEXT_BANYOK104_05339_TODO_00", "hash": "3DBC0FAC3FA8A096", "target": "Falar com o montanhista Yok Huy em Consolo" },
     { "gameKey": "quest/053/BanYok104_05339#TEXT_BANYOK104_05339_TODO_01", "hash": "C5FF7811B2991264", "target": "Entregar a pedra luminescente para restauração a Vuyargur" },
     { "gameKey": "quest/053/BanYok104_05339#TEXT_BANYOK104_05339_VUYARGUR_000_001", "hash": "07A8E08A0FC8B7AD", "target": "Nós, Yok Huy, usamos pedra luminescente para iluminar nossas casas e queremos usá-la também no altar." },
     { "gameKey": "quest/053/BanYok104_05339#TEXT_BANYOK104_05339_VUYARGUR_000_002", "hash": "185A009920C285C9", "target": "Mas, como a pedra fica nas profundezas da terra junto a matéria fossilizada, precisamos de montanhistas experientes para localizá-la e extraí-la." },

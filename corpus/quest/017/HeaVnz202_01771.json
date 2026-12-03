@@ -2,9 +2,9 @@
   "conversation": "quest/017/HeaVnz202_01771",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/017/HeaVnz202_01771#TEXT_HEAVNZ202_01771_SEQ_00", "hash": "7597A729FAFA38C7", "target": "Marcechamp procura alguém de passos confiáveis." },
+    { "gameKey": "quest/017/HeaVnz202_01771#TEXT_HEAVNZ202_01771_SEQ_00", "hash": "7597A729FAFA38C7", "target": "Marcechamp procura alguém de confiança para levar recados." },
     { "gameKey": "quest/017/HeaVnz202_01771#TEXT_HEAVNZ202_01771_SEQ_01", "hash": "0BF5669C9952644C", "target": "Marcechamp não recebe notícias de seus três acampamentos de chocobos há algum tempo e quer saber como anda a caça. Visite o líder de cada acampamento e volte a Marcechamp com seus relatos." },
-    { "gameKey": "quest/017/HeaVnz202_01771#TEXT_HEAVNZ202_01771_SEQ_02", "hash": "24B9B61356A85BC6", "target": "Cada acampamento enfrenta seus próprios problemas, alguns mais urgentes que outros. Volte a Tailfeather e informe Marcechamp." },
+    { "gameKey": "quest/017/HeaVnz202_01771#TEXT_HEAVNZ202_01771_SEQ_02", "hash": "24B9B61356A85BC6", "target": "Cada acampamento enfrenta seus próprios problemas, alguns mais urgentes que outros. Volte à Pena da Cauda e informe Marcechamp." },
     { "gameKey": "quest/017/HeaVnz202_01771#TEXT_HEAVNZ202_01771_SEQ_03", "hash": "38C6021B30449838", "target": "Você transmite as palavras de cada líder de acampamento a Marcechamp, que se irrita com o hábito deles de não enviar relatórios. Marcechamp pede que você ajude a resolver os problemas de cada acampamento." },
     { "gameKey": "quest/017/HeaVnz202_01771#TEXT_HEAVNZ202_01771_TODO_00", "hash": "AC258A6950D9A113", "target": "Falar com os caçadores" },
     { "gameKey": "quest/017/HeaVnz202_01771#TEXT_HEAVNZ202_01771_TODO_01", "hash": "575D312237E6C2BC", "target": "Relatar a Marcechamp" },

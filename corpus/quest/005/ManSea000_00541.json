@@ -13,7 +13,7 @@
     { "gameKey": "quest/005/ManSea000_00541#TEXT_MANSEA000_00541_BRENNAN_000_9", "hash": "1432F43FA7B96E5B", "target": "(-Passageiro grisalho-)É que aqueles jovens não são muito de conversa." },
     { "gameKey": "quest/005/ManSea000_00541#TEXT_MANSEA000_00541_BRENNAN_000_10", "hash": "AE1FC9D8C377C9EC", "target": "Bom, meu nome é Brennan, sou mascate." },
     { "gameKey": "quest/005/ManSea000_00541#TEXT_MANSEA000_00541_BRENNAN_000_11", "hash": "F3EA9BCA68575EEB", "target": "Ah, sinta essa brisa salgada do mar!" },
-    { "gameKey": "quest/005/ManSea000_00541#TEXT_MANSEA000_00541_BRENNAN_000_12", "hash": "5E1F5D83E53C010A", "target": "Então, <if(gnum4,moça,rapaz)>, pelas roupas diferentes, diria que está começando a se aventurar. Cheguei perto?" },
+    { "gameKey": "quest/005/ManSea000_00541#TEXT_MANSEA000_00541_BRENNAN_000_12", "hash": "5E1F5D83E53C010A", "target": "Então, <if(gnum4,moça,rapaz)>, pela roupa, diria que está começando a se aventurar. Acertei?" },
     { "gameKey": "quest/005/ManSea000_00541#TEXT_MANSEA000_00541_BRENNAN_000_13", "hash": "91FC1ED935B7D41A", "target": "Eu sabia! Ir aonde o vento levar, buscar fortuna e glória, <italic(1)>isso<italic(0)> é que é vida!" },
     { "gameKey": "quest/005/ManSea000_00541#TEXT_MANSEA000_00541_BRENNAN_000_14", "hash": "6EBCC0BD621EA45A", "target": "Desde que consiga evitar morrer, claro. Não é segredo que se aventurar é arriscado, ainda mais nestes tempos." },
     { "gameKey": "quest/005/ManSea000_00541#TEXT_MANSEA000_00541_BRENNAN_000_15", "hash": "BB30FB07E625E8EE", "target": "O que fez você escolher essa vida?" },
@@ -33,7 +33,7 @@
     { "gameKey": "quest/005/ManSea000_00541#TEXT_MANSEA000_00541_BRENNAN_000_25", "hash": "F0B2752B0C585A5F", "target": "Depois de aprender a se virar numa luta, procure a guilda de artesanato ou coleta que mais lhe interessar." },
     { "gameKey": "quest/005/ManSea000_00541#TEXT_MANSEA000_00541_BRENNAN_000_26", "hash": "4CCDF5B78E313BEA", "target": "Limsa Lominsa é famosa por seus ferreiros e armeiros, sem falar nos pescadores. E nos cozinheiros também, claro." },
     { "gameKey": "quest/005/ManSea000_00541#TEXT_MANSEA000_00541_BRENNAN_000_27", "hash": "2A5C1C8008E20821", "target": "Afinal, se aventurar não é só matar criaturas. Um passatempo tranquilo também pode render uma fortuna!" },
-    { "gameKey": "quest/005/ManSea000_00541#TEXT_MANSEA000_00541_BRENNAN_000_28", "hash": "3434AE881E2226A4", "target": "Bom, se não quer contar, não vou me meter. O velho Brennan pode ser tagarela, mas não é intrometido, não senhor." },
+    { "gameKey": "quest/005/ManSea000_00541#TEXT_MANSEA000_00541_BRENNAN_000_28", "hash": "3434AE881E2226A4", "target": "Bom, se não quer contar, não vou me meter. O velho Brennan pode ser tagarela, mas não é de se intrometer, não." },
     { "gameKey": "quest/005/ManSea000_00541#TEXT_MANSEA000_00541_BRENNAN_000_29", "hash": "DCC377E0C71F3F78", "target": "Todo mundo tem um segredo ou três, não é? Eu? <italic(1)>Dezenas<italic(0)>." },
     { "gameKey": "quest/005/ManSea000_00541#TEXT_MANSEA000_00541_BRENNAN_000_30", "hash": "28E0D02B103D1E51", "target": "E prefiro que continuem em segredo. Por isso não meto o nariz onde não me chamam." },
     { "gameKey": "quest/005/ManSea000_00541#TEXT_MANSEA000_00541_BRENNAN_000_31", "hash": "7CCCEB98CEB81068", "target": "Mas lembre-se: tem coisas mais importantes que fortuna e glória. Como <italic(1)>respirar<italic(0)>. Morrer não dá lucro, isso é fato." },
@@ -42,7 +42,7 @@
     { "gameKey": "quest/005/ManSea000_00541#TEXT_MANSEA000_00541_BRENNAN_000_34", "hash": "15DF259D5AABB0A6", "target": "Piratas? Maldição..." },
     { "gameKey": "quest/005/ManSea000_00541#TEXT_MANSEA000_00541_SHIPMAN_000_35", "hash": "3018004F1932A148", "target": "Perderam o juízo!? Vão para baixo do convés!" },
     { "gameKey": "quest/005/ManSea000_00541#TEXT_MANSEA000_00541_BRENNAN_000_36", "hash": "A77CFEEF30375C1F", "target": "Aonde esse mundo vai parar...? Piratas atirando num navio com bandeira lominsana! Ou esses desgraçados têm coragem de sobra ou não têm nada na cabeça." },
-    { "gameKey": "quest/005/ManSea000_00541#TEXT_MANSEA000_00541_SHIPMAN_000_37", "hash": "92369FC301DB3AB5", "target": "Podem ficar tranquilos, amigos! Saímos do alcance dos canhões, e nenhuma barca de bucaneiro alcança esta bela ligeirinha com o vento a favor." },
+    { "gameKey": "quest/005/ManSea000_00541#TEXT_MANSEA000_00541_SHIPMAN_000_37", "hash": "92369FC301DB3AB5", "target": "Podem ficar tranquilos, amigos! Saímos do alcance dos canhões, e nenhum navio pirata alcança esta belezinha com o vento a favor." },
     { "gameKey": "quest/005/ManSea000_00541#TEXT_MANSEA000_00541_BRENNAN_000_37", "hash": "A3CF5E287E0A4A52", "target": "Essa foi perto demais... Ainda bem que você manteve a cabeça no lugar, senão eu ia perder a minha." },
     { "gameKey": "quest/005/ManSea000_00541#TEXT_MANSEA000_00541_BRENNAN_000_38", "hash": "0CE358EBECA37D00", "target": "Se aqueles piratas desistiram de nos perseguir, devemos estar perto do porto. Vamos subir ao convés e dar uma olhada?" },
     { "gameKey": "quest/005/ManSea000_00541#TEXT_MANSEA000_00541_BRENNAN_000_39", "hash": "CBA04114DDBA4B43", "target": "Aliás, é a primeira vez que vai a Limsa Lominsa?" },
@@ -53,7 +53,7 @@
     { "gameKey": "quest/005/ManSea000_00541#TEXT_MANSEA000_00541_BRENNAN_000_41", "hash": "7F329537F3FA47B3", "target": "Imaginei que não! Ah, mas aposto que algumas coisas mudaram desde sua última visita. Deixe este viajante experiente lhe contar como estão as coisas. Aham!" },
     { "gameKey": "quest/005/ManSea000_00541#TEXT_MANSEA000_00541_BRENNAN_000_42", "hash": "2BFAA44A1F20EE4B", "target": "Limsa Lominsa se orgulha de ser a maior potência naval de Eorzea." },
     { "gameKey": "quest/005/ManSea000_00541#TEXT_MANSEA000_00541_BRENNAN_000_43", "hash": "5ED50B8D13AF1BB0", "target": "Não faz muito tempo que os piratas mandavam por aqui. Mas, graças à influência civilizadora da atual Almirante, a cidade<-->estado quase passa por uma nação respeitável. Ninguém diria que ela já foi uma bucaneira que entornava rum! He he!" },
-    { "gameKey": "quest/005/ManSea000_00541#TEXT_MANSEA000_00541_BRENNAN_000_44", "hash": "FC5462955C298FE0", "target": "Claro que a maioria não muda tão depressa. Numa cidade cheia de rufiões que amam a liberdade, imagine com quantos descontentes e encrenqueiros ela precisa lidar. Como aqueles piratas que gostaram de nós agora há pouco." },
+    { "gameKey": "quest/005/ManSea000_00541#TEXT_MANSEA000_00541_BRENNAN_000_44", "hash": "FC5462955C298FE0", "target": "Claro que a maioria não muda tão depressa. Numa cidade cheia de rufiões que amam a liberdade, imagine com quantos descontentes e encrenqueiros ela precisa lidar. Como os piratas que resolveram pegar no nosso pé agora há pouco." },
     { "gameKey": "quest/005/ManSea000_00541#TEXT_MANSEA000_00541_BRENNAN_000_45", "hash": "D031882274CC94F5", "target": "E, como se não bastasse, ouvi dizer que os Sahagin estão atacando a costa na maior cara de pau. São os homens-fera do mar que os moradores chamam de “peixudos”, caso não saiba." },
     { "gameKey": "quest/005/ManSea000_00541#TEXT_MANSEA000_00541_BRENNAN_000_46", "hash": "61F15F19F111B82D", "target": "Ah, finalmente. Terra à vista!" },
     { "gameKey": "quest/005/ManSea000_00541#TEXT_MANSEA000_00541_BRENNAN_000_47", "hash": "2AE1BF4A34965536", "target": "Veja Limsa Lominsa, uma nação abençoada pela abundância do oceano e amada por Llymlaen, deusa da navegação." },
@@ -72,6 +72,6 @@
     { "gameKey": "quest/005/ManSea000_00541#TEXT_MANSEA000_00541_RYSSFLOH_000_60", "hash": "1BAB3358010F09A4", "target": "(-Soldado de infantaria dos Jaquetas Amarelas-)Ei! Você aí!" },
     { "gameKey": "quest/005/ManSea000_00541#TEXT_MANSEA000_00541_RYSSFLOH_000_61", "hash": "A5C7712906E1D106", "target": "(-Soldado de infantaria dos Jaquetas Amarelas-)É, estou falando com você. Este é meu distrito, e faço questão de conhecer toda a escória que vem parar nele." },
     { "gameKey": "quest/005/ManSea000_00541#TEXT_MANSEA000_00541_RYSSFLOH_000_62", "hash": "D4DE3630EA3BF80C", "target": "(-Soldado de infantaria dos Jaquetas Amarelas-)Ah, <if(gnum4,uma aventureira recém-desembarcada,um aventureiro recém-desembarcado)>? Pois bem..." },
-    { "gameKey": "quest/005/ManSea000_00541#TEXT_MANSEA000_00541_RYSSFLOH_000_63", "hash": "4763C5810AE3B33B", "target": "Deixe um dos melhores de Limsa Lominsa lhe mostrar o caminho certo. Ande logo, <if(gnum4,moça,rapaz)>, não tenho o dia todo!" }
+    { "gameKey": "quest/005/ManSea000_00541#TEXT_MANSEA000_00541_RYSSFLOH_000_63", "hash": "4763C5810AE3B33B", "target": "Vou lhe mostrar o caminho. A guarda de Limsa Lominsa está aqui pra isso. Ande logo, <if(gnum4,moça,rapaz)>, não tenho o dia todo!" }
   ]
 }

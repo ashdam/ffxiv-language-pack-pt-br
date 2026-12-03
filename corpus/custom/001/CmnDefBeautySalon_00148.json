@@ -18,7 +18,7 @@
     { "gameKey": "custom/001/CmnDefBeautySalon_00148#TEXT_CMNDEFBEAUTYSALON_00148_MENU_PAYMENT_B_Q", "hash": "E8D0438C8861EBC7", "target": "Como você quer pagar?" },
     { "gameKey": "custom/001/CmnDefBeautySalon_00148#TEXT_CMNDEFBEAUTYSALON_00148_MENU_PAYMENT_B_A_GIL", "hash": "5AF2BFE59BF9CDA1", "target": "Pagar 2.000 gil." },
     { "gameKey": "custom/001/CmnDefBeautySalon_00148#TEXT_CMNDEFBEAUTYSALON_00148_MENU_PAYMENT_B_A_TICKET", "hash": "70B2811131AFBA4E", "target": "Usar uma ficha." },
-    { "gameKey": "custom/001/CmnDefBeautySalon_00148#TEXT_CMNDEFBEAUTYSALON_00148_MENU_PAYMENT_C_Q", "hash": "FA4344A829B5CADB", "target": "Usar Jandelaine's token?" },
+    { "gameKey": "custom/001/CmnDefBeautySalon_00148#TEXT_CMNDEFBEAUTYSALON_00148_MENU_PAYMENT_C_Q", "hash": "FA4344A829B5CADB", "target": "Usar vale de Jandelaine?" },
     { "gameKey": "custom/001/CmnDefBeautySalon_00148#TEXT_CMNDEFBEAUTYSALON_00148_MENU_PAYMENT_C_YES", "hash": "B029178EBA8DE2E2", "target": "Sim." },
     { "gameKey": "custom/001/CmnDefBeautySalon_00148#TEXT_CMNDEFBEAUTYSALON_00148_MENU_PAYMENT_C_NO", "hash": "803B175C412167AB", "target": "Não." },
     { "gameKey": "custom/001/CmnDefBeautySalon_00148#TEXT_CMNDEFBEAUTYSALON_00148_JANDELAINE_000_010", "hash": "6177CFB5472476E8", "target": "Onde antes havia apenas a carcaça de <if(gnum4,uma mulher desgrenhada,um homem desgrenhado)>, agora resplandece... a beleza renascida." },

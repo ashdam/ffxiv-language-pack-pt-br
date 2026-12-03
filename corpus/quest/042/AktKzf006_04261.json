@@ -2,7 +2,7 @@
   "conversation": "quest/042/AktKzf006_04261",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/042/AktKzf006_04261#TEXT_AKTKZF006_04261_SEQ_00", "hash": "710DB96259A8B1D0", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Quest Sync<edgecolortype(0)><colortype(0)><br>Jubkhal segura dois recipientes de metal que parecem estar bem quentes." },
+    { "gameKey": "quest/042/AktKzf006_04261#TEXT_AKTKZF006_04261_SEQ_00", "hash": "710DB96259A8B1D0", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Sincronização de missão<edgecolortype(0)><colortype(0)><br>Jubkhal segura dois recipientes de metal que parecem estar bem quentes." },
     { "gameKey": "quest/042/AktKzf006_04261#TEXT_AKTKZF006_04261_TODO_00", "hash": "81D195D70212AFBF", "target": "Entregar os recipientes de metal aos vigias" },
     { "gameKey": "quest/042/AktKzf006_04261#TEXT_AKTKZF006_04261_TODO_01", "hash": "AC67D004D98F690E", "target": "Falar com Jubkhal" },
     { "gameKey": "quest/042/AktKzf006_04261#TEXT_AKTKZF006_04261_JUBKHAL_000_000", "hash": "96E6823800124B0C", "target": "Você é <if(gnum4,a viajante que resgatou,o viajante que resgatou)> a criança de Mehvan e Qerasaf, certo? Tem um momento para ajudar as almas corajosas que vigiam nosso vilarejo?" },

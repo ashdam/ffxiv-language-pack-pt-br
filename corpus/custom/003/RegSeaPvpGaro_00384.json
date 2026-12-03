@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "custom/003/RegSeaPvpGaro_00384#TEXT_REGSEAPVPGARO_00384_Q1_000_000", "hash": "C366406B61C8B5CA", "target": "O que você vai fazer?" },
-    { "gameKey": "custom/003/RegSeaPvpGaro_00384#TEXT_REGSEAPVPGARO_00384_A1_000_001", "hash": "04CD86950B95ED62", "target": "Trocar Wolf Marks. (Corpo a corpo) I" },
-    { "gameKey": "custom/003/RegSeaPvpGaro_00384#TEXT_REGSEAPVPGARO_00384_A1_000_002", "hash": "EFE7053240DE74B8", "target": "Trocar Wolf Marks. (Corpo a corpo) II" },
-    { "gameKey": "custom/003/RegSeaPvpGaro_00384#TEXT_REGSEAPVPGARO_00384_A1_100_002", "hash": "EFDEC7D9A3D2BA4E", "target": "Trocar Wolf Marks. (À distância)" },
+    { "gameKey": "custom/003/RegSeaPvpGaro_00384#TEXT_REGSEAPVPGARO_00384_A1_000_001", "hash": "04CD86950B95ED62", "target": "Trocar Marcas de lobo. (Corpo a corpo) I" },
+    { "gameKey": "custom/003/RegSeaPvpGaro_00384#TEXT_REGSEAPVPGARO_00384_A1_000_002", "hash": "EFE7053240DE74B8", "target": "Trocar Marcas de lobo. (Corpo a corpo) II" },
+    { "gameKey": "custom/003/RegSeaPvpGaro_00384#TEXT_REGSEAPVPGARO_00384_A1_100_002", "hash": "EFDEC7D9A3D2BA4E", "target": "Trocar Marcas de lobo. (À distância)" },
     { "gameKey": "custom/003/RegSeaPvpGaro_00384#TEXT_REGSEAPVPGARO_00384_A1_000_003", "hash": "6285EDD7B87947A6", "target": "Receber um novo título." },
     { "gameKey": "custom/003/RegSeaPvpGaro_00384#TEXT_REGSEAPVPGARO_00384_A1_000_004", "hash": "A5192B66769424B9", "target": "Perguntar sobre títulos." },
     { "gameKey": "custom/003/RegSeaPvpGaro_00384#TEXT_REGSEAPVPGARO_00384_A1_000_005", "hash": "809B3F6D14DFD692", "target": "Perguntar sobre a sacerdotisa." },
@@ -27,6 +27,6 @@
     { "gameKey": "custom/003/RegSeaPvpGaro_00384#TEXT_REGSEAPVPGARO_00384_SYSTEM_004_003", "hash": "EF9137DE250442A4", "target": "Samurai, Red Mage, Gunbreaker, Dancer, Reaper e Sage não precisam equipar uma arma." },
     { "gameKey": "custom/003/RegSeaPvpGaro_00384#TEXT_REGSEAPVPGARO_00384_HOUSHI_001_001", "hash": "31D1FFA0EBCD691C", "target": "Meu nome não importa... só a minha fé. Vim de muito longe em busca de quem supere todos em combate, <if(gnum4,a filha favorecida,o filho favorecido)> de todos os deuses da guerra." },
     { "gameKey": "custom/003/RegSeaPvpGaro_00384#TEXT_REGSEAPVPGARO_00384_HOUSHI_001_002", "hash": "FDE6CC4C42166951", "target": "Mas não vou julgar miseráveis vestidos de trapos repulsivos. Quem for campeão precisa atrair os olhares e inspirar o coração! Traga a moeda da batalha e lhe darei armas e armaduras do esplendor devido." },
-    { "gameKey": "custom/003/RegSeaPvpGaro_00384#TEXT_REGSEAPVPGARO_00384_SYSTEM_001_002", "hash": "AEF4B7F68099A2AB", "target": "Troque <colortype(500)><edgecolortype(501)>Wolf Marks<edgecolortype(0)><colortype(0)> com a sacerdotisa de má reputação para comprar armas e equipamentos poderosos para PvP." }
+    { "gameKey": "custom/003/RegSeaPvpGaro_00384#TEXT_REGSEAPVPGARO_00384_SYSTEM_001_002", "hash": "AEF4B7F68099A2AB", "target": "Troque <colortype(500)><edgecolortype(501)>Marcas de lobo<edgecolortype(0)><colortype(0)> com a sacerdotisa de má reputação para comprar armas e equipamentos poderosos para PvP." }
   ]
 }
