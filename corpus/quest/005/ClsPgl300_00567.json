@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/005/ClsPgl300_00567#TEXT_CLSPGL300_00567_SEQ_00", "hash": "D2797ABC852BFD59", "target": "Hamon quer pedir sua ajuda com o treinamento dele." },
-    { "gameKey": "quest/005/ClsPgl300_00567#TEXT_CLSPGL300_00567_SEQ_01", "hash": "03D861E408D2D304", "target": "Para voltar à velha forma, Hamon pede que lute com ele mais uma vez. Encontre o mestre da guilda nas Fontes Esquecidas, no sul de Thanalan, para receber instruções." },
+    { "gameKey": "quest/005/ClsPgl300_00567#TEXT_CLSPGL300_00567_SEQ_01", "hash": "03D861E408D2D304", "target": "Para voltar à velha forma, Hamon pede que lute com ele mais uma vez. Encontre o mestre da guilda nas Fontes Esquecidas, em Thanalan Meridional, para receber instruções." },
     { "gameKey": "quest/005/ClsPgl300_00567#TEXT_CLSPGL300_00567_SEQ_02", "hash": "C2305DAAD44DA18E", "target": "Como aquecimento para o combate, Hamon pede que derrote cinco dos vermes-da-areia que vivem ao sul das Fontes Esquecidas." },
     { "gameKey": "quest/005/ClsPgl300_00567#TEXT_CLSPGL300_00567_SEQ_03", "hash": "1A70D78D563E7E1A", "target": "Você derrotou cinco vermes-da-areia. Volte para falar com Hamon." },
     { "gameKey": "quest/005/ClsPgl300_00567#TEXT_CLSPGL300_00567_SEQ_04", "hash": "A4A087AC6B9014F4", "target": "Assim que o treinamento termina, Chuchuto chega com a notícia de que Weggfarr voltou a Ul'dah e quer a revanche agora. Vá à Avenida Esmeralda, onde o odioso saqueador aguarda." },

@@ -8,7 +8,7 @@
     { "gameKey": "quest/046/AktKva110_04649#TEXT_AKTKVA110_04649_KOKOSHU_000_001", "hash": "40711CDA5D83AA02", "target": "<if(gnum4,Senhora,Senhor)> <split(<string(gstr1)>, ,2)>. Tenho o prazer de informar que todo o conteúdo da câmara-forte que descobriu foi inventariado." },
     { "gameKey": "quest/046/AktKva110_04649#TEXT_AKTKVA110_04649_KOKOSHU_000_002", "hash": "E2D897A637182519", "target": "Como adiantou, Sua Majestade deseja lhe contar em pessoa o que encontramos." },
     { "gameKey": "quest/046/AktKva110_04649#TEXT_AKTKVA110_04649_KOKOSHU_000_003", "hash": "20F03B3D1E912E1B", "target": "Teria um momento para tomar chá com a Sultana?" },
-    { "gameKey": "quest/046/AktKva110_04649#TEXT_AKTKVA110_04649_KOKOSHU_000_004", "hash": "8F03670A4A74AD0B", "target": "Muito bem. Se quiser se recompor e trocar de roupa, fique à vontade. Quando estiver a postos, encontre-me no Passeio Real." },
+    { "gameKey": "quest/046/AktKva110_04649#TEXT_AKTKVA110_04649_KOKOSHU_000_004", "hash": "8F03670A4A74AD0B", "target": "Muito bem. Se quiser se recompor e trocar de roupa, fique à vontade. Quando estiver a postos, encontre-me na Galeria dos Palanques." },
     { "gameKey": "quest/046/AktKva110_04649#TEXT_AKTKVA110_04649_KOKOSHU_000_010", "hash": "C0FA1A2866168B4B", "target": "Obrigada por vir, <if(gnum4,Senhora,Senhor)> <split(<string(gstr1)>, ,2)>." },
     { "gameKey": "quest/046/AktKva110_04649#TEXT_AKTKVA110_04649_KOKOSHU_000_011", "hash": "A06E4536E60C51F3", "target": "Sua Majestade já está à sua espera." },
     { "gameKey": "quest/046/AktKva110_04649#TEXT_AKTKVA110_04649_NANAMOULNAMO_000_012", "hash": "DA6583541E104247", "target": "É divertido andar por aí disfarçada, mas achei que, para variar, seria bom conversar com você mais à vontade..." },

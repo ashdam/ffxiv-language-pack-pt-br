@@ -666,7 +666,7 @@
     { "gameKey": "Addon#675", "hash": "BFB5436761D6C399", "target": "> " },
     { "gameKey": "Addon#676", "hash": "C10D6A9CECA4FBD1", "target": "<--><-->" },
     { "gameKey": "Addon#677", "hash": "066FEFC09115A1B1", "target": "<string(lstr2)> <if(lnum1,<switch(lnum1,<icon(75)>,<icon(74)>)>,)>" },
-    { "gameKey": "Addon#678", "hash": "BFF6D6F4204782DE", "target": "Emissão de levequests" },
+    { "gameKey": "Addon#678", "hash": "BFF6D6F4204782DE", "target": "Agente de Guildleves" },
     { "gameKey": "Addon#679", "hash": "F334B48093552D6A", "target": "<icon2(10)> Adicionar à barra de ações  <icon2(8)> Executar ação" },
     { "gameKey": "Addon#680", "hash": "1597472C2D05BBEF", "target": "Ações e traços" },
     { "gameKey": "Addon#681", "hash": "9C2F5892E802566E", "target": "", "intentionalEmpty": true },

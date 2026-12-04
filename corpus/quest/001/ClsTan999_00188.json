@@ -4,7 +4,7 @@
   "entries": [
     { "gameKey": "quest/001/ClsTan999_00188#TEXT_CLSTAN999_00188_RANDALL_000_1", "hash": "9AC2D3C096246DE5", "target": "Saudações e boas-vindas à Guilda dos Coureiros. Aqui produzimos os melhores artigos de couro e honramos as vidas que deram origem a cada peça." },
     { "gameKey": "quest/001/ClsTan999_00188#TEXT_CLSTAN999_00188_RANDALL_000_2", "hash": "4F0CA6CFE75F1BA3", "target": "Nossas armaduras de couro são usadas pelos arqueiros e lanceiros desta grande nação e apreciadas por quem prefere se proteger sem sacrificar a mobilidade." },
-    { "gameKey": "quest/001/ClsTan999_00188#TEXT_CLSTAN999_00188_RANDALL_000_3", "hash": "D50A1BFEEE711463", "target": "Se deseja fazer uma encomenda, visite a loja Artigos Finos Fen<-->Yll. Se pretende ingressar na nossa guilda, terei prazer em ajudar. Tem interesse em se tornar <if(gnum4,uma coureira,um coureiro)>?" },
+    { "gameKey": "quest/001/ClsTan999_00188#TEXT_CLSTAN999_00188_RANDALL_000_3", "hash": "D50A1BFEEE711463", "target": "Se deseja fazer uma encomenda, visite a loja Trajes de Fen<-->Yll. Se pretende ingressar na nossa guilda, terei prazer em ajudar. Tem interesse em se tornar <if(gnum4,uma coureira,um coureiro)>?" },
     { "gameKey": "quest/001/ClsTan999_00188#TEXT_CLSTAN999_00188_Q1_000_1", "hash": "DE51639D40B38947", "target": "Tornar-se <if(gnum4,uma coureira,um coureiro)>?" },
     { "gameKey": "quest/001/ClsTan999_00188#TEXT_CLSTAN999_00188_A1_000_1", "hash": "05F00D01C1E7B938", "target": "Sim" },
     { "gameKey": "quest/001/ClsTan999_00188#TEXT_CLSTAN999_00188_A1_000_2", "hash": "56E5E7D29953351B", "target": "Não" },

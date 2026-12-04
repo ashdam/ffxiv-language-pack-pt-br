@@ -38,7 +38,7 @@
     { "gameKey": "quest/004/GaiUse610_00422#TEXT_GAIUSE610_00422_MINFILIA_000_060", "hash": "9C0D6FDB53A92284", "target": "Parece que ela viveu uma bela aventura. Mesmo com um final diferente do que esperava, deve ter aprendido bastante. Acho que ela teria se virado sozinha. Mesmo assim, agradeço por ter feito o que pedi." },
     { "gameKey": "quest/004/GaiUse610_00422#TEXT_GAIUSE610_00422_MINFILIA_000_061", "hash": "866C87D960B51331", "target": "Perdoe-me, <split(<string(gstr1)>, ,1)>. Você deve ter outros assuntos a resolver, e já pedi demais. Tire um tempo para si. Você mais do que merece um descanso." },
     { "gameKey": "quest/004/GaiUse610_00422#TEXT_GAIUSE610_00422_MINFILIA_000_062", "hash": "664A25F3730F9533", "target": "Logo vamos ficar ocupados com os preparativos do banquete. Se quiser se dedicar a outras aventuras, agora é uma boa hora." },
-    { "gameKey": "quest/004/GaiUse610_00422#TEXT_GAIUSE610_00422_SYSTEM_000_063", "hash": "FD8DB541909DB4F2", "target": "Para continuar a história principal, avance na série de missões Crystal Tower até concluir a missão exigida." },
-    { "gameKey": "quest/004/GaiUse610_00422#TEXT_GAIUSE610_00422_SYSTEM_000_070", "hash": "2EE1AD7B050A0267", "target": "Para iniciar a série de missões Crystal Tower, fale com o homem extravagante no Pedágio do Espectro." }
+    { "gameKey": "quest/004/GaiUse610_00422#TEXT_GAIUSE610_00422_SYSTEM_000_063", "hash": "FD8DB541909DB4F2", "target": "Para continuar a história principal, avance na série de missões da Torre de Cristal até concluir a missão exigida." },
+    { "gameKey": "quest/004/GaiUse610_00422#TEXT_GAIUSE610_00422_SYSTEM_000_070", "hash": "2EE1AD7B050A0267", "target": "Para iniciar a série de missões da Torre de Cristal, fale com o homem extravagante no Pedágio do Espectro." }
   ]
 }

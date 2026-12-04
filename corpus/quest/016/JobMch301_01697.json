@@ -32,7 +32,7 @@
     { "gameKey": "quest/016/JobMch301_01697#TEXT_JOBMCH301_01697_QIB_001_ROSTNSTHAL_BATTLETALK_01", "hash": "157841B2B81DA05E", "target": "Joye vai dar as instruções enquanto eu observo sua pontaria." },
     { "gameKey": "quest/016/JobMch301_01697#TEXT_JOBMCH301_01697_QIB_001_JOYE_BATTLETALK_03", "hash": "3FE07B53F6E318D8", "target": "Os golens são seu primeiro alvo.<br>Preste atenção no alcance e pegue o ritmo dos tiros." },
     { "gameKey": "quest/016/JobMch301_01697#TEXT_JOBMCH301_01697_QIB_001_JOYE_BATTLETALK_04", "hash": "02D13759D4700983", "target": "Tente evitar aqueles coeurls!<br>Não vale a pena desperdiçar munição." },
-    { "gameKey": "quest/016/JobMch301_01697#TEXT_JOBMCH301_01697_QIB_001_JOYE_BATTLETALK_05", "hash": "0E4504A4EE92ED00", "target": "Agora vamos caçar os incendiários." },
+    { "gameKey": "quest/016/JobMch301_01697#TEXT_JOBMCH301_01697_QIB_001_JOYE_BATTLETALK_05", "hash": "0E4504A4EE92ED00", "target": "Agora vamos caçar bombas." },
     { "gameKey": "quest/016/JobMch301_01697#TEXT_JOBMCH301_01697_QIB_001_ROSTNSTHAL_BATTLETALK_08", "hash": "D3D92DB8EE6A6C44", "target": "Nada mal, <if(gnum4,garota,garoto)>, nada mal mesmo.<br>Mas agora vamos ver como você se sai com uns bichos perigosos de verdade." },
     { "gameKey": "quest/016/JobMch301_01697#TEXT_JOBMCH301_01697_QIB_001_JOYE_BATTLETALK_09", "hash": "C92A8F7438D4A988", "target": "Rostnsthal...<br><if(gnum4,Ela,Ele)> já não fez o bastante para quem está começando?" },
     { "gameKey": "quest/016/JobMch301_01697#TEXT_JOBMCH301_01697_QIB_001_ROSTNSTHAL_BATTLETALK_10", "hash": "5FA1C02A28261662", "target": "Nem de longe! Quero ver as peles de dois miacídeos e dois tigres!" },

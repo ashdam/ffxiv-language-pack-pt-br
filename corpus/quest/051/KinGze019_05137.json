@@ -2,7 +2,7 @@
   "conversation": "quest/051/KinGze019_05137",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/051/KinGze019_05137#TEXT_KINGZE019_05137_SEQ_00", "hash": "EA2A580AE5D56B4A", "target": "<colortype(508)><edgecolortype(509)> Sincronização de missão<edgecolortype(0)><colortype(0)><br>O capataz ferroviário procura uma engenheira que ainda não voltou ao trabalho." },
+    { "gameKey": "quest/051/KinGze019_05137#TEXT_KINGZE019_05137_SEQ_00", "hash": "EA2A580AE5D56B4A", "target": "<colortype(508)><edgecolortype(509)> Sincronização de missão<edgecolortype(0)><colortype(0)><br>Pelo visto, a vista deslumbrante das Terras Selvagens de Eshceyaani basta para fazer alguém esquecer as próprias responsabilidades." },
     { "gameKey": "quest/051/KinGze019_05137#TEXT_KINGZE019_05137_TODO_00", "hash": "D074CABE626F518B", "target": "Falar com a engenheira ferroviária no Monte Loazensasaya" },
     { "gameKey": "quest/051/KinGze019_05137#TEXT_KINGZE019_05137_TODO_01", "hash": "DB9F5B8EFE088114", "target": "Admirar a vista" },
     { "gameKey": "quest/051/KinGze019_05137#TEXT_KINGZE019_05137_TODO_02", "hash": "D0596BCB30CF68FD", "target": "Falar com o capataz ferroviário na Estação de Shaaloani" },

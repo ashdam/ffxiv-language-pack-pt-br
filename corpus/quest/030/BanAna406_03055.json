@@ -4,7 +4,7 @@
   "entries": [
     { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_SEQ_00", "hash": "D2A4B8CF1B4DB4E2", "target": "Eshana precisa que você pegue emprestadas as asas de um grifo.<br><br>※A dificuldade desta missão foi ajustada ao seu nível atual. Além disso, você só pode avançar usando a mesma classe ou profissão com que aceitou a missão." },
     { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_TODO_00", "hash": "2A21A2B7DFEEB926", "target": "Falar com Giff" },
-    { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_TODO_01", "hash": "E5C313EC1F63DA5E", "target": "Usar a habilidade Rajada de Vento do grifo nos enxames frenéticos" },
+    { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_TODO_01", "hash": "E5C313EC1F63DA5E", "target": "Usar a habilidade Buffet do grifo nos enxames frenéticos" },
     { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_TODO_02", "hash": "34CDA99F05EE152F", "target": "Falar com Eshana" },
     { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_ESHANA_000_000", "hash": "AB139AA8B35E2D18", "target": "Ah, era com você que eu queria falar, <if(gnum4,minha cara caminhante,meu caro caminhante)>. A tropa saiu para um treinamento conjunto e pediu ajuda. Sss..." },
     { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_ESHANA_000_001", "hash": "6CE4AB9127F8CB61", "target": "Pelo visto, você vai precisssar de um grifo. Giff vai explicar a situação. Sss..." },
@@ -13,7 +13,7 @@
     { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_GIFF_000_012", "hash": "3E466A78A9A5D4BC", "target": "Meu plano é você voar de grifo até Virdjala e dispersar aqueles bichos com uma boa rajada das asas." },
     { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_GIFF_000_013", "hash": "93DEB7E23E999CD7", "target": "Quando terminar, pode desmontar onde quiser. O grifo foi treinado pra voltar até mim quando fica sem cavaleiro. Claro, talvez seja mais fácil ir direto falar com Eshana." },
     { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_HIGHLANDERSSOLDIERA_000_020", "hash": "238DDB0CA489B3D0", "target": "Pragas dos infernos! Pra cada uma que eu mato, aparecem mais doze!" },
-    { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_SYSTEM_000_021", "hash": "C77EF06C9A584753", "target": "Um enxame de insetos está atacando este soldado. Fale com Giff em Castellum Velodyna e pegue um grifo emprestado para usar sua habilidade Rajada de Vento." },
+    { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_SYSTEM_000_021", "hash": "C77EF06C9A584753", "target": "Um enxame de insetos está atacando este soldado. Fale com Giff em Castellum Velodyna e pegue um grifo emprestado para usar sua habilidade Buffet." },
     { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_ANANTASOLDIERA_000_022", "hash": "A532BA52C0EB465C", "target": "Já tentei espantar essas coisas de todo jeito, mas elas não deixam ele em paz! Sss..." },
     { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_HIGHLANDERSSOLDIERA_000_023", "hash": "F10C8CB0B674B610", "target": "Ufa! Por que você... Ah, foram embora! Graças a Rhalgr!" },
     { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_ANANTASOLDIERA_000_024", "hash": "0437323DC1BD9B8D", "target": "...E obrigada a <italic(1)>você<italic(0)>. Se não tivesse vindo, meu companheiro aqui teria morrido de tantas mordidas e picadas. Sss..." },
