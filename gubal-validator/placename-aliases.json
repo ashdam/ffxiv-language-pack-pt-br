@@ -99,6 +99,9 @@
     {"gameKey":"PlaceName#1946.0","aliases":[{"en":"Hostelry","pt-br":"Hospedaria"}]},
     {"gameKey":"PlaceName#1653.0","aliases":[{"en":"Brume","pt-br":"Bruma"}]},
     {"gameKey":"PlaceName#2309.0","aliases":[{"en":"Brume","pt-br":"Bruma"}]},
-    {"gameKey":"PlaceName#2376.0","aliases":[{"pt-br":"Deserto Leste","en":"Estersands"}]}
+    {"gameKey":"PlaceName#2376.0","aliases":[{"pt-br":"Deserto Leste","en":"Estersands"}]},
+    {"gameKey":"PlaceName#306.0","aliases":[{"en":"Amalj'aa encampment","pt-br":"acampamento Amalj'aa"}]},
+    {"gameKey":"PlaceName#410.0","aliases":[{"en":"north Silvertear","pt-br":"margem norte do Lago Lágrima de Prata"}]},
+    {"gameKey":"PlaceName#5117.0","aliases":[{"en":"summit of Everkeep","pt-br":"topo da Fortaleza Eterna"}]}
   ]
 }

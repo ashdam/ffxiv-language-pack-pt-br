@@ -192,6 +192,7 @@
     {"en":"sallet","pt-BR":"celada","forms":["celadas"],"protect":false,"note":"Keep the creature-family meaning and its inflected forms."},
     {"en":"soulflayer","pt-BR":"esfolador de almas","forms":["esfoladores de almas"],"protect":false,"note":"Keep the creature-family meaning and its inflected forms."},
     {"en":"hecteyes","pt-BR":"cem-olhos","forms":[],"protect":false,"note":"Use for the generic creature. Keep the Hecteye minion separate."},
+    {"en":"hecteye","pt-BR":"cem-olhos monocular","forms":["cem-olhos monoculares"],"protect":false,"note":"Single-eye hecteye: the minion, BNpcName#11718 and the wayward hecteyes."},
     {"en":"morpho","pt-BR":"morfo","forms":["morfos"],"protect":false,"note":"Keep the creature-family meaning and its inflected forms."},
     {"en":"archaeornis","pt-BR":"arqueórnis","forms":[],"protect":false,"note":"Keep the creature-family meaning and its inflected forms."},
     {"en":"amphiptere","pt-BR":"anfíptero","forms":["anfípteros"],"protect":false,"note":"Keep the creature-family meaning and its inflected forms."},
