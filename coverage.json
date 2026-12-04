@@ -1,16 +1,16 @@
 {
   "gameVersion": "2026.11.25.0000.0000",
   "translated": 814927,
-  "total": 817183,
+  "total": 817309,
   "percent": 99.7,
-  "chars": 60797382,
+  "chars": 60812970,
   "unresolved": 5785,
   "groups": [
     {
       "expansion": null,
       "content": "Interface menus",
       "translated": 67712,
-      "total": 67712
+      "total": 67727
     },
     {
       "expansion": null,
@@ -57,8 +57,8 @@
     {
       "expansion": null,
       "content": "Quests",
-      "translated": 34927,
-      "total": 34927
+      "translated": 34926,
+      "total": 34926
     },
     {
       "expansion": null,
@@ -81,8 +81,8 @@
     {
       "expansion": "A Realm Reborn",
       "content": "Quests",
-      "translated": 79069,
-      "total": 79069
+      "translated": 79070,
+      "total": 79181
     },
     {
       "expansion": "Heavensward",
@@ -132,7 +132,7 @@
       "expansion": null,
       "content": "No English to translate",
       "translated": 10593,
-      "total": 12712
+      "total": 12879
     },
     {
       "expansion": null,
@@ -200,13 +200,13 @@
       "value": null,
       "sheets": [],
       "counts": {
-        "total": 304218,
+        "total": 304329,
         "translated": 304218,
-        "pending": 0,
+        "pending": 111,
         "stale": 0,
         "excluded": 149,
         "excludedTranslated": 137,
-        "chars": 36153824,
+        "chars": 36167191,
         "percent": 100
       },
       "children": [
@@ -222,13 +222,13 @@
             "mjiprogress"
           ],
           "counts": {
-            "total": 264761,
+            "total": 264872,
             "translated": 264761,
-            "pending": 0,
+            "pending": 111,
             "stale": 0,
             "excluded": 99,
             "excludedTranslated": 99,
-            "chars": 33750046,
+            "chars": 33763413,
             "percent": 100
           },
           "children": [
@@ -241,13 +241,13 @@
                 "quest/"
               ],
               "counts": {
-                "total": 264260,
+                "total": 264371,
                 "translated": 264260,
-                "pending": 0,
+                "pending": 111,
                 "stale": 0,
                 "excluded": 98,
                 "excludedTranslated": 98,
-                "chars": 33720610,
+                "chars": 33733977,
                 "percent": 100
               },
               "children": [
@@ -333,14 +333,14 @@
                   "value": "A Realm Reborn",
                   "sheets": [],
                   "counts": {
-                    "total": 77274,
+                    "total": 77385,
                     "translated": 77274,
-                    "pending": 0,
+                    "pending": 111,
                     "stale": 0,
                     "excluded": 91,
                     "excludedTranslated": 91,
-                    "chars": 10784397,
-                    "percent": 100
+                    "chars": 10797764,
+                    "percent": 99.9
                   },
                   "children": [
                     {
@@ -1707,14 +1707,14 @@
                       "value": "seasonal",
                       "sheets": [],
                       "counts": {
-                        "total": 21718,
+                        "total": 21829,
                         "translated": 21718,
-                        "pending": 0,
+                        "pending": 111,
                         "stale": 0,
                         "excluded": 2,
                         "excludedTranslated": 2,
-                        "chars": 3157655,
-                        "percent": 100
+                        "chars": 3171022,
+                        "percent": 99.5
                       },
                       "children": [
                         {
@@ -1724,14 +1724,14 @@
                           "value": "Seasonal Events",
                           "sheets": [],
                           "counts": {
-                            "total": 21718,
+                            "total": 21829,
                             "translated": 21718,
-                            "pending": 0,
+                            "pending": 111,
                             "stale": 0,
                             "excluded": 2,
                             "excludedTranslated": 2,
-                            "chars": 3157655,
-                            "percent": 100
+                            "chars": 3171022,
+                            "percent": 99.5
                           },
                           "children": [
                             {
@@ -1795,14 +1795,14 @@
                               "value": "Heavensturn Events",
                               "sheets": [],
                               "counts": {
-                                "total": 1935,
+                                "total": 2046,
                                 "translated": 1935,
-                                "pending": 0,
+                                "pending": 111,
                                 "stale": 0,
                                 "excluded": 0,
                                 "excludedTranslated": 0,
-                                "chars": 279013,
-                                "percent": 100
+                                "chars": 292380,
+                                "percent": 94.6
                               },
                               "children": []
                             },
@@ -12066,94 +12066,19 @@
               },
               "children": [
                 {
-                  "id": "story/questnames/quest-titles/expansion:",
-                  "name": "Unassigned",
-                  "field": "expansion",
-                  "value": "",
-                  "sheets": [],
-                  "counts": {
-                    "total": 1,
-                    "translated": 1,
-                    "pending": 0,
-                    "stale": 0,
-                    "excluded": 0,
-                    "excludedTranslated": 0,
-                    "chars": 32,
-                    "percent": 100
-                  },
-                  "children": [
-                    {
-                      "id": "story/questnames/quest-titles/expansion:/questType:",
-                      "name": "Unassigned",
-                      "field": "questType",
-                      "value": "",
-                      "sheets": [],
-                      "counts": {
-                        "total": 1,
-                        "translated": 1,
-                        "pending": 0,
-                        "stale": 0,
-                        "excluded": 0,
-                        "excludedTranslated": 0,
-                        "chars": 32,
-                        "percent": 100
-                      },
-                      "children": [
-                        {
-                          "id": "story/questnames/quest-titles/expansion:/questType:/category:",
-                          "name": "Unassigned",
-                          "field": "category",
-                          "value": "",
-                          "sheets": [],
-                          "counts": {
-                            "total": 1,
-                            "translated": 1,
-                            "pending": 0,
-                            "stale": 0,
-                            "excluded": 0,
-                            "excludedTranslated": 0,
-                            "chars": 32,
-                            "percent": 100
-                          },
-                          "children": [
-                            {
-                              "id": "story/questnames/quest-titles/expansion:/questType:/category:/genre:",
-                              "name": "Unassigned",
-                              "field": "genre",
-                              "value": "",
-                              "sheets": [],
-                              "counts": {
-                                "total": 1,
-                                "translated": 1,
-                                "pending": 0,
-                                "stale": 0,
-                                "excluded": 0,
-                                "excludedTranslated": 0,
-                                "chars": 32,
-                                "percent": 100
-                              },
-                              "children": []
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
                   "id": "story/questnames/quest-titles/expansion:A%20Realm%20Reborn",
                   "name": "A Realm Reborn",
                   "field": "expansion",
                   "value": "A Realm Reborn",
                   "sheets": [],
                   "counts": {
-                    "total": 1795,
-                    "translated": 1795,
+                    "total": 1796,
+                    "translated": 1796,
                     "pending": 0,
                     "stale": 0,
                     "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 34992,
+                    "chars": 35024,
                     "percent": 100
                   },
                   "children": [
@@ -13521,13 +13446,13 @@
                       "value": "seasonal",
                       "sheets": [],
                       "counts": {
-                        "total": 294,
-                        "translated": 294,
+                        "total": 295,
+                        "translated": 295,
                         "pending": 0,
                         "stale": 0,
                         "excluded": 0,
                         "excludedTranslated": 0,
-                        "chars": 5975,
+                        "chars": 6007,
                         "percent": 100
                       },
                       "children": [
@@ -13538,13 +13463,13 @@
                           "value": "Seasonal Events",
                           "sheets": [],
                           "counts": {
-                            "total": 294,
-                            "translated": 294,
+                            "total": 295,
+                            "translated": 295,
                             "pending": 0,
                             "stale": 0,
                             "excluded": 0,
                             "excludedTranslated": 0,
-                            "chars": 5975,
+                            "chars": 6007,
                             "percent": 100
                           },
                           "children": [
@@ -13609,13 +13534,13 @@
                               "value": "Heavensturn Events",
                               "sheets": [],
                               "counts": {
-                                "total": 26,
-                                "translated": 26,
+                                "total": 27,
+                                "translated": 27,
                                 "pending": 0,
                                 "stale": 0,
                                 "excluded": 0,
                                 "excludedTranslated": 0,
-                                "chars": 534,
+                                "chars": 566,
                                 "percent": 100
                               },
                               "children": []
@@ -31510,13 +31435,13 @@
       "value": null,
       "sheets": [],
       "counts": {
-        "total": 67712,
+        "total": 67727,
         "translated": 67712,
-        "pending": 0,
+        "pending": 15,
         "stale": 0,
         "excluded": 1308,
         "excludedTranslated": 1308,
-        "chars": 5001151,
+        "chars": 5003372,
         "percent": 100
       },
       "children": [
@@ -31972,13 +31897,13 @@
             "creditlisttext"
           ],
           "counts": {
-            "total": 65779,
+            "total": 65794,
             "translated": 65779,
-            "pending": 0,
+            "pending": 15,
             "stale": 0,
             "excluded": 1241,
             "excludedTranslated": 1241,
-            "chars": 4909830,
+            "chars": 4912051,
             "percent": 100
           },
           "children": [
@@ -50469,6 +50394,24 @@
               "children": []
             },
             {
+              "id": "interface/interface/sheet:custom%2F009%2FFesNyx2027Guide_00939",
+              "name": "custom/009/FesNyx2027Guide_00939",
+              "field": "sheet",
+              "value": "custom/009/FesNyx2027Guide_00939",
+              "sheets": [],
+              "counts": {
+                "total": 15,
+                "translated": 0,
+                "pending": 15,
+                "stale": 0,
+                "excluded": 0,
+                "excludedTranslated": 0,
+                "chars": 2221,
+                "percent": 0
+              },
+              "children": []
+            },
+            {
               "id": "interface/interface/sheet:custom%2F009%2FFesPdx2026Guide_00961",
               "name": "custom/009/FesPdx2026Guide_00961",
               "field": "sheet",
@@ -51761,7 +51704,7 @@
         "translated": 12966,
         "pending": 0,
         "stale": 0,
-        "excluded": 912,
+        "excluded": 1079,
         "excludedTranslated": 912,
         "chars": 943527,
         "percent": 100
@@ -51971,7 +51914,7 @@
             "translated": 631,
             "pending": 0,
             "stale": 0,
-            "excluded": 831,
+            "excluded": 998,
             "excludedTranslated": 831,
             "chars": 214859,
             "percent": 100
@@ -51988,7 +51931,7 @@
                 "translated": 631,
                 "pending": 0,
                 "stale": 0,
-                "excluded": 831,
+                "excluded": 998,
                 "excludedTranslated": 831,
                 "chars": 214859,
                 "percent": 100
