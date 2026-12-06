@@ -68,7 +68,7 @@
     { "gameKey": "quest/021/BanVan006_02169#TEXT_BANVAN006_02169_ZUNDUYOUNG02169_000_084", "hash": "32FF30BA7848DB66", "target": "(-Jovem Zundu-)Vamos dançar! Os Zundu vão dançar!" },
     { "gameKey": "quest/021/BanVan006_02169#TEXT_BANVAN006_02169_SONUVANU_000_085", "hash": "CADB687AF315660D", "target": "A dança <if(gnum4,da de baixo,do de baixo)> rivaliza em fúria até com a do chefe Uunu! Névoas escuras se dissipam, e o caminho que devemos seguir fica claro." },
     { "gameKey": "quest/021/BanVan006_02169#TEXT_BANVAN006_02169_SONUVANU_000_086", "hash": "92678DD4B6223156", "target": "Gundu e Zundu dançarão unidos e vão pôr os Vundu para correr!" },
-    { "gameKey": "quest/021/BanVan006_02169#TEXT_BANVAN006_02169_LINUVALI_000_087", "hash": "F71893ECC4402197", "target": "Os Vundu vão fugir como gaelicats assustados!" },
+    { "gameKey": "quest/021/BanVan006_02169#TEXT_BANVAN006_02169_LINUVALI_000_087", "hash": "F71893ECC4402197", "target": "Os Vundu vão fugir como gaeligatos assustados!" },
     { "gameKey": "quest/021/BanVan006_02169#TEXT_BANVAN006_02169_SYSTEM_000_095", "hash": "77B8AEA8DF89EA8E", "target": "Você aprendeu o emote <colortype(500)><edgecolortype(501)>Dança do sol<edgecolortype(0)><colortype(0)>!" },
     { "gameKey": "quest/021/BanVan006_02169#TEXT_BANVAN006_02169_SYSTEM_000_100", "hash": "AC146D036D9A9638", "target": "Um totem Gundu foi construído em Ok' Gundu Nakki para reverenciar os ancestrais da tribo!" },
     { "gameKey": "quest/021/BanVan006_02169#TEXT_BANVAN006_02169_SYSTEM_000_200", "hash": "4610DC6F7A91C282", "target": "Sua reputação com os Gundu chegou ao nível <colortype(500)><edgecolortype(501)>Honrado<edgecolortype(0)><colortype(0)>." },

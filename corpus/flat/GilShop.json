@@ -233,7 +233,7 @@
     { "gameKey": "GilShop#262496", "hash": "AA3E4831539BDAD5", "target": "Comprar itens" },
     { "gameKey": "GilShop#262497", "hash": "6D63B92D7D8ACB91", "target": "Replicar Excalibur Zeta." },
     { "gameKey": "GilShop#262498", "hash": "B025886C1AA81931", "target": "Replicar Ragnarok Zeta." },
-    { "gameKey": "GilShop#262499", "hash": "5BCD72D7205BEF66", "target": "Replicar Soqueiras Kaiser Zeta." },
+    { "gameKey": "GilShop#262499", "hash": "5BCD72D7205BEF66", "target": "Replicar Punhos do Kaiser Zeta." },
     { "gameKey": "GilShop#262500", "hash": "C65D185F34D4E3E8", "target": "Replicar Longinus Zeta." },
     { "gameKey": "GilShop#262501", "hash": "67960CF10E693D27", "target": "Replicar Lâminas de Sasuke Zeta." },
     { "gameKey": "GilShop#262502", "hash": "E4C0295196B1CDEF", "target": "Replicar arco de Yoichi Zeta." },
@@ -352,7 +352,7 @@
     { "gameKey": "GilShop#262674", "hash": "656AC8066E6B0730", "target": "Comprar equipamento de Hyur" },
     { "gameKey": "GilShop#262675", "hash": "6BA18D25FA330410", "target": "Comprar equipamento de Miqo'te" },
     { "gameKey": "GilShop#262676", "hash": "CF517E27E5343547", "target": "Comprar equipamento de Au Ra" },
-    { "gameKey": "GilShop#262677", "hash": "3995448C08EF2B4F", "target": "Recomprar equipamento de paladino" },
+    { "gameKey": "GilShop#262677", "hash": "3995448C08EF2B4F", "target": "Recomprar equipamento de cavaleiro" },
     { "gameKey": "GilShop#262678", "hash": "E8BB970A0895B3E0", "target": "Recomprar equipamento de guerreiro" },
     { "gameKey": "GilShop#262679", "hash": "D5DE52D59586492E", "target": "Recomprar equipamento de cavaleiro das trevas" },
     { "gameKey": "GilShop#262680", "hash": "2468CD43B9B8FB73", "target": "Recomprar equipamento de monge" },
@@ -897,6 +897,6 @@
     { "gameKey": "GilShop#263287", "hash": "4337EFCFA29D8C1F", "target": "Comprar itens" },
     { "gameKey": "GilShop#263294", "hash": "9A626FC53ED2D828", "target": "Comprar itens" },
     { "gameKey": "GilShop#263298", "hash": "B296F8F685D00078", "target": "Comprar itens" },
-    { "gameKey": "GilShop#263299", "hash": "C5D3C4FB56CE21A2", "target": "Comprar armas e equipamento de domador de feras" }
+    { "gameKey": "GilShop#263299", "hash": "C5D3C4FB56CE21A2", "target": "Comprar armas e equipamento de mestre das feras" }
   ]
 }
