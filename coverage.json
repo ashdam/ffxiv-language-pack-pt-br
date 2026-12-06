@@ -1,9 +1,9 @@
 {
   "gameVersion": "2026.11.25.0000.0000",
-  "translated": 814927,
-  "total": 817309,
+  "translated": 864224,
+  "total": 866612,
   "percent": 99.7,
-  "chars": 60812970,
+  "chars": 63117000,
   "unresolved": 5785,
   "groups": [
     {
@@ -117,8 +117,8 @@
     {
       "expansion": null,
       "content": "Character",
-      "translated": 10321,
-      "total": 10321
+      "translated": 59618,
+      "total": 59624
     },
     {
       "expansion": null,
@@ -142,41 +142,6 @@
     }
   ],
   "inventoryExclusions": [
-    {
-      "expansion": null,
-      "content": "ActionTransient",
-      "translated": 0,
-      "total": 3397,
-      "wholeSheet": true
-    },
-    {
-      "expansion": null,
-      "content": "TraitTransient",
-      "translated": 0,
-      "total": 682,
-      "wholeSheet": true
-    },
-    {
-      "expansion": null,
-      "content": "Action",
-      "translated": 0,
-      "total": 44412,
-      "wholeSheet": true
-    },
-    {
-      "expansion": null,
-      "content": "Trait",
-      "translated": 0,
-      "total": 682,
-      "wholeSheet": true
-    },
-    {
-      "expansion": null,
-      "content": "ClassJob",
-      "translated": 0,
-      "total": 130,
-      "wholeSheet": true
-    },
     {
       "expansion": null,
       "content": "banners",
@@ -26066,13 +26031,13 @@
       "value": null,
       "sheets": [],
       "counts": {
-        "total": 10321,
-        "translated": 10321,
-        "pending": 0,
+        "total": 59624,
+        "translated": 59618,
+        "pending": 6,
         "stale": 0,
-        "excluded": 50553,
+        "excluded": 1250,
         "excludedTranslated": 0,
-        "chars": 529650,
+        "chars": 2833680,
         "percent": 100
       },
       "children": [
@@ -26086,13 +26051,13 @@
             "classjobcategory"
           ],
           "counts": {
-            "total": 188,
-            "translated": 188,
+            "total": 318,
+            "translated": 318,
             "pending": 0,
             "stale": 0,
-            "excluded": 130,
+            "excluded": 0,
             "excludedTranslated": 0,
-            "chars": 5051,
+            "chars": 5866,
             "percent": 100
           },
           "children": [
@@ -26103,14 +26068,14 @@
               "value": "ClassJob",
               "sheets": [],
               "counts": {
-                "total": 0,
-                "translated": 0,
+                "total": 130,
+                "translated": 130,
                 "pending": 0,
                 "stale": 0,
-                "excluded": 130,
+                "excluded": 0,
                 "excludedTranslated": 0,
-                "chars": 0,
-                "percent": 0
+                "chars": 815,
+                "percent": 100
               },
               "children": []
             },
@@ -26151,13 +26116,13 @@
             "petaction"
           ],
           "counts": {
-            "total": 580,
-            "translated": 580,
-            "pending": 0,
+            "total": 48389,
+            "translated": 48383,
+            "pending": 6,
             "stale": 0,
-            "excluded": 48863,
+            "excluded": 1054,
             "excludedTranslated": 0,
-            "chars": 124436,
+            "chars": 2245900,
             "percent": 100
           },
           "children": [
@@ -26168,14 +26133,14 @@
               "value": "Action",
               "sheets": [],
               "counts": {
-                "total": 0,
-                "translated": 0,
-                "pending": 0,
+                "total": 44412,
+                "translated": 44409,
+                "pending": 3,
                 "stale": 0,
-                "excluded": 45456,
+                "excluded": 1044,
                 "excludedTranslated": 0,
-                "chars": 0,
-                "percent": 0
+                "chars": 546699,
+                "percent": 100
               },
               "children": []
             },
@@ -26240,14 +26205,14 @@
               "value": "ActionTransient",
               "sheets": [],
               "counts": {
-                "total": 0,
-                "translated": 0,
-                "pending": 0,
+                "total": 3397,
+                "translated": 3394,
+                "pending": 3,
                 "stale": 0,
-                "excluded": 3407,
+                "excluded": 10,
                 "excludedTranslated": 0,
-                "chars": 0,
-                "percent": 0
+                "chars": 1574765,
+                "percent": 99.9
               },
               "children": []
             },
@@ -26335,14 +26300,14 @@
             "traittransient"
           ],
           "counts": {
-            "total": 0,
-            "translated": 0,
+            "total": 1364,
+            "translated": 1364,
             "pending": 0,
             "stale": 0,
-            "excluded": 1364,
+            "excluded": 0,
             "excludedTranslated": 0,
-            "chars": 0,
-            "percent": 0
+            "chars": 181751,
+            "percent": 100
           },
           "children": [
             {
@@ -26352,14 +26317,14 @@
               "value": "Trait",
               "sheets": [],
               "counts": {
-                "total": 0,
-                "translated": 0,
+                "total": 682,
+                "translated": 682,
                 "pending": 0,
                 "stale": 0,
-                "excluded": 682,
+                "excluded": 0,
                 "excludedTranslated": 0,
-                "chars": 0,
-                "percent": 0
+                "chars": 12335,
+                "percent": 100
               },
               "children": []
             },
@@ -26370,14 +26335,14 @@
               "value": "TraitTransient",
               "sheets": [],
               "counts": {
-                "total": 0,
-                "translated": 0,
+                "total": 682,
+                "translated": 682,
                 "pending": 0,
                 "stale": 0,
-                "excluded": 682,
+                "excluded": 0,
                 "excludedTranslated": 0,
-                "chars": 0,
-                "percent": 0
+                "chars": 169416,
+                "percent": 100
               },
               "children": []
             }
@@ -53790,46 +53755,6 @@
     "percent": 1.9
   },
   "futureLocalization": [
-    {
-      "sheet": "Action",
-      "content": "Actions",
-      "total": 44412,
-      "translated": 0,
-      "pending": 44412,
-      "pendingPercent": 100
-    },
-    {
-      "sheet": "ActionTransient",
-      "content": "Action descriptions",
-      "total": 3397,
-      "translated": 0,
-      "pending": 3397,
-      "pendingPercent": 100
-    },
-    {
-      "sheet": "ClassJob",
-      "content": "Classes and jobs",
-      "total": 130,
-      "translated": 0,
-      "pending": 130,
-      "pendingPercent": 100
-    },
-    {
-      "sheet": "Trait",
-      "content": "Traits",
-      "total": 682,
-      "translated": 0,
-      "pending": 682,
-      "pendingPercent": 100
-    },
-    {
-      "sheet": "TraitTransient",
-      "content": "Trait descriptions",
-      "total": 682,
-      "translated": 0,
-      "pending": 682,
-      "pendingPercent": 100
-    },
     {
       "sheet": "cut_scene/031/VoiceMan_03100",
       "content": "cut_scene/031/VoiceMan_03100",
