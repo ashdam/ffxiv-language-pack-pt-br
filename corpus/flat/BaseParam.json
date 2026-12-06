@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "BaseParam#1.1", "hash": "7DB526A2B9309F46", "target": "Força" },
-    { "gameKey": "BaseParam#1.2", "hash": "33B3502FF4EDCBE6", "target": "Afeta o dano físico causado por armas de Gladiator, Marauder, Dark Knight, Gunbreaker, Pugilist, Lancer, Samurai, Reaper, Beastmaster, Thaumaturge, Arcanist, Red Mage, Pictomancer, Blue Mage, Conjurer, Astrologian e Sage." },
+    { "gameKey": "BaseParam#1.2", "hash": "33B3502FF4EDCBE6", "target": "Afeta o dano físico causado por armas de gladiador, saqueador, cavaleiro das trevas, pistolâmina, pugilista, lanceiro, samurai, ceifador, domador de feras, taumaturgo, arcanista, mago vermelho, pictomante, mago azul, conjurador, astrólogo e sábio." },
     { "gameKey": "BaseParam#2.1", "hash": "F9120B2CB9CBF2E0", "target": "Destreza" },
-    { "gameKey": "BaseParam#2.2", "hash": "459FFC6F090C8E57", "target": "Afeta o dano físico causado por armas de Rogue, Viper, Archer, Machinist e Dancer." },
+    { "gameKey": "BaseParam#2.2", "hash": "459FFC6F090C8E57", "target": "Afeta o dano físico causado por armas de ladino, víbora, arqueiro, maquinista e dançarino." },
     { "gameKey": "BaseParam#3.1", "hash": "7A6405DF271BAF54", "target": "Vitalidade" },
     { "gameKey": "BaseParam#3.2", "hash": "7385080BA8DE2A9A", "target": "Afeta o máximo de HP." },
     { "gameKey": "BaseParam#4.1", "hash": "F3E17FAE5E382E16", "target": "Inteligência" },
@@ -115,6 +115,6 @@
     { "gameKey": "BaseParam#72.1", "hash": "4E1F4B436A9D012D", "target": "Coleta" },
     { "gameKey": "BaseParam#72.2", "hash": "8CB6E58076EDBD32", "target": "Afeta a chance de obter itens durante a coleta." },
     { "gameKey": "BaseParam#73.1", "hash": "3753DECDE4594DDE", "target": "Percepção" },
-    { "gameKey": "BaseParam#73.2", "hash": "AF77B13B8787FF8E", "target": "Afeta a quantidade de itens obtidos na coleta com Botanist ou Miner e o tamanho dos peixes na pesca com vara ou arpão." }
+    { "gameKey": "BaseParam#73.2", "hash": "AF77B13B8787FF8E", "target": "Afeta a quantidade de itens obtidos na coleta com botânico ou minerador e o tamanho dos peixes na pesca com vara ou arpão." }
   ]
 }

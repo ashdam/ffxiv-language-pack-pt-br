@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/055/JobXbm191_05500#TEXT_JOBXBM191_05500_SYSTEM_100_000", "hash": "3701BAAD45E5C635", "target": "Para iniciar esta missão, primeiro cumpra os seguintes requisitos:" },
-    { "gameKey": "quest/055/JobXbm191_05500#TEXT_JOBXBM191_05500_SYSTEM_110_000", "hash": "440FBF266E3F0B3C", "target": "1. FINAL FANTASY XIV: Dawntrail deve estar registrado na sua conta de serviço.<br>2. Sua profissão atual deve ser Beastmaster.<br>3. Você precisa ter feito amizade com feras de pelo menos 25 espécies diferentes." },
+    { "gameKey": "quest/055/JobXbm191_05500#TEXT_JOBXBM191_05500_SYSTEM_110_000", "hash": "440FBF266E3F0B3C", "target": "1. FINAL FANTASY XIV: Dawntrail deve estar registrado na sua conta de serviço.<br>2. Sua profissão atual deve ser domador de feras.<br>3. Você precisa ter feito amizade com feras de pelo menos 25 espécies diferentes." },
     { "gameKey": "quest/055/JobXbm191_05500#TEXT_JOBXBM191_05500_SYLMOND_000_000", "hash": "E46AD913C94CB4E2", "target": "<if(gnum4,Lady,Sor)> <split(<string(gstr1)>, ,1)>! Tenho uma ótima notícia sobre o Crisol." },
     { "gameKey": "quest/055/JobXbm191_05500#TEXT_JOBXBM191_05500_SYLMOND_000_001", "hash": "662C403196F5F7EF", "target": "Tem um tabuleiro novo! Só os melhores combatentes vão dar conta dele." },
     { "gameKey": "quest/055/JobXbm191_05500#TEXT_JOBXBM191_05500_SYLMOND_000_002", "hash": "35D9FCC5BD28D08E", "target": "Nunca vi Lady Lauda tão feliz! Ela diz que as almas do Crisol estão cheias de vida. No tabuleiro novo, as feras mais ambiciosas podem abrir as asas, de verdade até, se tiverem asas!" },

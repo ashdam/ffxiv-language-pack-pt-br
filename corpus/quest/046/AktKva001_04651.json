@@ -2,7 +2,7 @@
   "conversation": "quest/046/AktKva001_04651",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/046/AktKva001_04651#TEXT_AKTKVA001_04651_SYSTEM_100_000", "hash": "1B90F4C9B00426A0", "target": "Para iniciar esta missão, use uma classe ou profissão de nível 90, no mínimo. Ela deve pertencer à categoria Disciples of War ou Disciples of Magic. Profissões limitadas não são permitidas." },
+    { "gameKey": "quest/046/AktKva001_04651#TEXT_AKTKVA001_04651_SYSTEM_100_000", "hash": "1B90F4C9B00426A0", "target": "Para iniciar esta missão, use uma classe ou profissão de nível 90, no mínimo. Ela deve pertencer à categoria Discípulos da Guerra ou Discípulos da Magia. Profissões limitadas não são permitidas." },
     { "gameKey": "quest/046/AktKva001_04651#TEXT_AKTKVA001_04651_OSMON_000_001", "hash": "E49D53C88CFBA38A", "target": "Olá, em que posso ajudar... Ah, você é <string(gstr1)>, não é?" },
     { "gameKey": "quest/046/AktKva001_04651#TEXT_AKTKVA001_04651_OSMON_000_002", "hash": "415158F49175C517", "target": "Ahá! Eu sabia que reconhecia esse semblante heroico!" },
     { "gameKey": "quest/046/AktKva001_04651#TEXT_AKTKVA001_04651_OSMON_000_003", "hash": "9387FAA4EB024083", "target": "Que prazer conhecer você! Meu nome é Osmon." },

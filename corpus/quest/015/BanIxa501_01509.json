@@ -9,7 +9,7 @@
     { "gameKey": "quest/015/BanIxa501_01509#TEXT_BANIXA501_01509_SEQ_04", "hash": "30B88B84C9C1FC14", "target": "Fyrbryda concedeu acesso à Forja de Diamante. Use os materiais fornecidos por Duzal Meyean e inspecionados por Fyrbryda para fabricar um componente de tubo de comunicação de alta qualidade. Quando terminar, volte a Ehcatl com o item.<br><br>※Se o efeito <colortype(500)><edgecolortype(501)>Oficina: especialização<edgecolortype(0)><colortype(0)> terminar ou a fabricação falhar, você poderá tentar novamente falando com Fyrbryda." },
     { "gameKey": "quest/015/BanIxa501_01509#TEXT_BANIXA501_01509_SEQ_05", "hash": "6717B531DE74D381", "target": "Você entregou o componente de tubo de comunicação a Duzal Meyean. O veterano fica impressionado com o esforço evidente na fabricação da peça complexa e diz que espera voltar a trabalhar com você." },
     { "gameKey": "quest/015/BanIxa501_01509#TEXT_BANIXA501_01509_TODO_00", "hash": "5BA1C2010CD804FD", "target": "Falar com Fyrbryda no Pedágio do Espectro" },
-    { "gameKey": "quest/015/BanIxa501_01509#TEXT_BANIXA501_01509_TODO_01", "hash": "D0D06F9B4A0CD3B8", "target": "Como Fisher, pescar skippers no Emaranhado" },
+    { "gameKey": "quest/015/BanIxa501_01509#TEXT_BANIXA501_01509_TODO_01", "hash": "D0D06F9B4A0CD3B8", "target": "Como pescador, pescar skippers no Emaranhado" },
     { "gameKey": "quest/015/BanIxa501_01509#TEXT_BANIXA501_01509_TODO_02", "hash": "B1CA4E57502058B0", "target": "Apresentar os materiais para componentes do tubo acústico e os skippers do Emaranhado a Fyrbryda" },
     { "gameKey": "quest/015/BanIxa501_01509#TEXT_BANIXA501_01509_TODO_03", "hash": "9E26E6A6EFFE9A54", "target": "<if([lnum1<lnum2],Fabricar um componente de tubo de comunicação<sheet(Addon,9,0)>,Entregar o componente de tubo de comunicação<sheet(Addon,9,0)> a Duzal Meyean\\, o Firme)>" },
     { "gameKey": "quest/015/BanIxa501_01509#TEXT_BANIXA501_01509_DUZALMEYEAN_000_000", "hash": "D93C1BDA9CAD7425", "target": "Crá! Mãos hábeis, procuro. Com penas, sem penas, não me importa. Meus irmãos eu amo, mas só garra eles têm. Destreza, nenhuma. Perfeição, nem pensar." },
@@ -33,6 +33,6 @@
     { "gameKey": "quest/015/BanIxa501_01509#TEXT_BANIXA501_01509_DUZALMEYEAN_000_132", "hash": "1E918B0436313629", "target": "<if(gnum4,Amiga,Amigo)>... De tolo você não me fez. Tolo eu seria se não pedisse sua ajuda de novo. Logo você vai ter notícias minhas. Até lá, crá!" },
     { "gameKey": "quest/015/BanIxa501_01509#TEXT_BANIXA501_01509_POPMESSAGE_000_200", "hash": "F1496D581B0A6A16", "target": "Você já tem acesso à oficina." },
     { "gameKey": "quest/015/BanIxa501_01509#TEXT_BANIXA501_01509_SYSTEM_200_200", "hash": "514AF065E23ADFD5", "target": "Os itens de qualidade normal fabricados durante esta missão não têm utilidade e não podem ser vendidos. Recomenda-se descartá-los." },
-    { "gameKey": "quest/015/BanIxa501_01509#TEXT_BANIXA501_01509_SYSTEM_000_900", "hash": "CF7DBC54C58D5466", "target": "Para concluir esta missão, você precisará mudar sua classe para Fisher equipando uma vara de pesca." }
+    { "gameKey": "quest/015/BanIxa501_01509#TEXT_BANIXA501_01509_SYSTEM_000_900", "hash": "CF7DBC54C58D5466", "target": "Para concluir esta missão, você precisará mudar sua classe para pescador equipando uma vara de pesca." }
   ]
 }

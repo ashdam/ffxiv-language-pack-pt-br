@@ -6,7 +6,7 @@
     { "gameKey": "quest/000/ClsLnc000_00023#TEXT_CLSLNC000_00023_SEQ_01", "hash": "5DC45607A007B314", "target": "Jillian orientou você a falar com Ywain, mestre da Guilda dos Lanceiros. Procure-o na sala dos fundos." },
     { "gameKey": "quest/000/ClsLnc000_00023#TEXT_CLSLNC000_00023_SEQ_02", "hash": "28C80D2C32B92818", "target": "Ywain, mestre da Guilda dos Lanceiros, oficializa sua entrada e pede que saia da cidade e abata três esquilos-terrestres, três joaninhas-pequenas e três funguars da floresta." },
     { "gameKey": "quest/000/ClsLnc000_00023#TEXT_CLSLNC000_00023_SEQ_03", "hash": "DFB6659911FF684A", "target": "Você conseguiu abater as criaturas indicadas. Volte à Guilda dos Lanceiros e apresente-se a Ywain." },
-    { "gameKey": "quest/000/ClsLnc000_00023#TEXT_CLSLNC000_00023_SEQ_04", "hash": "8D22F95E247B8F54", "target": "Segundo Ywain, o valor de um lanceiro se mede pela capacidade de romper as defesas do inimigo. Se deseja se tornar <if(gnum4,uma lanceira digna,um lanceiro digno)> desse nome, não deve poupar esforços no treinamento. Você segue o conselho e dá início à sua jornada.<br><br>※A próxima missão de Lancer estará disponível com Ywain quando você atingir o nível 5." },
+    { "gameKey": "quest/000/ClsLnc000_00023#TEXT_CLSLNC000_00023_SEQ_04", "hash": "8D22F95E247B8F54", "target": "Segundo Ywain, o valor de um lanceiro se mede pela capacidade de romper as defesas do inimigo. Se deseja se tornar <if(gnum4,uma lanceira digna,um lanceiro digno)> desse nome, não deve poupar esforços no treinamento. Você segue o conselho e dá início à sua jornada.<br><br>※A próxima missão de lanceiro estará disponível com Ywain quando você atingir o nível 5." },
     { "gameKey": "quest/000/ClsLnc000_00023#TEXT_CLSLNC000_00023_TODO_00", "hash": "8888D380DD2B3672", "target": "Falar com Ywain, o mestre da Guilda dos Lanceiros" },
     { "gameKey": "quest/000/ClsLnc000_00023#TEXT_CLSLNC000_00023_TODO_01", "hash": "230BF5BEF773FA02", "target": "Abater esquilos-terrestres" },
     { "gameKey": "quest/000/ClsLnc000_00023#TEXT_CLSLNC000_00023_TODO_02", "hash": "274E6C3FDE054AED", "target": "Abater joaninhas-pequenas" },
@@ -48,6 +48,6 @@
     { "gameKey": "quest/000/ClsLnc000_00023#TEXT_CLSLNC000_00023_YWAIN_000_45", "hash": "754A1FBA85D0AC9E", "target": "É claro que não existe um único caminho para dominar nossa arte. Consulte o registro sempre que precisar de orientação." },
     { "gameKey": "quest/000/ClsLnc000_00023#TEXT_CLSLNC000_00023_YWAIN_000_46", "hash": "8992A0942CD3DE77", "target": "Por enquanto é só. Agora pegue sua arma, parta e abra seu próprio caminho." },
     { "gameKey": "quest/000/ClsLnc000_00023#TEXT_CLSLNC000_00023_YWAIN_000_47", "hash": "92332012DCA0C5E7", "target": "Quando nos encontrarmos de novo, espero ver que suas andanças pelo mundo lhe deram mais força." },
-    { "gameKey": "quest/000/ClsLnc000_00023#TEXT_CLSLNC000_00023_SYSTEM_000_50", "hash": "0F9FEE8D9E77D939", "target": "A próxima missão de Lancer estará disponível com Ywain quando você atingir o nível 5." }
+    { "gameKey": "quest/000/ClsLnc000_00023#TEXT_CLSLNC000_00023_SYSTEM_000_50", "hash": "0F9FEE8D9E77D939", "target": "A próxima missão de lanceiro estará disponível com Ywain quando você atingir o nível 5." }
   ]
 }

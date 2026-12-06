@@ -55,6 +55,6 @@
     { "gameKey": "quest/026/ClsCul630_02605#TEXT_CLSCUL630_02605_RAULF_000_051", "hash": "3496AD924255AB46", "target": "E, hã, antes que vá, acho melhor contar quem era aquela moça. Anzu é minha noiva. Nos meus tempos de aventureiro, eu vinha muito aqui trocar tomestones. Foi aqui que a conheci, e continuamos nos encontrando, até que um dia a pedi em casamento." },
     { "gameKey": "quest/026/ClsCul630_02605#TEXT_CLSCUL630_02605_RAULF_000_052", "hash": "59B53F2B3761D0E0", "target": "Mas existe uma certa complicação... Ah, chega de falar de mim." },
     { "gameKey": "quest/026/ClsCul630_02605#TEXT_CLSCUL630_02605_RAULF_000_053", "hash": "E1F86EEA1FF86ABB", "target": "Bem, os bolinhos de arroz são um ótimo começo, mas são só o começo. Pretendo servir cada vez mais pratos do Extremo Oriente e espero continuar contando com sua ajuda daqui em diante!" },
-    { "gameKey": "quest/026/ClsCul630_02605#TEXT_CLSCUL630_02605_SYSTEM_100_060", "hash": "11DCB8A0CE12236F", "target": "Ao saborear novas experiências como <if(gnum4,cozinheira,cozinheiro)>, você aprendeu “Quality Assurance”!" }
+    { "gameKey": "quest/026/ClsCul630_02605#TEXT_CLSCUL630_02605_SYSTEM_100_060", "hash": "11DCB8A0CE12236F", "target": "Ao saborear novas experiências como <if(gnum4,cozinheira,cozinheiro)>, você aprendeu “Garantia de qualidade”!" }
   ]
 }

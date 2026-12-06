@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/055/JobXbm193_05509#TEXT_JOBXBM193_05509_SYSTEM_100_000", "hash": "29328F32CD6682CF", "target": "Para iniciar esta missão, primeiro cumpra os seguintes requisitos:" },
-    { "gameKey": "quest/055/JobXbm193_05509#TEXT_JOBXBM193_05509_SYSTEM_110_000", "hash": "D3742F448E9CE2C9", "target": "1. FINAL FANTASY XIV: Dawntrail deve estar registrado na sua conta de serviço.<br>2. Sua profissão atual deve ser Beastmaster.<br>3. Você precisa ter concluído o tabuleiro “Second Master's Board”." },
+    { "gameKey": "quest/055/JobXbm193_05509#TEXT_JOBXBM193_05509_SYSTEM_110_000", "hash": "D3742F448E9CE2C9", "target": "1. FINAL FANTASY XIV: Dawntrail deve estar registrado na sua conta de serviço.<br>2. Sua profissão atual deve ser domador de feras.<br>3. Você precisa ter concluído o tabuleiro “Second Master's Board”." },
     { "gameKey": "quest/055/JobXbm193_05509#TEXT_JOBXBM193_05509_SYLMOND_000_001", "hash": "A36DB0DF762E24DE", "target": "Eu sabia! Sabia que você ia vencer, <if(gnum4,Lady,Sor)> <split(<string(gstr1)>, ,1)>!" },
     { "gameKey": "quest/055/JobXbm193_05509#TEXT_JOBXBM193_05509_SYLMOND_000_002", "hash": "B5132C3BB0A23B73", "target": "Lady Lauda até parecia aliviada, mas Sor Guttler ficou mordido com a derrota. «Por que nos falhou o vínculo?» ...Ou algo assim." },
     { "gameKey": "quest/055/JobXbm193_05509#TEXT_JOBXBM193_05509_SYLMOND_000_003", "hash": "901FFF9DFB10A46A", "target": "Enfim, depois de garantir a Sor Guttler que ele lutou muito bem, Lady Lauda decidiu que era hora de você receber um treinamento especial." },

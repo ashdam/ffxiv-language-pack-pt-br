@@ -6,7 +6,7 @@
     { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_SEQ_01", "hash": "347DB6C8839B1CC2", "target": "Pediram que você se apresentasse a Luciane, a mestra da Guilda dos Arqueiros. Procure-a na sala dos fundos." },
     { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_SEQ_02", "hash": "0F9B786D86326655", "target": "Luciane quer saber se você tem aptidão para entrar na Guilda dos Arqueiros. Saia da cidade e abata três esquilos-terrestres, três joaninhas-pequenas e três funguars da floresta." },
     { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_SEQ_03", "hash": "35BB78E4DD8A04AF", "target": "Você abateu as criaturas indicadas. Volte à Guilda dos Arqueiros e informe Luciane." },
-    { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_SEQ_04", "hash": "BEF8A43FD0A67E65", "target": "Como você concluiu a prova com sucesso, Luciane admite você na Guilda dos Arqueiros. Ela recomenda praticar a técnica correta, disparando flecha após flecha até que o movimento se torne natural.<br><br>※A próxima missão de Archer estará disponível com Luciane ao alcançar o nível 5." },
+    { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_SEQ_04", "hash": "BEF8A43FD0A67E65", "target": "Como você concluiu a prova com sucesso, Luciane admite você na Guilda dos Arqueiros. Ela recomenda praticar a técnica correta, disparando flecha após flecha até que o movimento se torne natural.<br><br>※A próxima missão de arqueiro estará disponível com Luciane ao alcançar o nível 5." },
     { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_TODO_00", "hash": "05F590FE1E273780", "target": "Falar com Luciane, a mestra da Guilda dos Arqueiros" },
     { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_TODO_01", "hash": "44C62AEF84D5463D", "target": "Abater esquilos-terrestres" },
     { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_TODO_02", "hash": "79DD75FBCB0485F0", "target": "Abater joaninhas-pequenas" },
@@ -45,6 +45,6 @@
     { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_LUCIANE_000_44", "hash": "BD0D6CE014BE4D21", "target": "Para isso, entrego a você este registro de caça. Nele estão os nomes de criaturas que oferecem um desafio adequado. Se não souber que rumo tomar, consulte o registro." },
     { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_LUCIANE_000_45", "hash": "D17E772E3AB83CA9", "target": "Como primeiro passo, recomendo praticar a técnica correta. Dispare flecha após flecha, prestando muita atenção à postura, até que o movimento se torne natural." },
     { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_LUCIANE_000_46", "hash": "34D930E3650C44B2", "target": "Quando puxar a corda do arco for tão natural quanto respirar e você enxergar o mundo com mais clareza ao mirar, venha me procurar de novo. Boa sorte, <if(gnum4,minha jovem aprendiz,meu jovem aprendiz)>." },
-    { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_SYSTEM_000_50", "hash": "AC0E177636B34927", "target": "A próxima missão de Archer estará disponível com Luciane ao alcançar o nível 5." }
+    { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_SYSTEM_000_50", "hash": "AC0E177636B34927", "target": "A próxima missão de arqueiro estará disponível com Luciane ao alcançar o nível 5." }
   ]
 }

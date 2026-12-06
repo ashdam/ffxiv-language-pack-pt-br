@@ -57,6 +57,6 @@
     { "gameKey": "quest/028/ClsFsh650_02897#TEXT_CLSFSH650_02897_REYNA_000_096", "hash": "33A207A57D5002C2", "target": "Enquanto isso, avise ao mestre Wawalago que vamos mandar notícias assim que tivermos resultados. Não é empolgante, <split(<string(gstr1)>, ,1)>? Mal posso esperar para ver aonde isso nos levará!" },
     { "gameKey": "quest/028/ClsFsh650_02897#TEXT_CLSFSH650_02897_WAWALAGO_000_100", "hash": "D3C4ABA67CF57A7C", "target": "Fantástico, <if(gnum4,minha amiga,meu amigo)>! Encontrou os peixes sempre esquivos! Agora temos pela frente a tarefa de descobrir como impedir que sumam e fazer os cardumes voltarem a crescer! Ai... embora diga “nós”, pouco posso fazer para aliviar a carga. Pelo menos, não com Sisipu me vigiando tão desconfiada..." },
     { "gameKey": "quest/028/ClsFsh650_02897#TEXT_CLSFSH650_02897_WAWALAGO_000_101", "hash": "13C4D8C473BFB5A1", "target": "Ora, o pobre Wawalago não pode nem tomar uma boa cerveja sem os protestos dela, muito menos se afastar para sussurrar nossos planos nesta pequena linkpearl... Acho que só me resta esperar e cuidar da minha vida até Reyna nos brindar com seu relato mais recente." },
-    { "gameKey": "quest/028/ClsFsh650_02897#TEXT_CLSFSH650_02897_SYSTEM_000_500", "hash": "6E0142BC8C861F85", "target": "Ao experimentar novas águas na pesca, você aprendeu “Double Hook”!" }
+    { "gameKey": "quest/028/ClsFsh650_02897#TEXT_CLSFSH650_02897_SYSTEM_000_500", "hash": "6E0142BC8C861F85", "target": "Ao experimentar novas águas na pesca, você aprendeu “Fisgada dupla”!" }
   ]
 }
