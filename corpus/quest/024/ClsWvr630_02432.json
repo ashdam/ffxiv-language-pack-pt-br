@@ -57,6 +57,6 @@
     { "gameKey": "quest/024/ClsWvr630_02432#TEXT_CLSWVR630_02432_KEIMEI_000_054", "hash": "A0B4FBCAAD7D3919", "target": "Use este vestido na sua primeira apresentação pública como geiko, e todos os presentes se perderão em êxtase. Tenho certeza disso!" },
     { "gameKey": "quest/024/ClsWvr630_02432#TEXT_CLSWVR630_02432_KOTOCHO_000_055", "hash": "FB2085C49D74968A", "target": "O senhor é muito gentil, jovem mestre. Tinha medo de que um traje tão extravagante não combinasse comigo, mas não tenho mais receio. É uma honra começar minha nova vida como geiko com sua criação tão requintada, <if(gnum4,Mestra,Mestre)> <split(<string(gstr1)>, ,2)>." },
     { "gameKey": "quest/024/ClsWvr630_02432#TEXT_CLSWVR630_02432_KOTOCHO_000_056", "hash": "117D72CCF28F74FF", "target": "Prometo a vocês dois: não vou desperdiçar este presente generoso. Sim, Kotocho abrirá as asas e voará alto, trazendo os ventos da mudança a Kugane!" },
-    { "gameKey": "quest/024/ClsWvr630_02432#TEXT_CLSWVR630_02432_SYSTEM_000_057", "hash": "7A1175BE27CBA1E8", "target": "Ao aprimorar sua sensibilidade estética na tecelagem, você aprendeu “Quality Assurance”!" }
+    { "gameKey": "quest/024/ClsWvr630_02432#TEXT_CLSWVR630_02432_SYSTEM_000_057", "hash": "7A1175BE27CBA1E8", "target": "Ao aprimorar sua sensibilidade estética na tecelagem, você aprendeu “Garantia de qualidade”!" }
   ]
 }

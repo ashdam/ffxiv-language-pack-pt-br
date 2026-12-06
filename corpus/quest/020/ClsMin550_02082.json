@@ -62,6 +62,6 @@
     { "gameKey": "quest/020/ClsMin550_02082#TEXT_CLSMIN550_02082_HEIMIRICH_000_171", "hash": "40D552215B0BAA8F", "target": "Meus Saqueadores andam funcionando como um exército de verdade. Cada um sabe seu lugar e cumpre seu dever. É, até Pintinho. O rapaz tem um futuro brilhante... se eu conseguir aparar as arestas dele." },
     { "gameKey": "quest/020/ClsMin550_02082#TEXT_CLSMIN550_02082_HEIMIRICH_000_172", "hash": "F5108927B47D559B", "target": "Ah, os jovens. Um bando de babacas convencidos. Já vi muitos perderem a vida em brigas idiotas por honra..." },
     { "gameKey": "quest/020/ClsMin550_02082#TEXT_CLSMIN550_02082_HEIMIRICH_000_173", "hash": "82C28511355877E4", "target": "Er... Heh, não adianta se preocupar com os mortos, não é? Enfim, <if(gnum4,Professora,Professor)>, vai chegar trabalho novo. Até lá, continue minerando!" },
-    { "gameKey": "quest/020/ClsMin550_02082#TEXT_CLSMIN550_02082_SYSTEM_000_900", "hash": "3E15CEB505F19B60", "target": "Ao abrir novos caminhos na mineração, você aprendeu “Luck of the Mountaineer”!" }
+    { "gameKey": "quest/020/ClsMin550_02082#TEXT_CLSMIN550_02082_SYSTEM_000_900", "hash": "3E15CEB505F19B60", "target": "Ao abrir novos caminhos na mineração, você aprendeu “Sorte do montanhês”!" }
   ]
 }

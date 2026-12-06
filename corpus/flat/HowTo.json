@@ -88,7 +88,7 @@
     { "gameKey": "HowTo#89", "hash": "B487AD04219088F3", "target": "Missões de suprimento e provisão" },
     { "gameKey": "HowTo#90", "hash": "9E8FFA0387796D4C", "target": "Missões de Expert Delivery" },
     { "gameKey": "HowTo#91", "hash": "96A2C1E8B838DCD6", "target": "Companhias Livres" },
-    { "gameKey": "HowTo#92", "hash": "F55583F8A2A4321E", "target": "Limit Break" },
+    { "gameKey": "HowTo#92", "hash": "F55583F8A2A4321E", "target": "Transcendência" },
     { "gameKey": "HowTo#93", "hash": "448FFE4818674D29", "target": "Sincronização de nível" },
     { "gameKey": "HowTo#94", "hash": "F7A82CF90CF9A9D2", "target": "Profissões" },
     { "gameKey": "HowTo#95", "hash": "C9A89342F9B048B4", "target": "Tingimento" },
@@ -121,8 +121,8 @@
     { "gameKey": "HowTo#124", "hash": "E5204853232C6F51", "target": "Tamanho dos peixes" },
     { "gameKey": "HowTo#125", "hash": "F80AE7D8D7A7C1C1", "target": "Pontos de pesca" },
     { "gameKey": "HowTo#126", "hash": "A5AB97F6BCEAE42B", "target": "Quick Synthesis" },
-    { "gameKey": "HowTo#127", "hash": "9315AFA85E418EF2", "target": "Umbral Ice e Astral Fire" },
-    { "gameKey": "HowTo#128", "hash": "B52F200BBB89A0AA", "target": "Formas de Pugilist" },
+    { "gameKey": "HowTo#127", "hash": "9315AFA85E418EF2", "target": "Gelo umbral e Fogo astral" },
+    { "gameKey": "HowTo#128", "hash": "B52F200BBB89A0AA", "target": "Formas de pugilista" },
     { "gameKey": "HowTo#129", "hash": "5ED0E2C8522068A0", "target": "Familiares" },
     { "gameKey": "HowTo#130", "hash": "C8A3F639E30D8984", "target": "Crystalline Conflict" },
     { "gameKey": "HowTo#131", "hash": "EF4526B51E29E79C", "target": "Batalhas de missão" },
@@ -263,6 +263,6 @@
     { "gameKey": "HowTo#288", "hash": "A0934B40B9253877", "target": "Phantom Actions" },
     { "gameKey": "HowTo#289", "hash": "D82B7A41D99665E1", "target": "Vault Oneiron" },
     { "gameKey": "HowTo#290", "hash": "AECB687F4E1FADFC", "target": "Fênix-Penugem" },
-    { "gameKey": "HowTo#291", "hash": "F3E916E111173009", "target": "Beastmaster" }
+    { "gameKey": "HowTo#291", "hash": "F3E916E111173009", "target": "Domador de feras" }
   ]
 }

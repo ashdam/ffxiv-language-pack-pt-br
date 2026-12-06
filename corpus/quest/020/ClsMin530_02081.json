@@ -43,6 +43,6 @@
     { "gameKey": "quest/020/ClsMin530_02081#TEXT_CLSMIN530_02081_HEIMIRICH_000_130", "hash": "DBFB385427FA27A2", "target": "Parece que nosso rapaz ferido vai se recuperar por completo, <if(gnum4,Professora,Professor)>. Até a tempo de vir com a gente na próxima missão." },
     { "gameKey": "quest/020/ClsMin530_02081#TEXT_CLSMIN530_02081_HEIMIRICH_000_131", "hash": "E2A154678EEC5A88", "target": "Tenho muita sorte com esse grupo. Infernos, até Pintinho é melhor com a espada do que eu era na idade dele." },
     { "gameKey": "quest/020/ClsMin530_02081#TEXT_CLSMIN530_02081_HEIMIRICH_000_132", "hash": "458BED1EC9444319", "target": "Enfim, continue aguçando seus instintos, hein? Nosso próximo trabalho deve ser mais duro e mais sujo que este, e vai precisar estar com tudo em dia!" },
-    { "gameKey": "quest/020/ClsMin530_02081#TEXT_CLSMIN530_02081_SYSTEM_000_900", "hash": "C10C7D335A7EB0F6", "target": "Ao abrir novos caminhos na mineração, você aprendeu “Stone Whisperer V”!" }
+    { "gameKey": "quest/020/ClsMin530_02081#TEXT_CLSMIN530_02081_SYSTEM_000_900", "hash": "C10C7D335A7EB0F6", "target": "Ao abrir novos caminhos na mineração, você aprendeu “Sussurrador de pedras V”!" }
   ]
 }

@@ -26,10 +26,10 @@
     { "gameKey": "GatheringPointBonusType#26", "hash": "A98FF4AA1D0FF1FD", "target": " Collectability +<num(lnum1)>～" },
     { "gameKey": "GatheringPointBonusType#27", "hash": "5626E19BC114CF6C", "target": " Chance de efeito das ações Meticulous +<num(lnum1)>%～" },
     { "gameKey": "GatheringPointBonusType#28", "hash": "D227849CD08D0E5E", "target": " Eficácia de Scrutiny +<num(lnum1)>%～" },
-    { "gameKey": "GatheringPointBonusType#29", "hash": "6EDAC44F4336F222", "target": " Eficácia de Collector's Intuition +<num(lnum1)>%～" },
+    { "gameKey": "GatheringPointBonusType#29", "hash": "6EDAC44F4336F222", "target": " Eficácia de Intuição de colecionador +<num(lnum1)>%～" },
     { "gameKey": "GatheringPointBonusType#30", "hash": "4F7A4AC0B3AA364E", "target": " Collectability +<num(lnum1)>" },
     { "gameKey": "GatheringPointBonusType#31", "hash": "4F3A566F15968A39", "target": " Chance de efeito das ações Meticulous +<num(lnum1)>%" },
     { "gameKey": "GatheringPointBonusType#32", "hash": "2F2A79EF47D7448D", "target": " Eficácia de Scrutiny +<num(lnum1)>%" },
-    { "gameKey": "GatheringPointBonusType#33", "hash": "69F54F0DAE5479DE", "target": " Eficácia de Collector's Intuition +<num(lnum1)>%" }
+    { "gameKey": "GatheringPointBonusType#33", "hash": "69F54F0DAE5479DE", "target": " Eficácia de Intuição de colecionador +<num(lnum1)>%" }
   ]
 }

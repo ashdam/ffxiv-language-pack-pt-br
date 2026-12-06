@@ -63,6 +63,6 @@
     { "gameKey": "quest/025/StmBda703_02550#TEXT_STMBDA703_02550_ALPHINAUD_000_101", "hash": "352422EEECEE6B22", "target": "Sem a ajuda de todos, não teríamos conseguido resgatá-la. Thancred, Lyse, Urianger e, claro, você." },
     { "gameKey": "quest/025/StmBda703_02550#TEXT_STMBDA703_02550_ALPHINAUD_000_102", "hash": "95D44C476761538B", "target": "Mas sim, ainda há muito a fazer. Para começar, gostaria muito de entender o que Fordola quis dizer com aquelas palavras sombrias..." },
     { "gameKey": "quest/025/StmBda703_02550#TEXT_STMBDA703_02550_FORDOLA_900_010", "hash": "683A66C0F9709C3A", "target": "Achei que vocês viriam, mas não que tivessem coragem de arrombar a porcaria da porta! Tanto faz... hora de morrer!" },
-    { "gameKey": "quest/025/StmBda703_02550#TEXT_STMBDA703_02550_SYSTEM_900_011", "hash": "73517D6DF3A9A365", "target": "Use o <colortype(500)><edgecolortype(501)>Aetheric Siphon<edgecolortype(0)><colortype(0)> para enfraquecer Fordola e derrotá-la em combate!" }
+    { "gameKey": "quest/025/StmBda703_02550#TEXT_STMBDA703_02550_SYSTEM_900_011", "hash": "73517D6DF3A9A365", "target": "Use o <colortype(500)><edgecolortype(501)>Sifão etéreo<edgecolortype(0)><colortype(0)> para enfraquecer Fordola e derrotá-la em combate!" }
   ]
 }

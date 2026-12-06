@@ -102,6 +102,6 @@
     { "gameKey": "quest/026/ClsGld630_02600#TEXT_CLSGLD630_02600_JKHEBICA_000_404", "hash": "9D405EC78D7243E5", "target": "Agradecemos por dedicar seu tempo a fazer uma amostra tão incrível especialmente para nós e prometemos dar o nosso melhor!" },
     { "gameKey": "quest/026/ClsGld630_02600#TEXT_CLSGLD630_02600_EMELOTH_100_404", "hash": "0C9F8B914746475E", "target": "<if(gnum4,A mestra,O mestre)> e eu temos plena confiança de que farão isso. Lembrem-se: esta oficina é de vocês, e tudo aqui está à sua disposição. Mas, se precisarem de mais alguma coisa ou tiverem dúvidas, não hesitem em nos procurar." },
     { "gameKey": "quest/026/ClsGld630_02600#TEXT_CLSGLD630_02600_EMELOTH_000_405", "hash": "8B770CA6DF965A13", "target": "Hehe, a mudança na atitude deles foi bem palpável, não foi? Contemplar seu anel foi como erguer os olhos para as verdadeiras alturas do nosso ofício, e isso despertou uma nova determinação neles. Estou ansiosa para ver como enfrentarão o desafio." },
-    { "gameKey": "quest/026/ClsGld630_02600#TEXT_CLSGLD630_02600_SYSTEM_000_900", "hash": "9AFEECF539A00B1E", "target": "Ao aprimorar suas habilidades de ourives, você aprendeu “Quality Assurance”!" }
+    { "gameKey": "quest/026/ClsGld630_02600#TEXT_CLSGLD630_02600_SYSTEM_000_900", "hash": "9AFEECF539A00B1E", "target": "Ao aprimorar suas habilidades de ourives, você aprendeu “Garantia de qualidade”!" }
   ]
 }

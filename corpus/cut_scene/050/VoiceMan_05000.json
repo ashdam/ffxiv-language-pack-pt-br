@@ -608,7 +608,7 @@
     { "gameKey": "cut_scene/050/VoiceMan_05000#TEXT_VOICEMAN_05000_005410_ESTINIEN", "hash": "4931C18701CC4F79", "target": "Saiam da frente!" },
     { "gameKey": "cut_scene/050/VoiceMan_05000#TEXT_VOICEMAN_05000_005420_SHADOWHUNTER", "hash": "AF8E814B816ED28B", "target": "(-???-)Baixe a arma. Não somos seus inimigos." },
     { "gameKey": "cut_scene/050/VoiceMan_05000#TEXT_VOICEMAN_05000_005430_SHADOWHUNTER", "hash": "8F736F6CFDB83D1A", "target": "Quando o alarme soou, pensei no que teríamos feito para revelar nossa presença. Mas vejo que não éramos os únicos intrusos." },
-    { "gameKey": "cut_scene/050/VoiceMan_05000#TEXT_VOICEMAN_05000_005440_SHADOWHUNTER", "hash": "C856DF04FF24A461", "target": "Sor Estinien, presumo, o cavaleiro dragão que tirou <if(gnum4,a Guerreira,o Guerreiro)> da Luz das garras da morte. Sua armadura é inconfundível." },
+    { "gameKey": "cut_scene/050/VoiceMan_05000#TEXT_VOICEMAN_05000_005440_SHADOWHUNTER", "hash": "C856DF04FF24A461", "target": "Sor Estinien, presumo, o cavaleiro-dragão que tirou <if(gnum4,a Guerreira,o Guerreiro)> da Luz das garras da morte. Sua armadura é inconfundível." },
     { "gameKey": "cut_scene/050/VoiceMan_05000#TEXT_VOICEMAN_05000_005450_ESTINIEN", "hash": "87E3CECDF2817ACD", "target": "Como a sua já foi. Mas, mesmo sem ela, vejo que um antigo legado ainda tem olhos e ouvidos em lugares inesperados." },
     { "gameKey": "cut_scene/050/VoiceMan_05000#TEXT_VOICEMAN_05000_005460_ESTINIEN", "hash": "0E41EFF64168DAA2", "target": "“Van” Baelsar, em carne e osso. Embora entenda que prefere “Caçador de Sombras”?" },
     { "gameKey": "cut_scene/050/VoiceMan_05000#TEXT_VOICEMAN_05000_005470_SHADOWHUNTER", "hash": "FA6564805352B699", "target": "Hmph. Está em contato com os Herdeiros, suponho." },

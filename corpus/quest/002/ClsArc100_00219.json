@@ -5,10 +5,10 @@
     { "gameKey": "quest/002/ClsArc100_00219#TEXT_CLSARC100_00219_SEQ_00", "hash": "53C8D0272A236C15", "target": "Luciane deseja avaliar sua aptidão para o arco e flecha." },
     { "gameKey": "quest/002/ClsArc100_00219#TEXT_CLSARC100_00219_SEQ_01", "hash": "AE4ABF7C04C0D2BF", "target": "Luciane quer saber se você tem aptidão para entrar na Guilda dos Arqueiros. Saia da cidade e abata três esquilos-terrestres, três joaninhas-pequenas e três funguars da floresta." },
     { "gameKey": "quest/002/ClsArc100_00219#TEXT_CLSARC100_00219_SEQ_02", "hash": "B37A6BB31B12D999", "target": "Você abateu as criaturas indicadas. Volte a falar com Luciane na Guilda dos Arqueiros." },
-    { "gameKey": "quest/002/ClsArc100_00219#TEXT_CLSARC100_00219_SEQ_03", "hash": "565F1852F079FC46", "target": "Após a conclusão da prova, Luciane aceita você na Guilda dos Arqueiros. Ela recomenda praticar a técnica correta, disparando uma flecha após outra até que o movimento se torne natural.<br><br>※A próxima missão de Archer estará disponível com Luciane ao atingir o nível 5." },
-    { "gameKey": "quest/002/ClsArc100_00219#TEXT_CLSARC100_00219_TODO_00", "hash": "133E95DEA6A10479", "target": "Abater esquilos-terrestres como Archer" },
-    { "gameKey": "quest/002/ClsArc100_00219#TEXT_CLSARC100_00219_TODO_01", "hash": "3A9065AE25817029", "target": "Abater joaninhas-pequenas como Archer" },
-    { "gameKey": "quest/002/ClsArc100_00219#TEXT_CLSARC100_00219_TODO_02", "hash": "85D05261C7A80A2C", "target": "Abater funguars da floresta como Archer" },
+    { "gameKey": "quest/002/ClsArc100_00219#TEXT_CLSARC100_00219_SEQ_03", "hash": "565F1852F079FC46", "target": "Após a conclusão da prova, Luciane aceita você na Guilda dos Arqueiros. Ela recomenda praticar a técnica correta, disparando uma flecha após outra até que o movimento se torne natural.<br><br>※A próxima missão de arqueiro estará disponível com Luciane ao atingir o nível 5." },
+    { "gameKey": "quest/002/ClsArc100_00219#TEXT_CLSARC100_00219_TODO_00", "hash": "133E95DEA6A10479", "target": "Abater esquilos-terrestres como arqueiro" },
+    { "gameKey": "quest/002/ClsArc100_00219#TEXT_CLSARC100_00219_TODO_01", "hash": "3A9065AE25817029", "target": "Abater joaninhas-pequenas como arqueiro" },
+    { "gameKey": "quest/002/ClsArc100_00219#TEXT_CLSARC100_00219_TODO_02", "hash": "85D05261C7A80A2C", "target": "Abater funguars da floresta como arqueiro" },
     { "gameKey": "quest/002/ClsArc100_00219#TEXT_CLSARC100_00219_TODO_03", "hash": "2931955DB34702ED", "target": "Voltar para falar com Luciane na Guilda dos Arqueiros" },
     { "gameKey": "quest/002/ClsArc100_00219#TEXT_CLSARC100_00219_LUCIANE_000_1", "hash": "D133CE06835E375C", "target": "Ah, sim. O arco combina com você, <split(<string(gstr1)>, ,1)>." },
     { "gameKey": "quest/002/ClsArc100_00219#TEXT_CLSARC100_00219_LUCIANE_000_2", "hash": "702ADCF4CA66A834", "target": "Muito bem. Agora, antes de prosseguirmos, preciso avaliar sua aptidão natural para a arquearia. Para isso, preparei a seguinte prova..." },
@@ -22,6 +22,6 @@
     { "gameKey": "quest/002/ClsArc100_00219#TEXT_CLSARC100_00219_LUCIANE_000_13", "hash": "A8CE7ACDF37B447D", "target": "Embora agora faça parte da Guilda dos Arqueiros, não espere que os membros mais experientes fiquem à sua disposição. Cabe a você buscar a experiência necessária para se aprimorar como <if(gnum4,arqueira,arqueiro)>." },
     { "gameKey": "quest/002/ClsArc100_00219#TEXT_CLSARC100_00219_LUCIANE_000_14", "hash": "5BB78BA970CE93B1", "target": "Como primeiro passo, recomendo que pratique a técnica correta. Dispare uma flecha após outra, prestando muita atenção à postura, até que o movimento se torne natural." },
     { "gameKey": "quest/002/ClsArc100_00219#TEXT_CLSARC100_00219_LUCIANE_000_15", "hash": "519AD687187DDDDB", "target": "Quando puxar a corda do arco for tão natural quanto respirar e você enxergar o mundo com mais clareza ao mirar, venha me procurar de novo. Boa sorte, <if(gnum4,minha jovem aprendiz,meu jovem aprendiz)>." },
-    { "gameKey": "quest/002/ClsArc100_00219#TEXT_CLSARC100_00219_SYSTEM_000_20", "hash": "D9FB0A13E97D02F9", "target": "A próxima missão de Archer estará disponível com Luciane ao atingir o nível 5." }
+    { "gameKey": "quest/002/ClsArc100_00219#TEXT_CLSARC100_00219_SYSTEM_000_20", "hash": "D9FB0A13E97D02F9", "target": "A próxima missão de arqueiro estará disponível com Luciane ao atingir o nível 5." }
   ]
 }

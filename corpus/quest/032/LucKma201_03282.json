@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/032/LucKma201_03282#TEXT_LUCKMA201_03282_SEQ_00", "hash": "44E913CF240F20DD", "target": "O Exarca de Cristal quer que você se reúna logo com Alphinaud." },
-    { "gameKey": "quest/032/LucKma201_03282#TEXT_LUCKMA201_03282_SEQ_01", "hash": "BE8B04996D3480B0", "target": "Para facilitar seu reencontro com Alphinaud, o Exarca se oferece para providenciar transporte até Kholusia. Ele entrega uma carta dobrada e pede que você a apresente a Szem Djenmai, o mestre das feras do Ninhal de Temenos." },
+    { "gameKey": "quest/032/LucKma201_03282#TEXT_LUCKMA201_03282_SEQ_01", "hash": "BE8B04996D3480B0", "target": "Para facilitar seu reencontro com Alphinaud, o Exarca se oferece para providenciar transporte até Kholusia. Ele entrega uma carta dobrada e pede que você a apresente a Szem Djenmai, o domador de feras do Ninhal de Temenos." },
     { "gameKey": "quest/032/LucKma201_03282#TEXT_LUCKMA201_03282_SEQ_02", "hash": "8E62F4E5601CCBD1", "target": "Szem Djenmai lê a carta de apresentação, concorda em emprestar um amaro e insiste em acompanhar você na primeira etapa da viagem. Pede que reúna seus pertences e vá à Plataforma dos Amaros. Lá, um dos domadores mais jovens receberá você enquanto Szem prepara as montarias." },
     { "gameKey": "quest/032/LucKma201_03282#TEXT_LUCKMA201_03282_SEQ_03", "hash": "A1304534BA6AC2CF", "target": "O aspirante a domador tem dúvidas sobre sua habilidade na sela, mas confia na decisão do mestre Djenmai de emprestar o amaro. É hora de partir para Kholusia." },
     { "gameKey": "quest/032/LucKma201_03282#TEXT_LUCKMA201_03282_SEQ_04", "hash": "57A8C47D35E6F265", "target": "Depois de um voo que, felizmente, corre bem, você pousa na ilha. Szem espera por perto, com paciência, enquanto você volta a se acostumar com terra firme." },
@@ -14,7 +14,7 @@
     { "gameKey": "quest/032/LucKma201_03282#TEXT_LUCKMA201_03282_TODO_03", "hash": "8833933DB2E7EACB", "target": "Falar com Szem Djenmai" },
     { "gameKey": "quest/032/LucKma201_03282#TEXT_LUCKMA201_03282_MYSTERYVOICE_000_000", "hash": "9E41F41BAF417222", "target": "Vai visitar Alphinaud em Kholusia, então? Excelente." },
     { "gameKey": "quest/032/LucKma201_03282#TEXT_LUCKMA201_03282_MYSTERYVOICE_000_001", "hash": "45234E4F004CFE81", "target": "Como mencionei, seu destino é uma ilha na costa oeste, então precisará de uma montaria capaz de fazer a viagem." },
-    { "gameKey": "quest/032/LucKma201_03282#TEXT_LUCKMA201_03282_MYSTERYVOICE_000_002", "hash": "C412DED604F8B86E", "target": "Aqui está a sua carta de apresentação. Mostre-a a Szem Djenmai, o mestre das feras do Ninhal de Temenos. Ele vai providenciar o que você precisa." },
+    { "gameKey": "quest/032/LucKma201_03282#TEXT_LUCKMA201_03282_MYSTERYVOICE_000_002", "hash": "C412DED604F8B86E", "target": "Aqui está a sua carta de apresentação. Mostre-a a Szem Djenmai, o domador de feras do Ninhal de Temenos. Ele vai providenciar o que você precisa." },
     { "gameKey": "quest/032/LucKma201_03282#TEXT_LUCKMA201_03282_MYSTERYVOICE_000_003", "hash": "3525D569421593C5", "target": "Quando vir Alphinaud, não deixe de transmitir minhas mais cordiais saudações." },
     { "gameKey": "quest/032/LucKma201_03282#TEXT_LUCKMA201_03282_SZEMDJENMAI_000_010", "hash": "810D0AD097DD3B30", "target": "Nunca vi você por aqui. O que veio fazer no meu criadouro?" },
     { "gameKey": "quest/032/LucKma201_03282#TEXT_LUCKMA201_03282_SZEMDJENMAI_000_011", "hash": "3C98EEBF1618EE7C", "target": "...Hum. Assinada pelo próprio Exarca." },

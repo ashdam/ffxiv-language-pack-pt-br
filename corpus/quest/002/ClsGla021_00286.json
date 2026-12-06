@@ -5,10 +5,10 @@
     { "gameKey": "quest/002/ClsGla021_00286#TEXT_CLSGLA021_00286_SEQ_00", "hash": "37B94785B1E1BE12", "target": "A Primeira Espada Mylla quer saber como você se sai com a espada." },
     { "gameKey": "quest/002/ClsGla021_00286#TEXT_CLSGLA021_00286_SEQ_01", "hash": "11CCAD37378ADED2", "target": "A mestra da guilda mandou você abater marmotas estelares, vespões enormes e musaranhos mordedores do lado de fora dos portões de Ul'dah. De espada em punho, saia da cidade e enfrente as feras." },
     { "gameKey": "quest/002/ClsGla021_00286#TEXT_CLSGLA021_00286_SEQ_02", "hash": "7D7A66910BAC76CA", "target": "Você abateu as criaturas indicadas e já se sente mais à vontade com sua nova arma. Volte à Guilda dos Gladiadores e fale com Mylla." },
-    { "gameKey": "quest/002/ClsGla021_00286#TEXT_CLSGLA021_00286_SEQ_03", "hash": "1A3CFD840474200A", "target": "Mylla afirma que, para dominar a espada, você deve se lembrar de suas experiências em batalha e refletir sobre elas. Levando suas palavras a sério, você decide buscar novos inimigos para pôr suas habilidades à prova.<br><br>※A próxima missão de Gladiator estará disponível com Mylla ao atingir o nível 5." },
-    { "gameKey": "quest/002/ClsGla021_00286#TEXT_CLSGLA021_00286_TODO_00", "hash": "57F95899DA6C6982", "target": "Abater marmotas estelares como Gladiator" },
-    { "gameKey": "quest/002/ClsGla021_00286#TEXT_CLSGLA021_00286_TODO_01", "hash": "84B0D487F9E4D2BA", "target": "Abater vespões enormes como Gladiator" },
-    { "gameKey": "quest/002/ClsGla021_00286#TEXT_CLSGLA021_00286_TODO_02", "hash": "52D087FC2E2F9637", "target": "Abater musaranhos mordedores como Gladiator" },
+    { "gameKey": "quest/002/ClsGla021_00286#TEXT_CLSGLA021_00286_SEQ_03", "hash": "1A3CFD840474200A", "target": "Mylla afirma que, para dominar a espada, você deve se lembrar de suas experiências em batalha e refletir sobre elas. Levando suas palavras a sério, você decide buscar novos inimigos para pôr suas habilidades à prova.<br><br>※A próxima missão de gladiador estará disponível com Mylla ao atingir o nível 5." },
+    { "gameKey": "quest/002/ClsGla021_00286#TEXT_CLSGLA021_00286_TODO_00", "hash": "57F95899DA6C6982", "target": "Abater marmotas estelares como gladiador" },
+    { "gameKey": "quest/002/ClsGla021_00286#TEXT_CLSGLA021_00286_TODO_01", "hash": "84B0D487F9E4D2BA", "target": "Abater vespões enormes como gladiador" },
+    { "gameKey": "quest/002/ClsGla021_00286#TEXT_CLSGLA021_00286_TODO_02", "hash": "52D087FC2E2F9637", "target": "Abater musaranhos mordedores como gladiador" },
     { "gameKey": "quest/002/ClsGla021_00286#TEXT_CLSGLA021_00286_TODO_03", "hash": "E0F73F70B2903769", "target": "Apresentar-se a Mylla" },
     { "gameKey": "quest/002/ClsGla021_00286#TEXT_CLSGLA021_00286_MYLLA_000_1", "hash": "2076D537EAAEFDE8", "target": "Heh, é incrível a diferença que uma espada faz. Sua expressão, sua postura... você já esbanja confiança." },
     { "gameKey": "quest/002/ClsGla021_00286#TEXT_CLSGLA021_00286_MYLLA_000_2", "hash": "2B8A5CFA390CEDDA", "target": "Vamos ver se você tem motivo para tanta confiança?" },
@@ -17,6 +17,6 @@
     { "gameKey": "quest/002/ClsGla021_00286#TEXT_CLSGLA021_00286_MYLLA_000_10", "hash": "0EB26045B3A527D1", "target": "Que bom que voltou, <split(<string(gstr1)>, ,1)>. Imagino que tenha dado cabo das feras, e com facilidade." },
     { "gameKey": "quest/002/ClsGla021_00286#TEXT_CLSGLA021_00286_MYLLA_000_11", "hash": "5E4668FB54DE0DE2", "target": "Cada golpe e cada estocada ensinam alguma coisa. Relembre esses movimentos e pense no que fez para reconhecer e corrigir as falhas na sua técnica." },
     { "gameKey": "quest/002/ClsGla021_00286#TEXT_CLSGLA021_00286_MYLLA_000_12", "hash": "FBD093A966CCB2AA", "target": "Volte a treinar comigo quando o cabo da espada se ajustar tão bem à sua mão que você não se imagine segurando outra coisa. Até lá, <split(<string(gstr1)>, ,1)>." },
-    { "gameKey": "quest/002/ClsGla021_00286#TEXT_CLSGLA021_00286_SYSTEM_000_15", "hash": "A1D58FE001925715", "target": "A próxima missão de Gladiator estará disponível com Mylla ao atingir o nível 5." }
+    { "gameKey": "quest/002/ClsGla021_00286#TEXT_CLSGLA021_00286_SYSTEM_000_15", "hash": "A1D58FE001925715", "target": "A próxima missão de gladiador estará disponível com Mylla ao atingir o nível 5." }
   ]
 }

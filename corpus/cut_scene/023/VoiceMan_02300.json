@@ -99,7 +99,7 @@
     { "gameKey": "cut_scene/023/VoiceMan_02300#TEXT_VOICEMAN_02300_700130_KANESENNA", "hash": "7AD7B132CB48B10F", "target": "Um vento ruim sopra pela floresta." },
     { "gameKey": "cut_scene/023/VoiceMan_02300#TEXT_VOICEMAN_02300_700140_KANESENNA", "hash": "8D7E40751422E8B0", "target": "E não é apenas a Mata dos Doze que estremece com a chegada dele─todas as terras de Eorzea tremem em temerosa expectativa. Tenha cuidado." },
     { "gameKey": "cut_scene/023/VoiceMan_02300#TEXT_VOICEMAN_02300_800010_RAMUH", "hash": "BE63027A7B2AF39B", "target": "Vossa aura vos trai, <if(gnum4,serva,servo)> de Hydaelyn." },
-    { "gameKey": "cut_scene/023/VoiceMan_02300#TEXT_VOICEMAN_02300_800020_RAMUH", "hash": "EAB21CB72DC1206A", "target": "Sois <if(gnum4,a Portadora,o Portador)> da Luz... flagelo de Ifrit, Titan, Garuda e Leviatã." },
+    { "gameKey": "cut_scene/023/VoiceMan_02300#TEXT_VOICEMAN_02300_800020_RAMUH", "hash": "EAB21CB72DC1206A", "target": "Sois <if(gnum4,a Portadora,o Portador)> da Luz... flagelo de Ifrit, Titã, Garuda e Leviatã." },
     { "gameKey": "cut_scene/023/VoiceMan_02300#TEXT_VOICEMAN_02300_800030_RAMUH", "hash": "6EDC1B323493A36E", "target": "Sou Ramuh, guardião dos filhos da floresta." },
     { "gameKey": "cut_scene/023/VoiceMan_02300#TEXT_VOICEMAN_02300_800040_RAMUH", "hash": "072D07BA8F15DD1C", "target": "Pisais em solo sagrado, <if(gnum4,Portadora,Portador)> da Luz. Com que direito o homem invade este santuário dos Sylph?" },
     { "gameKey": "cut_scene/023/VoiceMan_02300#TEXT_VOICEMAN_02300_800050_RAMUH", "hash": "EEA35D837722A1BD", "target": "Os gridanianos oferecem paz? As palavras deles nascem do delírio─e vossa oferta é um insulto." },

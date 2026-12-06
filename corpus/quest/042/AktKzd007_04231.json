@@ -18,7 +18,7 @@
     { "gameKey": "quest/042/AktKzd007_04231#TEXT_AKTKZD007_04231_Q2_000_100", "hash": "BB10C090EF99E954", "target": "O que você vai dizer?" },
     { "gameKey": "quest/042/AktKzd007_04231#TEXT_AKTKZD007_04231_A2_000_101", "hash": "741C8B3B169BEE97", "target": "Vai aquecer você num instante." },
     { "gameKey": "quest/042/AktKzd007_04231#TEXT_AKTKZD007_04231_A2_000_102", "hash": "D6ECCCD4A1AC33F0", "target": "É uma receita de terras frias. Talvez você goste." },
-    { "gameKey": "quest/042/AktKzd007_04231#TEXT_AKTKZD007_04231_MALLIUS_000_011", "hash": "4B711B383AE53A08", "target": "Ah, chega. Você é o quê, <if(gnum4,uma vendedora,um vendedor)> de dois gils? Vou aceitar essa maldita coisa se isso fizer você calar a boca." },
+    { "gameKey": "quest/042/AktKzd007_04231#TEXT_AKTKZD007_04231_MALLIUS_000_011", "hash": "4B711B383AE53A08", "target": "Ah, chega. Você é o quê, <if(gnum4,uma vendedora,um vendedor)> de dois gil? Vou aceitar essa maldita coisa se isso fizer você calar a boca." },
     { "gameKey": "quest/042/AktKzd007_04231#TEXT_AKTKZD007_04231_MALLIUS_000_012", "hash": "A70618FA4B4DC4D0", "target": "Ah. Nossa, é bom, não é? E tão quentinho..." },
     { "gameKey": "quest/042/AktKzd007_04231#TEXT_AKTKZD007_04231_MALLIUS_000_013", "hash": "FE7F822C8BF191C7", "target": "Está olhando o quê, diabos? Já tenho comida, agora suma. O quê, acha que vou fugir com a tigela? Não estou <italic(1)>tão<italic(0)> mal a ponto de roubar. Posso devolver pra cozinheira sozinho." },
     { "gameKey": "quest/042/AktKzd007_04231#TEXT_AKTKZD007_04231_MALLIUS_100_013", "hash": "1BA91154D8B96E99", "target": "Eu já disse que vou devolver a tigela depois, não disse? Só quero garantir que não sobre nem uma gota... Isso é bom." },

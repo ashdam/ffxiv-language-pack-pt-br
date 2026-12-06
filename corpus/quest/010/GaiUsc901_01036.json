@@ -89,7 +89,7 @@
     { "gameKey": "quest/010/GaiUsc901_01036#TEXT_GAIUSC901_01036_ADALBERT_000_400", "hash": "D883847DBD827CEE", "target": "Vá agora, <split(<string(gstr1)>, ,1)>, e nos traga a cabeça de Rhitahtyn! Que Rhalgr lhe dê força!" },
     { "gameKey": "quest/010/GaiUsc901_01036#TEXT_GAIUSC901_01036_TODO_000_150", "hash": "395439E37C346D9D", "target": "(Chegar ao portão mais interno. Libera o acesso ao posto avançado imperial)" },
     { "gameKey": "quest/010/GaiUsc901_01036#TEXT_GAIUSC901_01036_RHITAHTYN_000_500", "hash": "879C61CBCFB7DBDE", "target": "Parece que temos convidados inesperados." },
-    { "gameKey": "quest/010/GaiUsc901_01036#TEXT_GAIUSC901_01036_RHITAHTYN_000_501", "hash": "1CC3A1BF4E73201F", "target": "Ora, onde já vi você antes? Ah, mas é claro... <if(gnum4,a mulher,o homem)> que derrotou o poderoso Titan." },
+    { "gameKey": "quest/010/GaiUsc901_01036#TEXT_GAIUSC901_01036_RHITAHTYN_000_501", "hash": "1CC3A1BF4E73201F", "target": "Ora, onde já vi você antes? Ah, mas é claro... <if(gnum4,a mulher,o homem)> que derrotou o poderoso Titã." },
     { "gameKey": "quest/010/GaiUsc901_01036#TEXT_GAIUSC901_01036_IMPERIALCENTURION_000_502", "hash": "4D2666CC7167A26B", "target": "<if(gnum4,Esta é a matadora,Este é o matador)> de eikons!?" },
     { "gameKey": "quest/010/GaiUsc901_01036#TEXT_GAIUSC901_01036_RHITAHTYN_000_503", "hash": "DCA5D602D2F7220A", "target": "Entendo. A confusão lá fora não passa de uma distração." },
     { "gameKey": "quest/010/GaiUsc901_01036#TEXT_GAIUSC901_01036_RHITAHTYN_000_504", "hash": "333C53C1009D179E", "target": "Deixe-me adivinhar. Você espera me eliminar para enfraquecer a guarnição de Occidens." },
