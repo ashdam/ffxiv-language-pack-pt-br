@@ -57,9 +57,9 @@
     { "gameKey": "ClassJob#18.0", "hash": "2F45C59FE266A7A4", "target": "pescador" },
     { "gameKey": "ClassJob#18.1", "hash": "33AE2EE5C826F203", "target": "FSH" },
     { "gameKey": "ClassJob#18.30", "hash": "827A6DFB8F204A19", "target": "Pescador" },
-    { "gameKey": "ClassJob#19.0", "hash": "F7D8E7C03DBF8BDA", "target": "paladino" },
+    { "gameKey": "ClassJob#19.0", "hash": "F7D8E7C03DBF8BDA", "target": "cavaleiro" },
     { "gameKey": "ClassJob#19.1", "hash": "16E1752785B9704D", "target": "PLD" },
-    { "gameKey": "ClassJob#19.30", "hash": "99E76929F049BAA1", "target": "Paladino" },
+    { "gameKey": "ClassJob#19.30", "hash": "99E76929F049BAA1", "target": "Cavaleiro" },
     { "gameKey": "ClassJob#20.0", "hash": "BCEBD750ADB87B5D", "target": "monge" },
     { "gameKey": "ClassJob#20.1", "hash": "AFDCA5227CFF26EA", "target": "MNK" },
     { "gameKey": "ClassJob#20.30", "hash": "8151FDF72144D300", "target": "Monge" },
@@ -129,8 +129,8 @@
     { "gameKey": "ClassJob#42.0", "hash": "870BBE84C48A6357", "target": "pictomante" },
     { "gameKey": "ClassJob#42.1", "hash": "70536806F0214840", "target": "PCT" },
     { "gameKey": "ClassJob#42.30", "hash": "0C956615AB9AA189", "target": "Pictomante" },
-    { "gameKey": "ClassJob#43.0", "hash": "A223758603E9391B", "target": "domador de feras" },
+    { "gameKey": "ClassJob#43.0", "hash": "A223758603E9391B", "target": "mestre das feras" },
     { "gameKey": "ClassJob#43.1", "hash": "F67131C594AC6B3C", "target": "BST" },
-    { "gameKey": "ClassJob#43.30", "hash": "AC436881FC101A3A", "target": "Domador de feras" }
+    { "gameKey": "ClassJob#43.30", "hash": "AC436881FC101A3A", "target": "Mestre das feras" }
   ]
 }

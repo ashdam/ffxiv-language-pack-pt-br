@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/023/HeaVng102_02357#TEXT_HEAVNG102_02357_SEQ_00", "hash": "996E33343F7D8432", "target": "Alphinaud está ansioso para se juntar a Cid e aos outros." },
-    { "gameKey": "quest/023/HeaVng102_02357#TEXT_HEAVNG102_02357_SEQ_01", "hash": "11D3BF48FD80D435", "target": "Alphinaud informa que a equipe Omega se reúne na área de pouso de aeronaves. Vá encontrar Cid e os outros sem demora." },
+    { "gameKey": "quest/023/HeaVng102_02357#TEXT_HEAVNG102_02357_SEQ_01", "hash": "11D3BF48FD80D435", "target": "Alphinaud informa que a equipe Ômega se reúne na área de pouso de aeronaves. Vá encontrar Cid e os outros sem demora." },
     { "gameKey": "quest/023/HeaVng102_02357#TEXT_HEAVNG102_02357_SEQ_02", "hash": "BE5E2AE535879AD0", "target": "Cid quer seguir direto a Carteneau, mas Alphinaud pede algumas horas para confirmar a situação na Mortalha Leste. Cid aceita e se oferece para levar os demais a Mor Dhona. Fale com Hida no portão da área de pouso quando puder embarcar na <italic(1)>Enterprise Excelsior<italic(0)>." },
     { "gameKey": "quest/023/HeaVng102_02357#TEXT_HEAVNG102_02357_SEQ_03", "hash": "034491812ED2B067", "target": "Após um voo curto, vocês pousam perto das muralhas do Pedágio do Espectro. Fale com Cid antes de entrar." },
     { "gameKey": "quest/023/HeaVng102_02357#TEXT_HEAVNG102_02357_SEQ_04", "hash": "5848ECB1650A5604", "target": "Cid se desculpa por ter pousado fora do povoado e sugere irem às Pedras Nascentes. Talvez seja um bom lugar para conversar com Nero e conhecer melhor esse aliado inesperado..." },
@@ -44,7 +44,7 @@
     { "gameKey": "quest/023/HeaVng102_02357#TEXT_HEAVNG102_02357_TATARU_000_052", "hash": "2A0C82509D830EB7", "target": "Não está dizendo só por dizer!? Não imagina como isso importa! Fazer algo digno de <if(gnum4,nossa Guerreira,nosso Guerreiro)> da Luz é... Bem, faz toda a prática valer a pena." },
     { "gameKey": "quest/023/HeaVng102_02357#TEXT_HEAVNG102_02357_TATARU_000_053", "hash": "E798EA250F2EE8DE", "target": "Também costurei um amuleto de pérola de sangue pra... sabe... trazer você de volta pra casa. Que sempre proteja você." },
     { "gameKey": "quest/023/HeaVng102_02357#TEXT_HEAVNG102_02357_ALISAIE_000_030", "hash": "25F47FE79EBBCAC8", "target": "Um foi criado para capturar Bahamut, o outro para superá-lo... Qual será mais forte?" },
-    { "gameKey": "quest/023/HeaVng102_02357#TEXT_HEAVNG102_02357_CID_000_035", "hash": "43EB3661CA9DFC0F", "target": "Precisamos de cuidado. As armas ambulantes de Allag foram feitas para subjugar primordiais, mas homens como Gaius sempre as usarão contra a humanidade. Cabe a nós impedir que Omega vire arma de guerra. Nas mãos erradas, seria...<br>Seria um desastre." },
+    { "gameKey": "quest/023/HeaVng102_02357#TEXT_HEAVNG102_02357_CID_000_035", "hash": "43EB3661CA9DFC0F", "target": "Precisamos de cuidado. As armas ambulantes de Allag foram feitas para subjugar primordiais, mas homens como Gaius sempre as usarão contra a humanidade. Cabe a nós impedir que Ômega vire arma de guerra. Nas mãos erradas, seria...<br>Seria um desastre." },
     { "gameKey": "quest/023/HeaVng102_02357#TEXT_HEAVNG102_02357_YUGIRI_000_040", "hash": "796F0311CBDC37BE", "target": "Não tema. Vigiarei de perto nosso novo <italic(1)>aliado<italic(0)>." },
     { "gameKey": "quest/023/HeaVng102_02357#TEXT_HEAVNG102_02357_TATARU_000_045", "hash": "50152BDDC51BDA7C", "target": "Sei que Nero é hóspede, mas nossa história com o Império não é lá feliz. Então pergunto: ofereço chá?" }
   ]

@@ -22,7 +22,7 @@
     { "gameKey": "BannerObtainHintType#18", "hash": "644AEB2EEFE0974C", "target": "Obtido ao avançar nas missões de minerador." },
     { "gameKey": "BannerObtainHintType#19", "hash": "FEDBE6ABB1570BCD", "target": "Obtido ao progredir nas missões de botânico." },
     { "gameKey": "BannerObtainHintType#20", "hash": "25FEE30D0DC71F49", "target": "Obtido ao avançar nas missões de pescador." },
-    { "gameKey": "BannerObtainHintType#21", "hash": "378A1899081B4D34", "target": "Obtido ao avançar nas missões de paladino." },
+    { "gameKey": "BannerObtainHintType#21", "hash": "378A1899081B4D34", "target": "Obtido ao avançar nas missões de cavaleiro." },
     { "gameKey": "BannerObtainHintType#22", "hash": "641E192665316979", "target": "Obtido ao avançar nas missões de guerreiro." },
     { "gameKey": "BannerObtainHintType#23", "hash": "E5812974CAFBA746", "target": "Obtido ao avançar nas missões de cavaleiro das trevas." },
     { "gameKey": "BannerObtainHintType#24", "hash": "32CEE323AA7D7C70", "target": "Obtido ao avançar nas missões de pistolâmina." },
@@ -122,6 +122,6 @@
     { "gameKey": "BannerObtainHintType#123", "hash": "71616FB761136D6B", "target": "Obtido ao concluir o raide de aliança caótico correspondente de Shadowbringers." },
     { "gameKey": "BannerObtainHintType#124", "hash": "41111047A4F0CB6F", "target": "Obtido ao concluir o raide de aliança caótico correspondente de Endwalker." },
     { "gameKey": "BannerObtainHintType#125", "hash": "745C460AA3F3A2E0", "target": "Obtido ao concluir o raide de aliança caótico correspondente de Dawntrail." },
-    { "gameKey": "BannerObtainHintType#126", "hash": "330DE3B11F5ACBF3", "target": "Obtido ao progredir nas missões de domador de feras." }
+    { "gameKey": "BannerObtainHintType#126", "hash": "330DE3B11F5ACBF3", "target": "Obtido ao progredir nas missões de mestre das feras." }
   ]
 }

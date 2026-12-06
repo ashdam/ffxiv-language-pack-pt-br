@@ -22,7 +22,7 @@
     { "gameKey": "QuestRedoChapterUICategory#18", "hash": "0FF781F6051343E3", "target": "Minerador" },
     { "gameKey": "QuestRedoChapterUICategory#19", "hash": "8F0C4404D2545CCF", "target": "Botânico" },
     { "gameKey": "QuestRedoChapterUICategory#20", "hash": "828C40DB38FDCE85", "target": "Pescador" },
-    { "gameKey": "QuestRedoChapterUICategory#21", "hash": "14056AFCCDE9450A", "target": "Gladiador / paladino" },
+    { "gameKey": "QuestRedoChapterUICategory#21", "hash": "14056AFCCDE9450A", "target": "Gladiador / cavaleiro" },
     { "gameKey": "QuestRedoChapterUICategory#22", "hash": "8B63AD4D9FE13C86", "target": "Saqueador / guerreiro" },
     { "gameKey": "QuestRedoChapterUICategory#23", "hash": "263C13B382A4C023", "target": "Conjurador / mago branco" },
     { "gameKey": "QuestRedoChapterUICategory#24", "hash": "FDA68F9153A71907", "target": "Arcanista / invocador" },
@@ -60,6 +60,6 @@
     { "gameKey": "QuestRedoChapterUICategory#57", "hash": "AD6FD2BF6ADAB1E9", "target": "Missões de coletores" },
     { "gameKey": "QuestRedoChapterUICategory#58", "hash": "01917343ABA606D3", "target": "Prólogos das missões de artesãos e coletores" },
     { "gameKey": "QuestRedoChapterUICategory#59", "hash": "B83D820CFBC632C5", "target": "Missões finais de artesãos e coletores" },
-    { "gameKey": "QuestRedoChapterUICategory#60", "hash": "9CD96358C1F1E34E", "target": "Domador de feras (job limitado)" }
+    { "gameKey": "QuestRedoChapterUICategory#60", "hash": "9CD96358C1F1E34E", "target": "Mestre das feras (job limitado)" }
   ]
 }

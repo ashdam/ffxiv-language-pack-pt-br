@@ -28,7 +28,7 @@
     { "gameKey": "TofuObject#24", "hash": "75ECECDF0EF93D4C", "target": "Taumaturgo" },
     { "gameKey": "TofuObject#25", "hash": "232EB8BC08C6454E", "target": "Arcanista" },
     { "gameKey": "TofuObject#26", "hash": "4A99A079A964E25B", "target": "Ladino" },
-    { "gameKey": "TofuObject#27", "hash": "043A4D82909A99B6", "target": "Paladino" },
+    { "gameKey": "TofuObject#27", "hash": "043A4D82909A99B6", "target": "Cavaleiro" },
     { "gameKey": "TofuObject#28", "hash": "C01D9D033A312BE0", "target": "Monge" },
     { "gameKey": "TofuObject#29", "hash": "38343D276774DDB6", "target": "Guerreiro" },
     { "gameKey": "TofuObject#30", "hash": "DF0CC7D6C6DDC9E6", "target": "Cavaleiro-dragão" },
@@ -134,6 +134,6 @@
     { "gameKey": "TofuObject#138", "hash": "387CA79CDB5A8D60", "target": "Triângulo destacado" },
     { "gameKey": "TofuObject#139", "hash": "7358846703EB61B1", "target": "Girar no sentido horário" },
     { "gameKey": "TofuObject#140", "hash": "129627959AC0B632", "target": "Girar no sentido anti-horário" },
-    { "gameKey": "TofuObject#141", "hash": "4F889DB4BBAF421B", "target": "Domador de feras" }
+    { "gameKey": "TofuObject#141", "hash": "4F889DB4BBAF421B", "target": "Mestre das feras" }
   ]
 }

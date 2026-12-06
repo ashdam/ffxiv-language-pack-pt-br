@@ -41,7 +41,7 @@
     { "gameKey": "cut_scene/030/VoiceMan_03006#TEXT_VOICEMAN_03006_300010_TATARU", "hash": "11EB560C5D1C6A93", "target": "Y'shtola! Que alegria ter você de volta!" },
     { "gameKey": "cut_scene/030/VoiceMan_03006#TEXT_VOICEMAN_03006_300020_YSHTOLA", "hash": "33D8C4ABBDF6BD13", "target": "Tataru..." },
     { "gameKey": "cut_scene/030/VoiceMan_03006#TEXT_VOICEMAN_03006_300030_TATARU", "hash": "C0F709E29F31DC50", "target": "Buááá! Buááá!" },
-    { "gameKey": "cut_scene/030/VoiceMan_03006#TEXT_VOICEMAN_03006_300040_YSHTOLA", "hash": "2FC689C8E0AFABAD", "target": "Vocês estão a salvo... Graças aos Doze." },
+    { "gameKey": "cut_scene/030/VoiceMan_03006#TEXT_VOICEMAN_03006_300040_YSHTOLA", "hash": "2FC689C8E0AFABAD", "target": "Você está a salvo... Graças aos Doze." },
     { "gameKey": "cut_scene/030/VoiceMan_03006#TEXT_VOICEMAN_03006_300050_YSHTOLA", "hash": "88512316FEE01BC1", "target": "Algo mudou em você, Alphinaud. Ou será que a mudança foi em mim? Pareço sentir o éter ao redor com mais clareza que antes." },
     { "gameKey": "cut_scene/030/VoiceMan_03006#TEXT_VOICEMAN_03006_300060_ALPHINAUD", "hash": "032CD7D4CFAA5579", "target": "Fico feliz em vê-la bem de novo. Sente-se forte o bastante para conversar?" },
     { "gameKey": "cut_scene/030/VoiceMan_03006#TEXT_VOICEMAN_03006_300070_YSHTOLA", "hash": "EC2E8F54388E893E", "target": "Não se preocupe. Estou bem o suficiente." },
@@ -75,7 +75,7 @@
     { "gameKey": "cut_scene/030/VoiceMan_03006#TEXT_VOICEMAN_03006_500070_ALPHINAUD", "hash": "6CFC40BCE5C632F6", "target": "Ahem. Neto, com o perdão da senhora. Conheceu meu avô, minha senhora?" },
     { "gameKey": "cut_scene/030/VoiceMan_03006#TEXT_VOICEMAN_03006_500080_MATOYA", "hash": "73131867AF601C7D", "target": "...Se conheci? Vivíamos brigando! Feito cães raivosos! Seu avô era um teimoso dos infernos. Mas com ele por perto nunca havia tédio, isso admito. Quanto a você, garoto, te conheço desde que era um bebê rosado mamando no peito." },
     { "gameKey": "cut_scene/030/VoiceMan_03006#TEXT_VOICEMAN_03006_500090_ALPHINAUD", "hash": "D398EC16DBD17360", "target": "E minha irmã também, imagino. Devo dizer que é uma honra reencontrá-la, minha senhora." },
-    { "gameKey": "cut_scene/030/VoiceMan_03006#TEXT_VOICEMAN_03006_500100_MATOYA", "hash": "FDFA7214031D6626", "target": "Poupe-me das gentilezas vazias, garoto. Aposto meus dentes bons que restam que não vieram a um canto esquecido de Eorzea cortejar uma velha enrugada. Agora desembucha, o que precisam de mim?" },
+    { "gameKey": "cut_scene/030/VoiceMan_03006#TEXT_VOICEMAN_03006_500100_MATOYA", "hash": "FDFA7214031D6626", "target": "Poupe-me das gentilezas vazias, garoto. Aposto os dentes bons que me restam como não vieram a um canto esquecido de Eorzea cortejar uma velha enrugada. Agora desembucha, o que precisam de mim?" },
     { "gameKey": "cut_scene/030/VoiceMan_03006#TEXT_VOICEMAN_03006_500110_MATOYA", "hash": "429D8FD9B276B50C", "target": "Azys Lla... Nunca pensei que ouviria esse nome de novo..." },
     { "gameKey": "cut_scene/030/VoiceMan_03006#TEXT_VOICEMAN_03006_500120_YSHTOLA", "hash": "B93687529CAEC782", "target": "A senhora conhece?" },
     { "gameKey": "cut_scene/030/VoiceMan_03006#TEXT_VOICEMAN_03006_500130_MATOYA", "hash": "1B9AA36D222098B5", "target": "Tanto quanto se pode conhecer lendo velhos livros mofados. Os alaganos fizeram a ilha flutuar pouco antes de seu império cair. O velho Louisoix e eu falávamos muito dela." },
@@ -111,7 +111,7 @@
     { "gameKey": "cut_scene/030/VoiceMan_03006#TEXT_VOICEMAN_03006_700100_ALPHINAUD", "hash": "263903246ABAD636", "target": "Ele absorve éter desde que os grandes dragões existem! É uma verdadeira fonte de energia!" },
     { "gameKey": "cut_scene/030/VoiceMan_03006#TEXT_VOICEMAN_03006_700110_MATOYA", "hash": "81D1268C35CB9B7D", "target": "Hum, talvez sirva. Mas é possível usar essa energia à vontade?" },
     { "gameKey": "cut_scene/030/VoiceMan_03006#TEXT_VOICEMAN_03006_700120_ALPHINAUD", "hash": "919EA962FEBAFFF2", "target": "Creio que sim, com a ajuda do Cavaleiro-Dragão Azul de Ishgard." },
-    { "gameKey": "cut_scene/030/VoiceMan_03006#TEXT_VOICEMAN_03006_700130_YSHTOLA", "hash": "8E5232EA233F2BBA", "target": "Então está decidido. Vamos voltar à Santa Sé imediatamente." },
+    { "gameKey": "cut_scene/030/VoiceMan_03006#TEXT_VOICEMAN_03006_700130_YSHTOLA", "hash": "8E5232EA233F2BBA", "target": "Então está decidido. Vamos voltar a Ishgard imediatamente." },
     { "gameKey": "cut_scene/030/VoiceMan_03006#TEXT_VOICEMAN_03006_700140_MATOYA", "hash": "C6A495C45CA99343", "target": "Shtola, espere." },
     { "gameKey": "cut_scene/030/VoiceMan_03006#TEXT_VOICEMAN_03006_700150_MATOYA", "hash": "30BF16FD95F89CB9", "target": "Quando a luz se apagou dos seus olhos?" },
     { "gameKey": "cut_scene/030/VoiceMan_03006#TEXT_VOICEMAN_03006_700160_YSHTOLA", "hash": "902AE4BE57BFD275", "target": "Devia imaginar que a senhora notaria. Está assim desde que voltei da Corrente Vital. Provavelmente uma sequela da magia de teletransporte que invoquei." },
@@ -131,7 +131,7 @@
     { "gameKey": "cut_scene/030/VoiceMan_03006#TEXT_VOICEMAN_03006_800090_URIANGER", "hash": "FD3AD97823213FF4", "target": "Louvados sejam os Doze, ainda não partistes!" },
     { "gameKey": "cut_scene/030/VoiceMan_03006#TEXT_VOICEMAN_03006_800100_URIANGER", "hash": "92E9DDFB654725BC", "target": "Atravessei areia e neve para vos entregar esta dádiva." },
     { "gameKey": "cut_scene/030/VoiceMan_03006#TEXT_VOICEMAN_03006_800110_YSHTOLA", "hash": "10C7D67D2735C91C", "target": "Auracita branca... Mas de onde veio?" },
-    { "gameKey": "cut_scene/030/VoiceMan_03006#TEXT_VOICEMAN_03006_800120_URIANGER", "hash": "FABCE3E626742D82", "target": "Para meu espanto, estava oculta entre os últimos pertences de Moenbryda. Por puro acaso, ou providência, meus olhos a encontraram. Que ninguém diga que minha falecida amiga jamais pecou por falta de previsão." },
+    { "gameKey": "cut_scene/030/VoiceMan_03006#TEXT_VOICEMAN_03006_800120_URIANGER", "hash": "FABCE3E626742D82", "target": "Para meu espanto, estava oculta entre os últimos pertences de Moenbryda. Por puro acaso, ou providência, meus olhos a encontraram. Que ninguém diga que minha falecida amiga alguma vez pecou por falta de previsão." },
     { "gameKey": "cut_scene/030/VoiceMan_03006#TEXT_VOICEMAN_03006_800130_URIANGER", "hash": "445ACA556275DB5C", "target": "No lugar aonde ides, servos das Trevas vos espreitam. Peço que me deis vossa palavra de que os abatereis e vingareis nossa companheira caída." }
   ]
 }

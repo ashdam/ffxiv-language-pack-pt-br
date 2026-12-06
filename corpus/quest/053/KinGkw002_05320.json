@@ -27,7 +27,7 @@
     { "gameKey": "quest/053/KinGkw002_05320#TEXT_KINGKW002_05320_DODOKKULI_300_018", "hash": "92D820A70F368173", "target": "Quando reunir arcanita suficiente, entregue tudo a mim, por favor." },
     { "gameKey": "quest/053/KinGkw002_05320#TEXT_KINGKW002_05320_GEROLT_000_020", "hash": "CAABDFDD67674590", "target": "Aquela harpia e seus capangas acham que podem levar todos os metais e minerais desta pedra!? Não enquanto eu estiver aqui. Vou usar até o último pedaço!" },
     { "gameKey": "quest/053/KinGkw002_05320#TEXT_KINGKW002_05320_LYDIRCEIL_000_025", "hash": "993047DF58654842", "target": "Quando tiver três unidades de arcanita, passe elas pro Dodokkuli. Ele vai cuidar do trabalho pesado que nosso ferreiro genial não tá a fim de fazer..." },
-    { "gameKey": "quest/053/KinGkw002_05320#TEXT_KINGKW002_05320_SYSTEM_000_030", "hash": "BB18581BD175F7B9", "target": "A arcanita pode ser obtida com Ermina na Vila Fantasma." },
+    { "gameKey": "quest/053/KinGkw002_05320#TEXT_KINGKW002_05320_SYSTEM_000_030", "hash": "BB18581BD175F7B9", "target": "A arcanita pode ser obtida com Ermina no Vilarejo Fantasma." },
     { "gameKey": "quest/053/KinGkw002_05320#TEXT_KINGKW002_05320_DODOKKULI_000_035", "hash": "9CFB5FF886B0A75D", "target": "Estou pronto para começar a qualquer momento. Fale comigo quando tiver a arcanita necessária." },
     { "gameKey": "quest/053/KinGkw002_05320#TEXT_KINGKW002_05320_DODOKKULI_000_200", "hash": "6ADC97724306C513", "target": "Aí está você. Posso supor que conseguiu arcanita suficiente?" },
     { "gameKey": "quest/053/KinGkw002_05320#TEXT_KINGKW002_05320_DODOKKULI_000_201", "hash": "9288CA7E1A81508E", "target": "Maravilha! Vou preparar o minério antes de passar o comando ao próprio Gerolt." },
@@ -48,6 +48,6 @@
     { "gameKey": "quest/053/KinGkw002_05320#TEXT_KINGKW002_05320_ARCHIVE_000_216", "hash": "73770C856CC4E6D9", "target": "Não serve? Esse pequeno detalhe deve ter ficado preso atrás do selo. Acho que terei de me contentar em cortar um ou dois legumes..." },
     { "gameKey": "quest/053/KinGkw002_05320#TEXT_KINGKW002_05320_GEROLT_000_217", "hash": "B335D2884B580786", "target": "Bom, acho que tá na hora de comemorar um trabalho bem feito pra caramba. É melhor buscar o resto do rum no navio!" },
     { "gameKey": "quest/053/KinGkw002_05320#TEXT_KINGKW002_05320_GEROLT_000_218", "hash": "4B1977F3E06BB3E2", "target": "Antes de eu ficar bêbado de cair, vou lembrar você: com as ferramentas imbuídas, não vou precisar de mais demiatma, mesmo que queira aprimorar outra arma. Só precisa reunir arcanita." },
-    { "gameKey": "quest/053/KinGkw002_05320#TEXT_KINGKW002_05320_SYSTEM_000_219", "hash": "7F30CDAA76CE7807", "target": "Agora, armas fantasmas de outras profissões podem ser obtidas em troca da arcanita necessária com Dodokkuli na Vila Fantasma." }
+    { "gameKey": "quest/053/KinGkw002_05320#TEXT_KINGKW002_05320_SYSTEM_000_219", "hash": "7F30CDAA76CE7807", "target": "Agora, armas fantasmas de outras profissões podem ser obtidas em troca da arcanita necessária com Dodokkuli no Vilarejo Fantasma." }
   ]
 }

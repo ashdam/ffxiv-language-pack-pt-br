@@ -36,7 +36,7 @@
     { "gameKey": "ItemUICategory#32", "hash": "4E070AC2521D01C3", "target": "Ferramenta principal de pescador" },
     { "gameKey": "ItemUICategory#33", "hash": "FD09EEE73CCC6467", "target": "Material de pesca" },
     { "gameKey": "ItemUICategory#34", "hash": "5EEC6A701668EC43", "target": "Cabeça" },
-    { "gameKey": "ItemUICategory#35", "hash": "47EB66279C45DED3", "target": "Tronco" },
+    { "gameKey": "ItemUICategory#35", "hash": "47EB66279C45DED3", "target": "Corpo" },
     { "gameKey": "ItemUICategory#36", "hash": "CF54C92654DE73FC", "target": "Pernas" },
     { "gameKey": "ItemUICategory#37", "hash": "DF9DDD57B6553DFE", "target": "Mãos" },
     { "gameKey": "ItemUICategory#38", "hash": "5C4BA47FEBC67DBE", "target": "Pés" },
@@ -114,6 +114,6 @@
     { "gameKey": "ItemUICategory#110", "hash": "6571FD6E8D028D2E", "target": "Arma de víbora" },
     { "gameKey": "ItemUICategory#111", "hash": "634851E5D91BA726", "target": "Arma de pictomante" },
     { "gameKey": "ItemUICategory#112", "hash": "64E2E43F020A3ED0", "target": "Trajes" },
-    { "gameKey": "ItemUICategory#113", "hash": "28EAC8D96C15FEF8", "target": "Arma de domador de feras" }
+    { "gameKey": "ItemUICategory#113", "hash": "28EAC8D96C15FEF8", "target": "Arma de mestre das feras" }
   ]
 }
