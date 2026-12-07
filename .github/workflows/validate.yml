@@ -4,18 +4,27 @@ on:
     types: [opened, synchronize, reopened, ready_for_review]
   workflow_dispatch:
     inputs:
+      fork-pr:
+        description: "Fork pull request number. Leave empty to validate the selected branch."
+        type: string
+        default: ""
       rules:
-        description: "Comma-separated rules. Empty uses the CI rule list."
+        description: "Comma-separated rules for branch validation. Empty uses the CI rule list."
         required: false
         type: string
         default: ""
 permissions: {}
 jobs:
-  validate:
+  validate-pack:
+    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository
     uses: ashdam/ffxiv-language-pack-ci/.github/workflows/validate.yml@main
     with:
       rules: ${{ inputs.rules || '' }}
+      fork-pr: ${{ inputs.fork-pr || '' }}
+      publish-status: true
     permissions:
       contents: read
       pull-requests: write
-    secrets: inherit
+      statuses: write
+    secrets:
+      LOCALIZATION_READER_PRIVATE_KEY: ${{ secrets.LOCALIZATION_READER_PRIVATE_KEY }}
