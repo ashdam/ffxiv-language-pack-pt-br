@@ -157,7 +157,7 @@
     {"en":"aurochs","pt-br":""},
     {"en":"auspice","pt-br":""},
     {"en":"axolotl","pt-br":""},
-    {"en":"bandersnatch","pt-br":""},
+    {"en":"bandersnatch","pt-br":"babassurra","plural":"babassurras"},
     {"en":"ailouros","pt-br":""},
     {"en":"gigantipede","pt-br":"gigantípede","note":"The FFVII creature or construct name in the assigned typing bank. Keep complete XIV enemy labels separate."},
     {"en":"aigokeros","pt-br":""},
@@ -214,7 +214,7 @@
     {"en":"petalodus","pt-br":""},
     {"en":"phanopsyche","pt-br":""},
     {"en":"phurble","pt-br":""},
-    {"en":"piscodemon","pt-br":""},
+    {"en":"piscodemon","pt-br":"demônio psíquico","plural":"demônios psíquicos"},
     {"en":"poroggo","pt-br":""},
     {"en":"psammead","pt-br":""},
     {"en":"pteranodon","pt-br":""},
@@ -242,7 +242,7 @@
     {"en":"welkinix","pt-br":""},
     {"en":"wivre","pt-br":""},
     {"en":"woolback","pt-br":""},
-    {"en":"wyvern","pt-br":""},
+    {"en":"wyvern","pt-br":"serpe","plural":"serpes"},
     {"en":"yakow","pt-br":""},
     {"en":"yarzon","pt-br":""},
     {"en":"yeheheceyaa","pt-br":""},
@@ -305,7 +305,7 @@
     {"en":"hapalit","pt-br":""},
     {"en":"harpuia","pt-br":""},
     {"en":"harpy","pt-br":""},
-    {"en":"hellhound","pt-br":""},
+    {"en":"hellhound","pt-br":"cão infernal","plural":"cães infernais"},
     {"en":"hemitheos","pt-br":""},
     {"en":"herensugue","pt-br":""},
     {"en":"hropken","pt-br":""},
@@ -336,7 +336,7 @@
     {"en":"nurikabe","pt-br":""},
     {"en":"nymphe","pt-br":""},
     {"en":"ocelot","pt-br":""},
-    {"en":"ochu","pt-br":""},
+    {"en":"ochu","pt-br":"ochu","plural":"ochus"},
     {"en":"odqan","pt-br":""},
     {"en":"ogama","pt-br":""},
     {"en":"oglop","pt-br":""},
@@ -468,7 +468,7 @@
     {"en":"egi","pt-br":"egi","plural":"egis","note":"Summoned creature. Preserve complete names such as Ifrit-Egi."},
     {"en":"nanka","pt-br":"nanka","plural":"nankas","variants":["nankazinho"],"note":"Opaque creature family in prose. Nankazinho is an affectionate diminutive. Keep complete untranslated enemy labels separate."},
     {"en":"colibri","pt-br":"colibri","plural":"colibris","note":"Generic bird family in prose. Keep complete untranslated enemy labels and their source plural separate."},
-    {"en":"ghast","pt-br":"ghast","plural":"ghasts"},
+    {"en":"ghast","pt-br":"morto-vivo","plural":"mortos-vivos"},
     {"en":"raincatcher","pt-br":"colhe-chuva","plural":"colhe-chuvas","note":"Giant nectar flower in prose. Keep Raincatcher Gully as its approved place name and review regional enemy descriptors separately."},
     {"en":"will-o'-the-wisp","pt-br":"fogo-fátuo","variants":["fogos-fátuos"],"note":"Use for the generic creature, including short wisp references. Review complete labels separately."},
     {"en":"torama","pt-br":"torama","plural":"toramas"},
@@ -669,5 +669,5 @@
     {"en":"parthenope","pt-br":"partênope","plural":"partênopes","note":"Keep the creature-family meaning and its inflected forms."},
     {"en":"catoblepas","pt-br":"catóblepa","plural":"catóblepas","note":"Keep the creature-family meaning and its inflected forms."},
     {"en":"zonure","pt-br":""}
-  ]
-}
+    {"en":"basilisk","pt-br":"basilisco","plural":"basiliscos"}
+
