@@ -3,42 +3,5 @@
     "Format: https://github.com/ashdam/ffxiv-corpus-en/blob/main/docs/inventory-exclusions.md"
   ],
   "excludedSheets": [],
-  "exclusion_groups": [
-    {
-      "why": "Banner textures with production markers and no native scene reference.",
-      "rows": [
-        {"gameKey":"ui/icon/120000/en/120165.tex#text","hash":"DD534CBF3BF8EF38"},
-        {"gameKey":"ui/icon/121000/en/121540.tex#text","hash":"74E39F0BE4892673"},
-        {"gameKey":"ui/icon/121000/en/121570.tex#text","hash":"9CBC52A2F34B6B24"},
-        {"gameKey":"ui/icon/121000/en/121630.tex#text","hash":"8D35C8FADC1160A0"},
-        {"gameKey":"ui/icon/121000/en/121640.tex#text","hash":"0A5E68859E1B088D"},
-        {"gameKey":"ui/icon/121000/en/121695.tex#text","hash":"071554E701BB459C"},
-        {"gameKey":"ui/icon/121000/en/121700.tex#text","hash":"54ADA43ECDA7C3E4"},
-        {"gameKey":"ui/icon/121000/en/121710.tex#text","hash":"139162868ED57E39"},
-        {"gameKey":"ui/icon/121000/en/121720.tex#text","hash":"A2B9A3C3515C10F3"},
-        {"gameKey":"ui/icon/121000/en/121730.tex#text","hash":"E8B34F5AB1106757"},
-        {"gameKey":"ui/icon/121000/en/121860.tex#text","hash":"5BDB50CA0998DF35"},
-        {"gameKey":"ui/icon/121000/en/121870.tex#text","hash":"D5E7BEE741784C20"},
-        {"gameKey":"ui/icon/121000/en/121890.tex#text","hash":"A1E7E778532F75F0"},
-        {"gameKey":"ui/icon/121000/en/121895.tex#text","hash":"65D4D40A4324213E"}
-      ]
-    },
-    {
-      "why": "English production cues marked SHOULD NOT DISPLAY are not player text.",
-      "rows": [
-        {"gameKey":"cut_scene/031/VoiceMan_03100#TEXT_VOICEMAN_03100_000810_WARRIOROFDARKNESS","hash":"64FE1ED5FAB0B094"},
-        {"gameKey":"cut_scene/031/VoiceMan_03100#TEXT_VOICEMAN_03100_000820_WARRIOROFDARKNESS","hash":"254FCB62D1C56205"},
-        {"gameKey":"cut_scene/031/VoiceMan_03100#TEXT_VOICEMAN_03100_000830_WARRIOROFDARKNESS","hash":"85CE6ACE5E9B8A73"},
-        {"gameKey":"cut_scene/031/VoiceMan_03100#TEXT_VOICEMAN_03100_000840_WARRIOROFDARKNESS","hash":"8D24A92EBEA1F5F1"},
-        {"gameKey":"cut_scene/031/VoiceMan_03100#TEXT_VOICEMAN_03100_000930_ALPHINAUD","hash":"FF870BB6F30DC33B"},
-        {"gameKey":"cut_scene/031/VoiceMan_03100#TEXT_VOICEMAN_03100_000940_ALPHINAUD","hash":"46F6E5C071A6C828"},
-        {"gameKey":"cut_scene/031/VoiceMan_03100#TEXT_VOICEMAN_03100_000950_YSHTOLA","hash":"FA77D5A4244DA8A9"},
-        {"gameKey":"cut_scene/031/VoiceMan_03100#TEXT_VOICEMAN_03100_000960_YSHTOLA","hash":"4647F2630ACC7D00"},
-        {"gameKey":"cut_scene/031/VoiceMan_03100#TEXT_VOICEMAN_03100_000970_THANCRED","hash":"0353339320628BE0"},
-        {"gameKey":"cut_scene/031/VoiceMan_03100#TEXT_VOICEMAN_03100_000980_THANCRED","hash":"578179E78CE0410E"},
-        {"gameKey":"cut_scene/031/VoiceMan_03100#TEXT_VOICEMAN_03100_000990_THANCRED","hash":"D378B9A65FDEA558"},
-        {"gameKey":"cut_scene/031/VoiceMan_03100#TEXT_VOICEMAN_03100_001550_MAELIE","hash":"6128395C0EC160DF"}
-      ]
-    }
-  ]
+  "exclusion_groups": []
 }
