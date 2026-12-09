@@ -4812,7 +4812,7 @@
     { "gameKey": "LogMessage#5392", "hash": "0E2A48310A6A08A8", "target": "<sheet(ENpcResident,lnum1,0)> <switch(lnum2,aceita sua entrega,aceita sua entrega com alegria)>." },
     { "gameKey": "LogMessage#5393", "hash": "EF6C0C9DDAAA38F0", "target": "Iola agora considera você “<switch(lnum1,Salvação do Fole de Ferro,Joia Oculta do Fole de Ferro,Ás na Manga do Fole de Ferro,Maior Arma do Fole de Ferro)>”." },
     { "gameKey": "LogMessage#5394", "hash": "63880A37713E1CAC", "target": "Thiuna agora considera você “<switch(lnum1,quem apoia Memórias Queridas,quem restaura Memórias Queridas,quem protege Memórias Queridas,quem salva Memórias Queridas)>”." },
-    { "gameKey": "LogMessage#5395", "hash": "8240E8214DCBDDEF", "target": "Bethric agora considera você “<switch(lnum1,Entusiasta de Amaros,Amante de Amaros,Fã de Amaros,Confidente dos Amaros)>”." },
+    { "gameKey": "LogMessage#5395", "hash": "8240E8214DCBDDEF", "target": "Bethric agora considera você “<switch(lnum1,Entusiasta de Amaro,Amante de Amaro,Fã de Amaro,Confidente dos Amaro)>”." },
     { "gameKey": "LogMessage#5396", "hash": "DA33E8531564F02F", "target": "Qeshi-Rae agora considera você <switch(lnum1,“alguém que busca o Samiel”.,“alguém que persegue o Samiel”.,“alguém que revela o Samiel”.,“alguém que protege o Samiel”.)>" },
     { "gameKey": "LogMessage#5397", "hash": "58CC0865F2E2979E", "target": "Frithrik agora considera você <switch(lnum1,“alguém que apoia os pescadores”.,“alguém que desbrava a pesca”.,“uma referência máxima na pesca”.,“uma referência no artesanato aquático”.)>" },
     { "gameKey": "LogMessage#5398", "hash": "E23E1C7279228532", "target": "Você concluiu todas as tarefas de Iola! Ela agora considera você <if(gnum4,a Salvadora,o Salvador)> do Fole de Ferro!" },
