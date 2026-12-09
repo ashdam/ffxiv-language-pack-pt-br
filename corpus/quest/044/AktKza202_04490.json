@@ -61,7 +61,7 @@
     { "gameKey": "quest/044/AktKza202_04490#TEXT_AKTKZA202_04490_OGUL_000_044", "hash": "15D7708805160701", "target": "Rápido! O rastro está esfriando!" },
     { "gameKey": "quest/044/AktKza202_04490#TEXT_AKTKZA202_04490_OGUL_000_045", "hash": "7F5D37CC5D0032CD", "target": "Ufa, como esse bicho pesava..." },
     { "gameKey": "quest/044/AktKza202_04490#TEXT_AKTKZA202_04490_FISHERMANA04490_000_050", "hash": "3508151C07BFD399", "target": "Ah, aí está você. Sua amiga é mais forte do que parece. Tivemos que pôr a carcaça num barco para levar ela embora." },
-    { "gameKey": "quest/044/AktKza202_04490#TEXT_AKTKZA202_04490_FISHERMANA04490_000_051", "hash": "9BEAFBD036B93041", "target": "E os outros do bando? Você encontrou eles?" },
+    { "gameKey": "quest/044/AktKza202_04490#TEXT_AKTKZA202_04490_FISHERMANA04490_000_051", "hash": "9BEAFBD036B93041", "target": "E os outros do bando do pisaca? Você encontrou eles?" },
     { "gameKey": "quest/044/AktKza202_04490#TEXT_AKTKZA202_04490_FISHERMANA04490_000_052", "hash": "6B2318F97C1F4C75", "target": "Matou os dois, então! Que bom." },
     { "gameKey": "quest/044/AktKza202_04490#TEXT_AKTKZA202_04490_OGUL_000_053", "hash": "3363EA26A8849ECA", "target": "Claro que <if(gnum4,ela,ele)> matou! Cantam as façanhas de <split(<string(gstr1)>, ,1)> por toda a estepe!" },
     { "gameKey": "quest/044/AktKza202_04490#TEXT_AKTKZA202_04490_OGUL_000_054", "hash": "5F92C30680A78AF3", "target": "Mas meus braços doloridos querem saber por que você queria os restos..." },
