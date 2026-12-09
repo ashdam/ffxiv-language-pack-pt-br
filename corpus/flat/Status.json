@@ -1212,7 +1212,7 @@
     { "gameKey": "Status#611.0", "hash": "84518258E3D700F7", "target": "Revigoramento" },
     { "gameKey": "Status#611.1", "hash": "CEC49654A9444E4B", "target": "Você se sente com mais disposição. O efeito <colortype(506)><edgecolortype(507)>Prato molhado<colortype(506)><edgecolortype(507)> é removido ao executar <colortype(500)><edgecolortype(501)>Soco do kappa<edgecolortype(0)><colortype(0)>." },
     { "gameKey": "Status#612.0", "hash": "8081BD8088783EB2", "target": "Prato molhado" },
-    { "gameKey": "Status#612.1", "hash": "3D0593B5C5CCFD8C", "target": "Ainda há água suficiente no prato do kappa. O estado é removido se <colortype(500)><edgecolortype(501)>Soco do kappa<edgecolortype(0)><colortype(0)> for usado enquanto Typhon estiver revigorado." },
+    { "gameKey": "Status#612.1", "hash": "3D0593B5C5CCFD8C", "target": "Ainda há água suficiente no prato do kappa. O estado é removido se <colortype(500)><edgecolortype(501)>Soco do kappa<edgecolortype(0)><colortype(0)> for usado enquanto Chupon estiver revigorado." },
     { "gameKey": "Status#613.0", "hash": "23C78AB208CC7A5E", "target": "Kappa" },
     { "gameKey": "Status#613.1", "hash": "579CE024EB8BD40B", "target": "O corpo se transformou em um kappa e só pode executar a ação <colortype(500)><edgecolortype(501)>Soco do kappa<edgecolortype(0)><colortype(0)>." },
     { "gameKey": "Status#614.0", "hash": "267E9480E1896006", "target": "Oculto" },
