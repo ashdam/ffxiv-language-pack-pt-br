@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/005/ClsMin021_00599#TEXT_CLSMIN021_00599_SEQ_00", "hash": "C1D67C584A4E0B98", "target": "Adalberta tem sua primeira tarefa." },
-    { "gameKey": "quest/005/ClsMin021_00599#TEXT_CLSMIN021_00599_SEQ_01", "hash": "EC1F20B68AF3C478", "target": "Para você se acostumar com a picareta, Adalberta pede que recolha dez pedaços de minério de cobre do lado de fora do Portão da Sultana ou do Portão de Nald. Entregue o minério à mestra da guilda." },
+    { "gameKey": "quest/005/ClsMin021_00599#TEXT_CLSMIN021_00599_SEQ_01", "hash": "EC1F20B68AF3C478", "target": "Depois de admitir você na Guilda dos Mineradores, Adalberta dá uma tarefa para você se acostumar com a picareta: recolha dez pedaços de minério de cobre do lado de fora do Portão da Sultana ou do Portão de Nald. Entregue o minério à mestra da guilda." },
     { "gameKey": "quest/005/ClsMin021_00599#TEXT_CLSMIN021_00599_SEQ_02", "hash": "54431EFF4CC67BAB", "target": "Satisfeita com os pedaços de minério de cobre que você trouxe, Adalberta aconselha você a praticar mais com a picareta. Quando tiver mais experiência, ela terá outra tarefa.<br><br>※A próxima missão da classe minerador estará disponível com Adalberta no nível 5." },
     { "gameKey": "quest/005/ClsMin021_00599#TEXT_CLSMIN021_00599_TODO_00", "hash": "6D937BB234617254", "target": "Entregar pedaços de minério de cobre a Adalberta" },
     { "gameKey": "quest/005/ClsMin021_00599#TEXT_CLSMIN021_00599_ADALBERTA_000_0", "hash": "F80DD20C45886066", "target": "A picareta fica bem em você, <split(<string(gstr1)>, ,1)>." },

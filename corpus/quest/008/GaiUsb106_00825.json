@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/008/GaiUsb106_00825#TEXT_GAIUSB106_00825_SEQ_00", "hash": "59AC80F5C26BDC5E", "target": "U'khuba Tia parece impaciente." },
-    { "gameKey": "quest/008/GaiUsb106_00825#TEXT_GAIUSB106_00825_SEQ_01", "hash": "72839378BA608907", "target": "U'khuba Tia precisa de material para pontas de flecha. Quer treinar antes de desafiar U'odh Nunh. Cace yarzons castanho-avermelhados e recolha seis farpas." },
+    { "gameKey": "quest/008/GaiUsb106_00825#TEXT_GAIUSB106_00825_SEQ_01", "hash": "72839378BA608907", "target": "U'khuba Tia precisa de material para pontas de flecha. Depois de uma breve explicação sobre como subir na hierarquia da tribo U, ele pede que você recolha seis farpas de yarzons castanho-avermelhados." },
     { "gameKey": "quest/008/GaiUsb106_00825#TEXT_GAIUSB106_00825_SEQ_02", "hash": "A87BA422CACB21C4", "target": "Você recolheu seis farpas de yarzon. Leve-as a U'khuba Tia nas Fontes Esquecidas." },
     { "gameKey": "quest/008/GaiUsb106_00825#TEXT_GAIUSB106_00825_SEQ_03", "hash": "7131BA84063F4F1C", "target": "U'khuba Tia agradece pelas farpas de yarzon. Ele parece confiante de que pode vencer o duelo pela liderança da tribo." },
     { "gameKey": "quest/008/GaiUsb106_00825#TEXT_GAIUSB106_00825_TODO_00", "hash": "004505E99DF65E6B", "target": "Matar yarzons castanho-avermelhados e obter farpas" },
