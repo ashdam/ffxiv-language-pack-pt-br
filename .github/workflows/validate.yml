@@ -17,7 +17,7 @@ permissions: {}
 jobs:
   validate-pack:
     if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository
-    uses: ashdam/ffxiv-language-pack-ci/.github/workflows/validate.yml@main
+    uses: ashdam/ffxiv-language-pack-ci/.github/workflows/validate.yml@1885e36fe207d6b1ddb97d775d6e3f5f328cde87
     with:
       rules: ${{ inputs.rules || '' }}
       fork-pr: ${{ inputs.fork-pr || '' }}
