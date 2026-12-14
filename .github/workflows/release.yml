@@ -6,7 +6,7 @@ on:
 permissions: {}
 jobs:
   release:
-    uses: ashdam/ffxiv-language-pack-ci/.github/workflows/release.yml@8cbd88ce7b09c462deb58d2afd21b49881fe4a74
+    uses: ashdam/ffxiv-language-pack-ci/.github/workflows/release.yml@a9d9b28147a60f23ca2d016d031bc8ef9e51ed4d
     permissions:
       contents: write
     secrets:
