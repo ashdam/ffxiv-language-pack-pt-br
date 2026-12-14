@@ -12,7 +12,7 @@ on:
 permissions: {}
 jobs:
   validate-pack:
-    uses: ashdam/ffxiv-language-pack-ci/.github/workflows/validate-pack.yml@a9d9b28147a60f23ca2d016d031bc8ef9e51ed4d
+    uses: ashdam/ffxiv-language-pack-ci/.github/workflows/validate-pack.yml@7fcdb0b08fde2e860d0267b1c451d945a85a93a8
     with:
       rules: ${{ inputs.rules || '' }}
     permissions:
