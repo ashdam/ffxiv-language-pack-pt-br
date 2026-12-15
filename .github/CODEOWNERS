@@ -1,5 +1,8 @@
-# Changes to these paths require code owner approval.
-/pack.json  @ashdam
-/.github/   @ashdam
-/fonts/     @ashdam
+*                      @ashdam
+/corpus/
+/glossary/
+/layouts/
+/ui/
+/reviews/
 /gubal-validator/
+/inventory-exclusions.json
