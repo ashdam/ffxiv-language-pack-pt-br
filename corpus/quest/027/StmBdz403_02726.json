@@ -3,10 +3,10 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/027/StmBdz403_02726#TEXT_STMBDZ403_02726_SEQ_00", "hash": "0233F117C6028195", "target": "Sentei precisa de ajuda para capturar um predador." },
-    { "gameKey": "quest/027/StmBdz403_02726#TEXT_STMBDZ403_02726_TODO_00", "hash": "84BCB4EA7B2F698C", "target": "Colocar as armadilhas de ferro para pernas nos locais indicados" },
+    { "gameKey": "quest/027/StmBdz403_02726#TEXT_STMBDZ403_02726_TODO_00", "hash": "84BCB4EA7B2F698C", "target": "Colocar as armadilhas de ferro com mandíbulas nos locais indicados" },
     { "gameKey": "quest/027/StmBdz403_02726#TEXT_STMBDZ403_02726_TODO_01", "hash": "8EC965858BC005B8", "target": "Falar com Sentei" },
     { "gameKey": "quest/027/StmBdz403_02726#TEXT_STMBDZ403_02726_SENTEI_000_000", "hash": "DC21CB44757C1A1B", "target": "Ei, viajante! Se tiver tempo, eu agradeceria sua ajuda." },
-    { "gameKey": "quest/027/StmBdz403_02726#TEXT_STMBDZ403_02726_SENTEI_000_001", "hash": "F4478136A2C37644", "target": "Eu estava remexendo nas minhas coisas outro dia e encontrei estas armadilhas de ferro para pernas." },
+    { "gameKey": "quest/027/StmBdz403_02726#TEXT_STMBDZ403_02726_SENTEI_000_001", "hash": "F4478136A2C37644", "target": "Eu estava remexendo nas minhas coisas outro dia e encontrei estas armadilhas de ferro com mandíbulas." },
     { "gameKey": "quest/027/StmBdz403_02726#TEXT_STMBDZ403_02726_SENTEI_000_002", "hash": "53A016537A8A663D", "target": "Eu bem que queria sair para caçar com elas, mas isso só ia piorar um ferimento antigo. Pode montar as armadilhas para mim?" },
     { "gameKey": "quest/027/StmBdz403_02726#TEXT_STMBDZ403_02726_SENTEI_000_003", "hash": "2E65A26860FA5F64", "target": "Marquei no mapa os pontos onde quero as armadilhas. Cuidado para não prender a própria perna quando for montá-las!" },
     { "gameKey": "quest/027/StmBdz403_02726#TEXT_STMBDZ403_02726_SENTEI_000_004", "hash": "7B3BCDF759EED996", "target": "Marquei os pontos no mapa. Só tome cuidado para a armadilha não fechar na sua perna!" },
