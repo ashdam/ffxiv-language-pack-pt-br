@@ -14,7 +14,7 @@
     { "gameKey": "quest/023/BanMog602_02314#TEXT_BANMOG602_02314_TODO_01", "hash": "BC24481DCB6C2CA4", "target": "Falar com Mogwon" },
     { "gameKey": "quest/023/BanMog602_02314#TEXT_BANMOG602_02314_TODO_02", "hash": "2A6B05643265F048", "target": "<if([lnum1<lnum2],Fabricar a isca de peixe-nuvem<sheet(Addon,9,0)>,Entregar a isca de peixe-nuvem<sheet(Addon,9,0)> ao moogle tranquilo)>" },
     { "gameKey": "quest/023/BanMog602_02314#TEXT_BANMOG602_02314_TODO_03", "hash": "C347E37F018519A1", "target": "Falar com o moogle tranquilo em Tharl Oom Khash" },
-    { "gameKey": "quest/023/BanMog602_02314#TEXT_BANMOG602_02314_TODO_04", "hash": "AD70313F2F48C89D", "target": "Entregar o peixe das nuvens desconhecido ao filhote de dragão habilidoso" },
+    { "gameKey": "quest/023/BanMog602_02314#TEXT_BANMOG602_02314_TODO_04", "hash": "AD70313F2F48C89D", "target": "Entregar o peixe-nuvem desconhecido ao filhote de dragão habilidoso" },
     { "gameKey": "quest/023/BanMog602_02314#TEXT_BANMOG602_02314_TODO_05", "hash": "D80C4F7B1722C3AA", "target": "Falar com Mogek, o Maravilhoso" },
     { "gameKey": "quest/023/BanMog602_02314#TEXT_BANMOG602_02314_MOGEK_000_000", "hash": "015F623B47A09428", "target": "Ah, ótimo, ótimo! Queria conversar enquanto Whei Ahf está fora. Ele já fez tanto por nós que queremos dar um presente à altura." },
     { "gameKey": "quest/023/BanMog602_02314#TEXT_BANMOG602_02314_MOGEK_000_001", "hash": "669EBFC3932652E7", "target": "Se ainda não sabia, Whei Ahf entende tudo de peixe das nuvens, kupo! Mandamos um dos melhores pescadores procurar o peixe perfeito pro presente, mas parece que ele tá demorando, kupo!" },

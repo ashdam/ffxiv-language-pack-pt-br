@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/041/AktKza009_04188#TEXT_AKTKZA009_04188_SEQ_00", "hash": "2DAD6C499E693A8B", "target": "<colortype(508)><edgecolortype(509)> Sincronização de missão<edgecolortype(0)><colortype(0)><br>N'nagali olha para você com uma preocupação maternal." },
-    { "gameKey": "quest/041/AktKza009_04188#TEXT_AKTKZA009_04188_TODO_00", "hash": "475E9B66E489271B", "target": "Obter troncos podres" },
-    { "gameKey": "quest/041/AktKza009_04188#TEXT_AKTKZA009_04188_TODO_01", "hash": "6CBC4CA98CF806A9", "target": "Entregar os troncos podres a N'nagali" },
+    { "gameKey": "quest/041/AktKza009_04188#TEXT_AKTKZA009_04188_TODO_00", "hash": "475E9B66E489271B", "target": "Obter troncos apodrecendo" },
+    { "gameKey": "quest/041/AktKza009_04188#TEXT_AKTKZA009_04188_TODO_01", "hash": "6CBC4CA98CF806A9", "target": "Entregar os troncos apodrecendo a N'nagali" },
     { "gameKey": "quest/041/AktKza009_04188#TEXT_AKTKZA009_04188_NNAGALI_000_000", "hash": "FDC8557C5A414527", "target": "<if(gnum4,Senhora,Senhor)>, pode estender a mão? Tenho uma coisa que você precisa provar. Por favor, faço questão!" },
     { "gameKey": "quest/041/AktKza009_04188#TEXT_AKTKZA009_04188_NNAGALI_000_001", "hash": "A8CB057AE30D9C79", "target": "Não é a coisa mais suculenta, doce e revigorante que você já provou? Acabei de assar uma fornada e, pela sua palidez, achei que uma guloseima lhe faria bem!" },
     { "gameKey": "quest/041/AktKza009_04188#TEXT_AKTKZA009_04188_NNAGALI_000_002", "hash": "4265832C471C1209", "target": "Ah, não se preocupe. Sei exatamente o que estou oferecendo. Embora hoje eu trabalhe neste arquivo de tesouros culturais, já estudei ciências da nutrição na Faculdade de Medicina." },
