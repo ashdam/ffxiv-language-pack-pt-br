@@ -1,41 +1,11 @@
 {
   "gameVersion": "2026.11.25.0000.0000",
-  "translated": 866065,
+  "translated": 866077,
   "total": 866598,
   "percent": 99.9,
   "chars": 63119680,
   "unresolved": 5785,
   "groups": [
-    {
-      "expansion": null,
-      "content": "Interface menus",
-      "translated": 67727,
-      "total": 67727
-    },
-    {
-      "expansion": null,
-      "content": "Tutorials and guides",
-      "translated": 3059,
-      "total": 3059
-    },
-    {
-      "expansion": null,
-      "content": "Items",
-      "translated": 188773,
-      "total": 188773
-    },
-    {
-      "expansion": null,
-      "content": "Other",
-      "translated": 17222,
-      "total": 17222
-    },
-    {
-      "expansion": null,
-      "content": "Collections and customization",
-      "translated": 14848,
-      "total": 14848
-    },
     {
       "expansion": null,
       "content": "Crafting and gathering",
@@ -44,9 +14,9 @@
     },
     {
       "expansion": null,
-      "content": "Dialogue and world lore",
-      "translated": 43194,
-      "total": 43194
+      "content": "Interface menus",
+      "translated": 67727,
+      "total": 67727
     },
     {
       "expansion": null,
@@ -56,21 +26,9 @@
     },
     {
       "expansion": null,
-      "content": "Floating names",
-      "translated": 110396,
-      "total": 110396
-    },
-    {
-      "expansion": null,
-      "content": "Place names",
-      "translated": 10520,
-      "total": 10520
-    },
-    {
-      "expansion": null,
-      "content": "Character",
-      "translated": 59624,
-      "total": 59624
+      "content": "Other",
+      "translated": 17222,
+      "total": 17222
     },
     {
       "expansion": null,
@@ -80,9 +38,51 @@
     },
     {
       "expansion": null,
+      "content": "Collections and customization",
+      "translated": 14848,
+      "total": 14848
+    },
+    {
+      "expansion": null,
+      "content": "Items",
+      "translated": 188773,
+      "total": 188773
+    },
+    {
+      "expansion": null,
+      "content": "Tutorials and guides",
+      "translated": 3059,
+      "total": 3059
+    },
+    {
+      "expansion": null,
+      "content": "Floating names",
+      "translated": 110396,
+      "total": 110396
+    },
+    {
+      "expansion": null,
       "content": "Chat and system messages",
       "translated": 12966,
       "total": 12966
+    },
+    {
+      "expansion": null,
+      "content": "Dialogue and world lore",
+      "translated": 43194,
+      "total": 43194
+    },
+    {
+      "expansion": null,
+      "content": "Character",
+      "translated": 59624,
+      "total": 59624
+    },
+    {
+      "expansion": null,
+      "content": "Place names",
+      "translated": 10520,
+      "total": 10520
     },
     {
       "expansion": "A Realm Reborn",
@@ -123,7 +123,7 @@
     {
       "expansion": null,
       "content": "Internal UI catalogs",
-      "translated": 1753,
+      "translated": 1765,
       "total": 2286
     }
   ],
@@ -53713,13 +53713,13 @@
   ],
   "internalUi": {
     "total": 2286,
-    "translated": 1753,
-    "pending": 533,
+    "translated": 1765,
+    "pending": 521,
     "stale": 0,
     "excluded": 48,
     "excludedTranslated": 0,
     "chars": 57487,
-    "percent": 76.7
+    "percent": 77.2
   },
   "futureLocalization": []
 }
