@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/012/BanSyl110_01266#TEXT_BANSYL110_01266_SEQ_00", "hash": "9D90788482415D71", "target": "Tonaxia sente cheiro de coisa podre no Canto da Cotovia." },
-    { "gameKey": "quest/012/BanSyl110_01266#TEXT_BANSYL110_01266_SEQ_01", "hash": "85A01E1AA37E804F", "target": "Na tentativa de afastar os forasteiros, uns silfos mal-intencionados espalharam cogumelos-malditos venenosos pelo Canto da Cotovia, o próprio lar deles. A pedido de Tonaxia, derrote os cogumelos antes que a contaminação se espalhe." },
+    { "gameKey": "quest/012/BanSyl110_01266#TEXT_BANSYL110_01266_SEQ_01", "hash": "85A01E1AA37E804F", "target": "Na tentativa de afastar os forasteiros, uns Sylph mal-intencionados espalharam cogumelos-malditos venenosos pelo Canto da Cotovia, o próprio lar deles. A pedido de Tonaxia, derrote os cogumelos antes que a contaminação se espalhe." },
     { "gameKey": "quest/012/BanSyl110_01266#TEXT_BANSYL110_01266_SEQ_02", "hash": "381ABFCA9299EBD9", "target": "Com os cogumelos-malditos derrotados, o ar da floresta voltou a ficar puro. Volte e conte a Tonaxia." },
-    { "gameKey": "quest/012/BanSyl110_01266#TEXT_BANSYL110_01266_SEQ_03", "hash": "A007B9C05E437149", "target": "Tonaxia respira fundo o ar fresco da floresta e agradece. Ela lamenta que seus parentes tenham deixado a desconfiança de quem vem de fora falar mais alto do que o amor pelo próprio lar." },
+    { "gameKey": "quest/012/BanSyl110_01266#TEXT_BANSYL110_01266_SEQ_03", "hash": "A007B9C05E437149", "target": "Tonaxia respira fundo o ar fresco da floresta e agradece. A Sylph lamenta que seus parentes tenham deixado a desconfiança de quem vem de fora falar mais alto do que o amor pelo próprio lar." },
     { "gameKey": "quest/012/BanSyl110_01266#TEXT_BANSYL110_01266_TODO_00", "hash": "3D5A3682C6704DF9", "target": "Derrotar cogumelos-malditos" },
     { "gameKey": "quest/012/BanSyl110_01266#TEXT_BANSYL110_01266_TODO_01", "hash": "9DCA0A7ECE37240C", "target": "Voltar e falar com Tonaxia" },
     { "gameKey": "quest/012/BanSyl110_01266#TEXT_BANSYL110_01266_TONAXIA_000_000", "hash": "266DA99D74980BAB", "target": "Algo cheira a podre, e este aqui aposta que os tocados estão por trás disso!" },
