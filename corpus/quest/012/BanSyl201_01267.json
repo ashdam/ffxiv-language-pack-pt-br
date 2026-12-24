@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/012/BanSyl201_01267#TEXT_BANSYL201_01267_SEQ_00", "hash": "3BC45910258E6F8D", "target": "Ponnixia está preocupada com uma nova ameaça à segurança de seu povo." },
-    { "gameKey": "quest/012/BanSyl201_01267#TEXT_BANSYL201_01267_SEQ_01", "hash": "BC1B98A4E07314F5", "target": "Os silfos tocados voltaram a causar problemas. Desta vez, estão treinando as aves da região para perseguir e ferir seus parentes pacíficos. Vá às Terras dos Sylph, derrote os dois condores e enfrente os silfos que ensinaram as aves a atacar." },
+    { "gameKey": "quest/012/BanSyl201_01267#TEXT_BANSYL201_01267_SEQ_01", "hash": "BC1B98A4E07314F5", "target": "Os Sylph tocados voltaram a causar problemas. Desta vez, estão treinando as aves da região para perseguir e ferir seus parentes pacíficos. Vá às Terras dos Sylph, derrote os dois condores e enfrente os Sylph que ensinaram as aves a atacar." },
     { "gameKey": "quest/012/BanSyl201_01267#TEXT_BANSYL201_01267_SEQ_02", "hash": "6E682ADC7BC0A70A", "target": "Você eliminou a ameaça alada. Volte e conte a Ponnixia." },
-    { "gameKey": "quest/012/BanSyl201_01267#TEXT_BANSYL201_01267_SEQ_03", "hash": "18F9CDB199C1DA05", "target": "Ponnixia agradece por você ter acabado com mais uma ameaça à floresta. Ela espera que um dia seja possível ensinar as aves a conviver com os silfos." },
+    { "gameKey": "quest/012/BanSyl201_01267#TEXT_BANSYL201_01267_SEQ_03", "hash": "18F9CDB199C1DA05", "target": "Ponnixia agradece por você ter acabado com mais uma ameaça à floresta. Ela espera que um dia seja possível ensinar as aves a conviver com os Sylph." },
     { "gameKey": "quest/012/BanSyl201_01267#TEXT_BANSYL201_01267_TODO_00", "hash": "9797D138CC8AA8D0", "target": "Derrotar condores das Terras dos Sylph" },
     { "gameKey": "quest/012/BanSyl201_01267#TEXT_BANSYL201_01267_TODO_01", "hash": "92A4FEDBDC97FFF2", "target": "Derrotar Sylph rosnantes" },
     { "gameKey": "quest/012/BanSyl201_01267#TEXT_BANSYL201_01267_TODO_02", "hash": "1D3752DD3476ACF5", "target": "Voltar e falar com Ponnixia" },

@@ -4465,7 +4465,7 @@
     { "gameKey": "LogMessage#4725", "hash": "A3B8B6FA043DD1B7", "target": "Nenhum baralho foi escolhido a tempo. Será usado um baralho aleatório." },
     { "gameKey": "LogMessage#4726", "hash": "3CEF91D75EBE311E", "target": "Cada pilha de moedas vale 1.000 MGP!" },
     { "gameKey": "LogMessage#4727", "hash": "9B812E4F9C79D5C5", "target": "Encontre as moedas para ganhar MGP em dobro!" },
-    { "gameKey": "LogMessage#4728", "hash": "C21A6FA3FE382C74", "target": "<switch(lnum1,Coletar moedas,Encontrar as moedas,Chegar à próxima rodada,Concluir Slice Is Right)> rendeu a você <kilo(lnum2,.)> MGP!" },
+    { "gameKey": "LogMessage#4728", "hash": "C21A6FA3FE382C74", "target": "<switch(lnum1,Coletar moedas,Encontrar as moedas,Chegar à próxima rodada,Concluir O Corte da Sorte)> rendeu a você <kilo(lnum2,.)> MGP!" },
     { "gameKey": "LogMessage#4731", "hash": "B41D91EF1430A552", "target": "Inscrição na partida cancelada." },
     { "gameKey": "LogMessage#4732", "hash": "AA0F25FA64DE3037", "target": "<head(<string(lstr1)>)> aprende a habilidade de corrida <sheet(ChocoboRaceAbility,lnum2,0)>!" },
     { "gameKey": "LogMessage#4733", "hash": "70F191D6F4DBC095", "target": "Espaço insuficiente no inventário. Inscrição na partida cancelada." },

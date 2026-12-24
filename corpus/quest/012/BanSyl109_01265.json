@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/012/BanSyl109_01265#TEXT_BANSYL109_01265_SEQ_00", "hash": "530DEDF6642FBED4", "target": "Tonaxia olha para você com desconfiança." },
-    { "gameKey": "quest/012/BanSyl109_01265#TEXT_BANSYL109_01265_SEQ_01", "hash": "53F627CD49121223", "target": "Segundo Tonaxia, os silfos tocados aprenderam um feitiço para mudar de aparência e vivem usando esse disfarce para atacar de surpresa os silfos do Pequeno Consolo. Use as bombas de escamas reveladoras que ela lhe deu para acabar com a farsa." },
-    { "gameKey": "quest/012/BanSyl109_01265#TEXT_BANSYL109_01265_SEQ_02", "hash": "410AB676667F8936", "target": "Os silfos dissimulados foram derrotados. Volte e conte a Tonaxia." },
-    { "gameKey": "quest/012/BanSyl109_01265#TEXT_BANSYL109_01265_SEQ_03", "hash": "2478AF9406226C36", "target": "Tonaxia agradece por você ter acabado com a farsa. Ela teme que seja questão de tempo até os tocados inventarem outro truque e pede que você fique por perto do Pequeno Consolo." },
+    { "gameKey": "quest/012/BanSyl109_01265#TEXT_BANSYL109_01265_SEQ_01", "hash": "53F627CD49121223", "target": "Segundo Tonaxia, os Sylph tocados aprenderam um feitiço para mudar de aparência e vivem usando esse disfarce para atacar de surpresa os Sylph do Pequeno Consolo. Use as bombas de escamas reveladoras que ela lhe deu para acabar com a farsa." },
+    { "gameKey": "quest/012/BanSyl109_01265#TEXT_BANSYL109_01265_SEQ_02", "hash": "410AB676667F8936", "target": "Os Sylph dissimulados foram derrotados. Volte e conte a Tonaxia." },
+    { "gameKey": "quest/012/BanSyl109_01265#TEXT_BANSYL109_01265_SEQ_03", "hash": "2478AF9406226C36", "target": "Tonaxia agradece por você ter acabado com a farsa. Ela teme que seja questão de tempo até os Sylph tocados inventarem outro truque e pede que você fique por perto do Pequeno Consolo." },
     { "gameKey": "quest/012/BanSyl109_01265#TEXT_BANSYL109_01265_TODO_00", "hash": "5F8207AFE9256582", "target": "Jogar bombas de escamas reveladoras nos objetos suspeitos e derrotar Sylph risonhos" },
     { "gameKey": "quest/012/BanSyl109_01265#TEXT_BANSYL109_01265_TODO_01", "hash": "685267E84E9A62CE", "target": "Voltar e falar com Tonaxia" },
     { "gameKey": "quest/012/BanSyl109_01265#TEXT_BANSYL109_01265_TONAXIA_000_000", "hash": "B9578200D286B273", "target": "O que é amigável! Espere... será que o que é amigável é mesmo o que é amigável? Este aqui já não pode confiar em ninguém!" },

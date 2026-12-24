@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/012/BanSyl203_01269#TEXT_BANSYL203_01269_SEQ_00", "hash": "397570693F3C0E5D", "target": "O ar da floresta está deixando Ponnixia aflita." },
-    { "gameKey": "quest/012/BanSyl203_01269#TEXT_BANSYL203_01269_SEQ_01", "hash": "2A905F20E1BA4C55", "target": "Uns silfos mal-intencionados espalharam um pó venenoso nos cogumelos-malditos graúdos das Terras dos Sylph, que agora soltam vapores tóxicos. Lave os cogumelos com água de nascente para poupar o Pequeno Consolo de uma epidemia de tosse." },
+    { "gameKey": "quest/012/BanSyl203_01269#TEXT_BANSYL203_01269_SEQ_01", "hash": "2A905F20E1BA4C55", "target": "Uns Sylph mal-intencionados espalharam um pó venenoso nos cogumelos-malditos graúdos das Terras dos Sylph, que agora soltam vapores tóxicos. Lave os cogumelos com água de nascente para poupar o Pequeno Consolo de uma epidemia de tosse." },
     { "gameKey": "quest/012/BanSyl203_01269#TEXT_BANSYL203_01269_SEQ_02", "hash": "12C2C001FC79A47A", "target": "A água lavou o veneno dos cogumelos. Volte e diga a Ponnixia que ela já pode respirar tranquila." },
     { "gameKey": "quest/012/BanSyl203_01269#TEXT_BANSYL203_01269_SEQ_03", "hash": "86117EC62D621C9E", "target": "Ponnixia respira fundo e aproveita o ar puro e fresco da floresta. Mais uma vez, o Pequeno Consolo pode contar com a sua amizade." },
     { "gameKey": "quest/012/BanSyl203_01269#TEXT_BANSYL203_01269_TODO_00", "hash": "C5EF124CC0D9C746", "target": "Encharcar os cogumelos-malditos graúdos com água de nascente" },

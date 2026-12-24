@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/012/BanSyl103_01259#TEXT_BANSYL103_01259_SEQ_00", "hash": "2D8A221928403AB6", "target": "Tonaxia resmunga por causa de abóboras." },
-    { "gameKey": "quest/012/BanSyl103_01259#TEXT_BANSYL103_01259_SEQ_01", "hash": "42C30AE6DF07FF66", "target": "Tonaxia deixou cair vários sacos de abóboras do diabo quando um bando de silfos tocados a assustou. Os Sylph usam essas abóboras para tingir os tecidos, e Tonaxia pediu que você recupere os sacos. Procure no Canto da Cotovia, antes que os tocados os levem." },
+    { "gameKey": "quest/012/BanSyl103_01259#TEXT_BANSYL103_01259_SEQ_01", "hash": "42C30AE6DF07FF66", "target": "Tonaxia deixou cair vários sacos de abóboras do diabo quando um bando de Sylph tocados a assustou. Os Sylph usam essas abóboras para tingir os tecidos, e Tonaxia pediu que você recupere os sacos. Procure no Canto da Cotovia, antes que os tocados os levem." },
     { "gameKey": "quest/012/BanSyl103_01259#TEXT_BANSYL103_01259_SEQ_02", "hash": "8E56DB29AFF39270", "target": "Você recuperou as abóboras perdidas. Entregue-as a Tonaxia, que certamente ficará contente com a notícia." },
     { "gameKey": "quest/012/BanSyl103_01259#TEXT_BANSYL103_01259_SEQ_03", "hash": "4C696691F87B77FC", "target": "Tonaxia vibra por ter suas abóboras de volta e promete retribuir o favor um dia, quando der. Por ora, não conte com isso e siga com seus afazeres." },
     { "gameKey": "quest/012/BanSyl103_01259#TEXT_BANSYL103_01259_TODO_00", "hash": "BB8D2A43FD275651", "target": "Recuperar sacos de abóboras do diabo no Canto da Cotovia" },

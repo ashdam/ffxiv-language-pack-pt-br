@@ -57,7 +57,7 @@
     { "gameKey": "quest/002/ClsGla150_00262#TEXT_CLSGLA150_00262_MYLLA_000_152", "hash": "596986B31246E049", "target": "Como nós, gladiadores, lutamos sobretudo de perto, é útil poder chamar a atenção de um inimigo à distância. Faça bom uso dessa técnica em combate, <split(<string(gstr1)>, ,1)>." },
     { "gameKey": "quest/002/ClsGla150_00262#TEXT_CLSGLA150_00262_SYSTEM_000_160", "hash": "27F027AD2264B0C5", "target": "A próxima missão de gladiador estará disponível com Mylla ao alcançar o nível 20." },
     { "gameKey": "quest/002/ClsGla150_00262#TEXT_CLSGLA150_00262_POP_MESSAGE", "hash": "1E52EAE971FA6192", "target": "Uma flecha passa zunindo junto à sua cabeça, e você sente o vento!" },
-    { "gameKey": "quest/002/ClsGla150_00262#TEXT_CLSGLA150_00262_SCENE00040_INSTANCE_BATTLE_YESNO_TITLE", "hash": "D0EF558C2A96F260", "target": "O dever chama. Deseja prosseguir com “Aquela velha sensação familiar”?" },
+    { "gameKey": "quest/002/ClsGla150_00262#TEXT_CLSGLA150_00262_SCENE00040_INSTANCE_BATTLE_YESNO_TITLE", "hash": "D0EF558C2A96F260", "target": "O dever chama. Deseja prosseguir com “Aquela sensação de sempre”?" },
     { "gameKey": "quest/002/ClsGla150_00262#TEXT_CLSGLA150_00262_SCENE00040_INSTANCE_BATTLE_YESNO_YES", "hash": "41C74D5013E2BD7A", "target": "Sim" },
     { "gameKey": "quest/002/ClsGla150_00262#TEXT_CLSGLA150_00262_SCENE00040_INSTANCE_BATTLE_YESNO_NO", "hash": "4F387BCF68CED518", "target": "Não" },
     { "gameKey": "quest/002/ClsGla150_00262#TEXT_CLSGLA150_00262_QIB_TODO001", "hash": "6A2561015A765D74", "target": "Defenda-se dos agressores desconhecidos!" },
